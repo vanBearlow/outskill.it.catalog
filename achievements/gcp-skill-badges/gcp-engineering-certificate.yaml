@@ -1,0 +1,17 @@
+slug: gcp-engineering-certificate
+title: "Cleared for Liftoff"
+description: >
+  You develop practical cloud infrastructure skills, connecting provisioning and
+  architectural choices to the delivery of working services. The foundation supports further
+  engineering and DevOps work rather than stopping at the first successful deployment. You
+  can build and ship; learning what happens after launch is the next part of the journey.
+category: gcp-skill-badges
+rarity: uncommon
+points: 15
+certName: Google Cloud Engineering Certificate
+imageUrl: https://images.credly.com/images/0586d038-b371-48e0-ade3-e680a080a85a/image.png
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Google Cloud Engineering Certificate

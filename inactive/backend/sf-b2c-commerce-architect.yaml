@@ -1,0 +1,15 @@
+slug: sf-b2c-commerce-architect
+title: Storefront at Scale
+description: >
+  Certified Salesforce B2C Commerce Architect — high-volume retail platform
+  design, SFRA architecture, performance at peak traffic, and the integration
+  layer that connects checkout to everything downstream. Black Friday tested.
+category: backend
+rarity: epic
+points: 50
+certName: "Salesforce Certified B2C Commerce Architect"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified B2C Commerce Architect

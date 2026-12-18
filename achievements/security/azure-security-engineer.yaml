@@ -1,0 +1,23 @@
+slug: azure-security-engineer
+title: "Azure Shieldbearer"
+description: >
+  You protect Azure identities, networks, compute, and data with controls that fit how the
+  environment actually runs. Monitoring and policy help expose gaps before an incident does.
+  The deployment pipeline still needs access, but it no longer gets to introduce itself as
+  an exception to everything.
+category: security
+rarity: rare
+points: 30
+certName: 'AZ-500: Microsoft Azure Security Technologies'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2026-08-31'
+exam:
+  code: AZ-500
+  certification: "Microsoft Certified: Azure Security Engineer Associate"
+  title: "Microsoft Azure Security Technologies"
+  vendor: microsoft
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Security Engineer Associate

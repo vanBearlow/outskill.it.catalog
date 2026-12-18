@@ -1,0 +1,20 @@
+slug: action-figure
+title: "Action Figure"
+description: >
+  You automate repository workflows with jobs, triggers, and reusable steps that connect
+  code changes to builds and releases. You understand why a workflow runs and what access it
+  needs, rather than copying a green check from another project. At least one workflow name
+  still deserves a private explanation in code review.
+category: github-certs
+rarity: rare
+points: 30
+certName: 'GH-200: GitHub Actions'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/github-actions.svg
+triggerLabel: microsoft.learn
+exam:
+  vendor: github
+  code: GH-200
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: GitHub Actions

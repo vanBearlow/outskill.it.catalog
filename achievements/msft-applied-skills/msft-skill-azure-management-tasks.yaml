@@ -1,0 +1,15 @@
+slug: msft-skill-azure-management-tasks
+title: "Press Start to Azure"
+description: >
+  Validates ability to complete foundational Azure tasks covering compute,
+  network, storage, and subscription management.
+  Tutorial level cleared; the real bosses await.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Get started with Azure management tasks"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Get started with Azure management tasks

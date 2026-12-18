@@ -1,0 +1,21 @@
+slug: oci-2025-security-professional
+title: "The Vault Keeper of Redwood Shores"
+description: >
+  You protect Oracle Cloud workloads through identity controls, encryption, threat
+  detection, and security-posture management. Policies must account for how resources
+  communicate as well as who operates them. Your IAM design has enough structure to explain
+  its own exceptions instead of creating a new one for every ticket.
+category: security
+rarity: epic
+points: 60
+certName: Oracle Cloud Infrastructure 2025 Certified Security Professional (1Z0-1104-25)
+imageUrl: https://brm-workforce.oracle.com/pdf/certview/images/OCIS2025CP.png
+triggerLabel: oracle.certs
+retiredAt: '2026-05-29'
+exam:
+  vendor: oracle
+  code: 1Z0-1104-25
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: Cloud Infrastructure 2025 Certified Security Professional

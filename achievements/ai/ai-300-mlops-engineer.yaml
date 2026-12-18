@@ -1,0 +1,24 @@
+slug: ai-300-mlops-engineer
+title: The Model Must Flow
+description: >
+  You automate machine learning training pipelines, model deployment, and monitoring on
+  Azure. You connect those stages into repeatable workflows so a successful experiment can
+  become a service that keeps running. The spice must flow; in your pipeline, so does the
+  gradient.
+category: ai
+rarity: rare
+points: 30
+certName: "AI-300: Machine Learning Operations (MLOps) Engineer Associate"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg"
+triggerLabel: microsoft.learn
+exam:
+  code: AI-300
+  vendor: microsoft
+  durationMinutes: 120
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-300/
+  betaUntil: "2026-04-30"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Machine Learning Operations

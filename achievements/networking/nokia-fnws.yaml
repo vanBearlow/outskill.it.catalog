@@ -1,0 +1,22 @@
+slug: nokia-fnws
+title: "Unbounded Airwaves"
+description: >
+  You build, operate, and troubleshoot carrier-grade wireless networks using Nokia Corteca
+  Cloud and the Corteca Home Controller. Optimizing mesh topologies, monitoring telemetry,
+  and fine-tuning radio spectrum keep end-user devices running smoothly.
+category: networking
+rarity: rare
+points: 30
+certName: Nokia Certified Fixed Networks WiFi Specialist (FNWS)
+imageUrl: https://images.credly.com/images/cbfedac2-0c34-4230-8534-19afa3ce058d/blob
+triggerLabel: credly.profile
+exam:
+  code: 4A0-F14
+  vendor: nokia
+  title: Nokia Wi-Fi Operations with Corteca Cloud
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/wifi-operations-corteca-cloud/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Certified Fixed Networks WiFi Specialist

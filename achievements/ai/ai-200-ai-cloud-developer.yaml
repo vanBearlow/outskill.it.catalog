@@ -1,0 +1,24 @@
+slug: ai-200-ai-cloud-developer
+title: It Just Works (With Enough Tokens)
+description: >
+  You design and build AI-enabled cloud applications using Azure's developer toolchain and
+  AI services. You turn model interactions into application features and carry those
+  features through implementation and deployment. Todd Howard promised it would work; you
+  actually shipped the proof.
+category: ai
+rarity: rare
+points: 30
+certName: "AI-200: Azure AI Cloud Developer Associate"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg"
+triggerLabel: microsoft.learn
+exam:
+  code: AI-200
+  vendor: microsoft
+  durationMinutes: 120
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-200/
+  betaUntil: "2026-06-30"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AI Cloud Developer

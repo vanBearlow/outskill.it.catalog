@@ -1,0 +1,23 @@
+slug: canonical-using-devops-principles
+title: "Works on Every Machine"
+description: >
+  You keep automation scripts in version control, provision Ubuntu with cloud-init and
+  Ansible, and patch fleets with Landscape, Livepatch, and Ubuntu Pro. A new server is a
+  commit and a pipeline run, not an afternoon of remembering which packages the last one had.
+  Nobody has to say "it works on my machine" when every machine is built the same way.
+category: devops
+rarity: rare
+points: 30
+certName: Using DevOps Principles
+imageUrl: https://images.credly.com/images/38b7f2ad-c959-4fbb-82ab-bf5a62cca910/blob
+triggerLabel: credly.profile
+exam:
+  vendor: canonical
+  title: Using DevOps Principles
+  durationMinutes: 120
+  deliveredBy: vendor
+  bookingUrl: https://academy.canonical.com/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Using DevOps Principles

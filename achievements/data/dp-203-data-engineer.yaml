@@ -1,0 +1,24 @@
+slug: dp-203-data-engineer
+title: "Factory Reset"
+description: >
+  You design data storage and processing solutions with Azure Synapse, Data Factory, and
+  Databricks. Pipelines connect the services into a system that can move and transform data
+  reliably, rather than a series of notebooks that happen to run. You speak fluent Parquet;
+  weekends remain a separate availability discussion.
+category: data
+rarity: rare
+points: 30
+certName: 'DP-203: Microsoft Certified: Azure Data Engineer Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2025-03-31'
+exam:
+  code: DP-203
+  certification: "Microsoft Certified: Azure Data Engineer Associate"
+  title: "Data Engineering on Microsoft Azure"
+  vendor: microsoft
+  durationMinutes: 100
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Data Engineer Associate

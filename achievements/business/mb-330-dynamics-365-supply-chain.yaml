@@ -1,0 +1,26 @@
+slug: mb-330-dynamics-365-supply-chain
+title: "Synergy Chain Optimizer (It's a Real Job)"
+description: >
+  You configure procurement, warehousing, inventory, and logistics processes in Dynamics
+  365, connecting the movement of goods to the data that drives it. You turn end-to-end
+  supply requirements into settings that support daily operations. The reorder point formula
+  stared back; you fixed the stockout anyway.
+category: business
+rarity: rare
+points: 30
+retiredAt: "2027-02-01"
+certName: 'MB-330: Microsoft Dynamics 365 Supply Chain Management Functional Consultant Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: MB-330
+  certification: "Microsoft Certified: Dynamics 365 Supply Chain Management Functional Consultant Associate"
+  title: "Microsoft Dynamics 365 Supply Chain Management"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-330/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Supply Chain Management Functional Consultant

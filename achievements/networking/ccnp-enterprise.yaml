@@ -1,0 +1,19 @@
+slug: ccnp-enterprise
+title: "Git Gud (Networking Edition)"
+description: >
+  You work across enterprise routing, switching, wireless, SD-WAN, and automation,
+  understanding how the services interact instead of treating each topic as a separate
+  network. You can connect a symptom to the part of the infrastructure that explains it. The
+  configuration is complex, but your sanity remains mostly intact.
+category: networking
+rarity: epic
+points: 60
+certName: CCNP Enterprise Core (ENCOR 350-401)
+imageUrl: https://images.credly.com/images/07f70c56-f067-458e-bbe5-736f055f0cce/CCNP_Enterprise_large.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CCNP Enterprise

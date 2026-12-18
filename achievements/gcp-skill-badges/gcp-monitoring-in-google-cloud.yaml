@@ -1,0 +1,14 @@
+slug: gcp-monitoring-in-google-cloud
+title: "The Metrics System"
+description: >
+  Validates the ability to set up dashboards, alerting policies, uptime checks, and custom metrics using Google Cloud Monitoring. You get paged before your users notice, and that's the whole point.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Monitoring in Google Cloud Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Monitoring in Google Cloud"

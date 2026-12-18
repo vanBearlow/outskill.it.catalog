@@ -1,0 +1,22 @@
+slug: aws-cloud-practitioner
+title: "Buzzword Compliant"
+description: >
+  You understand the AWS cloud's core services, shared responsibility, security concepts,
+  and pricing models. You can explain why a business might move a workload without
+  pretending every migration is automatically cheaper. The cloud is not just someone else's
+  computer, although there is definitely someone else's computer involved.
+category: cloud
+rarity: uncommon
+points: 15
+certName: AWS Certified Cloud Practitioner (CLF-C02)
+imageUrl: https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png
+triggerLabel: credly.profile
+exam:
+  code: CLF-C02
+  vendor: aws
+  durationMinutes: 90
+  bookingUrl: https://aws.amazon.com/certification/certified-cloud-practitioner/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified Cloud Practitioner

@@ -1,0 +1,15 @@
+slug: ai-fluency-nonprofits
+title: "Doing Well by Doing Good"
+description: >
+  You stretch a small budget and a big mission further with AI in the mix, and you spend
+  the hours it saves on the work that actually needs a human.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: AI Fluency for Nonprofits
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: AI Fluency for Nonprofits

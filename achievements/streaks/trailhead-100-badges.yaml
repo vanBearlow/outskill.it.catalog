@@ -1,0 +1,20 @@
+slug: trailhead-100-badges
+title: "Trailhead: 100 Badges"
+description: >
+  Awarded for earning 100 badges on Salesforce Trailhead, achieving Ranger rank.
+  Reaching triple digits signals deep, multi-domain expertise built through
+  persistent learning across the Salesforce ecosystem.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://res.cloudinary.com/trailhead/image/upload/public-trailhead/assets/images/ranks/ranger.png"
+triggerLabel: salesforce.trailhead
+rule:
+  op: TRAILHEAD_BADGES
+  atLeast: 100
+series:
+  key: trailhead-badges
+  kind: tier
+  label: "Trailhead Badges"
+  tier: 3
+  tierLabel: "100 badges"

@@ -1,0 +1,21 @@
+slug: gcp-data-engineer
+title: "Pipeline Dreams"
+description: >
+  You design data processing systems on Google Cloud, connecting ingestion, transformation,
+  storage, and analysis into pipelines that can be operated reliably. You consider how
+  workloads behave as the data grows, not just how the first run looks. BigQuery will still
+  bill for that one bad query, so you inspect it first.
+category: data
+rarity: epic
+points: 60
+certName: Professional Data Engineer
+imageUrl: https://images.credly.com/images/2d613ff8-8879-430b-b2d8-925fa29785e8/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/data-engineer
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Professional Data Engineer

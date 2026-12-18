@@ -1,0 +1,15 @@
+slug: claude-101
+title: "First Contact"
+description: >
+  The guided introduction to working with Claude: what it is, what it does, and why your
+  prompts deserve better than "make this good".
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Claude 101
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Claude 101

@@ -1,0 +1,25 @@
+slug: sc-401-info-security
+title: "This Is Fine (DLP Is On)"
+description: >
+  You configure information protection, data-loss prevention, and compliance controls across
+  Microsoft 365. Sensitive information needs consistent handling as it moves through files,
+  messages, and collaboration workflows. The policy is there before the oversharing
+  incident, which is a more comfortable order of events for everyone involved.
+category: security
+rarity: rare
+points: 30
+certName: 'SC-401: Administering Information Security in Microsoft 365'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: SC-401
+  certification: "Microsoft Certified: Information Security Administrator Associate"
+  title: "Administering Information Security in Microsoft 365"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-401/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Information Security Administrator

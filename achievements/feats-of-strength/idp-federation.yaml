@@ -1,0 +1,15 @@
+slug: idp-federation
+title: Papers, Please
+description: >
+  Stood up a real OIDC identity provider and walked a full login round-trip into
+  Achieved It: discovery, PKCE, a state-bound redirect, an id_token checked
+  against your own JWKS. It only ever adds evidence to your file, never a way in.
+  Proof you can wire federation, not just click "Sign in with Google".
+category: feats-of-strength
+rarity: epic
+points: 60
+imageUrl: "https://outskill.it/badges/PapersPlease.webp"
+triggerLabel: challenge.idp-federation
+rule:
+  op: COMPLETED_CHALLENGE
+  challenge: idp-federation

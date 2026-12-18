@@ -1,0 +1,21 @@
+slug: nokia-4a0-f13
+title: "Synthesizing the Subnets"
+description: >
+  You passed the Nokia Fixed Networks Altiplano Automation Expert Composite exam, proving
+  programmability and automated workflow capabilities across access infrastructure.
+category: networking
+rarity: common
+points: 0
+certName: Nokia Fixed Networks Altiplano Automation Expert Composite Exam (4A0-F13)
+imageUrl: https://images.credly.com/images/7a046b53-493c-4783-9cb9-c7e30cbfe506/blob
+triggerLabel: credly.profile
+exam:
+  code: 4A0-F13
+  vendor: nokia
+  title: Nokia Fixed Networks Altiplano Automation Expert Composite Exam
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/altiplano-automation-expert-composite/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Fixed Networks Altiplano Automation Expert Composite Exam

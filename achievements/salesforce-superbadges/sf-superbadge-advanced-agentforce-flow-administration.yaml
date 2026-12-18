@@ -1,0 +1,16 @@
+slug: sf-superbadge-advanced-agentforce-flow-administration
+title: "Employee of the Month Is an Agent"
+description: >
+  You build an Agentforce employee agent whose actions run on flows, wiring Flow Builder,
+  Prompt Builder, and Agentforce Builder into one working assistant. Colleagues ask in plain
+  language and a tested flow does the actual work. The agent gets the credit; your flows
+  keep the records straight.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: "Superbadge: Advanced Agentforce Flow Administration"
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-advanced-agentforce-flow-administration/9dcb3569ed42f3225b88f3f5431f2243_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Advanced Agentforce Flow Administration

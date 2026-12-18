@@ -1,0 +1,25 @@
+slug: az-140-virtual-desktop
+title: "Everyone's Desktop, Nowhere's Desk"
+description: >
+  You deliver virtualized Windows desktops and applications from Azure, managing host pools,
+  FSLogix profiles, and session hosts as one service. Capacity and access are planned around
+  real users rather than an empty test environment. They can now log in from anywhere and
+  still blame the network.
+category: cloud
+rarity: rare
+points: 30
+certName: 'AZ-140: Configuring and Operating Microsoft Azure Virtual Desktop'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-specialty-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AZ-140
+  certification: "Microsoft Certified: Azure Virtual Desktop Specialty"
+  title: "Configuring and Operating Microsoft Azure Virtual Desktop"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/az-140/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Virtual Desktop

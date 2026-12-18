@@ -1,0 +1,19 @@
+slug: gh-700
+title: "Show Me the Merge"
+description: >
+  You use GitHub and Copilot to turn business processes into agentic workflows, without
+  needing to write the code yourself. You know when a cloud agent or a custom agent fits the
+  job, what a workflow is worth, and where a human has to approve before anything ships. The
+  agent finished in seconds, and the approval is still waiting on a human, which is you.
+category: github-certs
+rarity: rare
+points: 30
+certName: 'GH-700: GitHub Agentic AI Business Professional'
+triggerLabel: microsoft.learn
+exam:
+  vendor: github
+  code: GH-700
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Agentic AI Business Professional

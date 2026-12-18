@@ -1,0 +1,16 @@
+slug: sf-superbadge-flow-fundamentals
+title: "Flow Fundamentals"
+description: >
+  You translate business requirements into Salesforce automations using screens, record
+  triggers, decisions, and actions. Practical scenarios test whether the configured logic
+  produces the intended result. No custom code is required, but the business process still
+  expects you to understand what happens after the user clicks Next.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: "Superbadge: Flow Fundamentals"
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_flow_basics_sbu/f85d88740c4ba2c2bf88cbbfd2e7e3e8_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Flow Fundamentals

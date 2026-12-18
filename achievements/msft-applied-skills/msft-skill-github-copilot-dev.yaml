@@ -1,0 +1,15 @@
+slug: msft-skill-github-copilot-dev
+title: "I'm Sorry Dave, I Refactored That"
+description: >
+  Validates the ability to accelerate AI-assisted development using GitHub Copilot,
+  including code explanation, documentation, unit tests, refactoring, and debugging.
+  You now have an AI co-pilot who never takes breaks or asks for code review feedback.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Accelerate AI-assisted development by using GitHub Copilot"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Accelerate AI-assisted development by using GitHub Copilot

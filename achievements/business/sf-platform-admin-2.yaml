@@ -1,0 +1,19 @@
+slug: sf-platform-admin-2
+title: "One True Admin"
+description: >
+  You manage complex Salesforce automation, advanced security models, territory management,
+  and performance across an organisation. You connect configuration decisions to their wider
+  effect on users and business processes rather than fixing each request in isolation. At
+  this level, the org fears you more than you fear it.
+category: business
+rarity: epic
+points: 60
+certName: Salesforce Certified Platform Administrator II
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Advanced-Administrator.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Platform Administrator II

@@ -1,0 +1,20 @@
+slug: comptia-a-plus-core-2
+title: "Alt+F4 to Victory"
+description: >
+  You troubleshoot operating systems and software, apply basic security practices, and work
+  through the operational side of supporting users. The fix needs to make sense after the
+  machine reboots, not just while you are standing beside it. Your family's computers have
+  gained a support department, especially around Christmas.
+category: devops
+rarity: uncommon
+points: 15
+certName: CompTIA A+ Core 2 (220-1202)
+imageUrl: https://images.credly.com/images/f6d62c5d-1e1d-4de6-92ee-8dc8c80b1c7b/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: 220-1202
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA A+ Core 2

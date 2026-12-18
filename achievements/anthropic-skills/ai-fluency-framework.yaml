@@ -1,0 +1,15 @@
+slug: ai-fluency-framework
+title: "Fluent in Four Dimensions"
+description: >
+  Delegation, Description, Discernment, Diligence: the 4D framework for working with AI
+  responsibly, and you can name all four without peeking.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: 'AI Fluency: Framework & Foundations'
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: 'AI Fluency: Framework & Foundations'

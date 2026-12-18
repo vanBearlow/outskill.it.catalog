@@ -1,0 +1,14 @@
+slug: vault-member
+title: Peer Pressure
+description: >
+  You are in a vault. Your certifications are officially everyone else's
+  business now, and nothing motivates a recert quite like a colleague sitting
+  three badges ahead of you.
+category: streaks
+rarity: common
+points: 5
+imageUrl: "https://outskill.it/badges/Peerpressure.webp"
+triggerLabel: outskill.it
+rule:
+  op: PLATFORM_MILESTONE
+  event: vault-member

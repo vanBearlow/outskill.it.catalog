@@ -1,0 +1,14 @@
+slug: gcp-deploy-kubernetes-applications
+title: "Container Wrangler"
+description: >
+  Validates the ability to deploy, manage, and scale containerized applications on Google Kubernetes Engine using kubectl and GKE tooling. Your pods are running, your nodes are happy, and nothing is CrashLoopBackOff.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Deploy Kubernetes Applications on Google Cloud Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Kubernetes Applications on Google Cloud"

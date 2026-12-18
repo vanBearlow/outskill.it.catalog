@@ -1,0 +1,14 @@
+slug: gcp-store-process-manage-data-cli
+title: "Terminal Data Commander"
+description: >
+  Validates the ability to store, process, and manage data on Google Cloud using the gcloud CLI and related command-line tools. No mouse required. You speak fluent shell and the cloud listens.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Store, Process, and Manage Data on Google Cloud - Command Line Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Store, Process, and Manage Data on Google Cloud - Command Line"

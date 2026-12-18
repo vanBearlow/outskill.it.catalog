@@ -1,0 +1,18 @@
+slug: google-ai-writing-communicating
+title: "Canvas Your Thoughts"
+description: >
+  You turn rambling meeting transcripts into crisp decision lists, action items, and clean
+  executive memos in moments. You rehearse difficult talking points with an AI sounding
+  board and polish copy across Gemini Canvas until both stakeholders and developers agree
+  on what it means.
+category: ai
+rarity: common
+points: 10
+certName: "AI for Writing and Communicating"
+imageUrl: "https://images.credly.com/images/f6b8a6fb-619c-4f1c-8c2f-8a3cdb7ec547/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AI for Writing and Communicating"

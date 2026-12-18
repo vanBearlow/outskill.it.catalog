@@ -1,0 +1,18 @@
+slug: sf-app-builder
+title: "Point Break"
+description: >
+  You design custom Salesforce applications with declarative tools, Lightning App Builder,
+  Flow, and a data model that supports the work. You connect the interface to the automation
+  behind it without writing a trigger for every request. Almost architect, no Java required.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Platform App Builder
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Platform-App-Builder.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Platform App Builder

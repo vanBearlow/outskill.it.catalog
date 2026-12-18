@@ -1,0 +1,17 @@
+slug: claude-certified-developer-foundations
+title: "Prompt Fiction"
+description: >
+  You build and debug production applications with the Claude API, Claude Code, tool
+  use, MCP, context engineering, and evals. The prompts are carefully structured; any
+  resemblance to deterministic software is purely coincidental.
+category: ai
+rarity: uncommon
+points: 15
+certName: "Claude Certified Developer - Foundations"
+imageUrl: "https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Anthropic
+  value: "Claude Certified Developer - Foundations"

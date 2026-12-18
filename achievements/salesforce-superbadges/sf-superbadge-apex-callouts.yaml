@@ -1,0 +1,16 @@
+slug: sf-superbadge-apex-callouts
+title: "Apex Callouts"
+description: >
+  You connect Salesforce to external REST and SOAP services, handle responses, and test what
+  happens when the other system does not cooperate. Integration logic belongs in a reliable
+  implementation, not in a hopeful demo. The request leaves the org; responsibility for the
+  result does not.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: "Superbadge: Apex Callouts"
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-apex-callouts-sbu/1a248bbf76619ece720795646fe6a0af_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Apex Callouts

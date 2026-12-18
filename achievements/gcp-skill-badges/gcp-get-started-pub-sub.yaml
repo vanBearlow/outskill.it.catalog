@@ -1,0 +1,14 @@
+slug: gcp-get-started-pub-sub
+title: "Publish Your Way to Fame"
+description: >
+  Validates foundational knowledge of Cloud Pub/Sub including topic creation, subscription management, and message delivery guarantees. You've joined the global conversation, and you control the topics.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Get Started with Pub/Sub Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Get Started with Pub/Sub"

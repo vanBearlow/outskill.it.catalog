@@ -1,0 +1,19 @@
+slug: tableau-architect
+title: "Calculated Field Marshal"
+description: >
+  You design Tableau deployments and data architectures around enterprise requirements,
+  balancing performance, governance, and the needs of different teams. The solution has to
+  remain usable as adoption grows, not just look impressive during the first demonstration.
+  Your data models have data models, and each layer has a reason.
+category: data
+rarity: epic
+points: 60
+certName: Salesforce Certified Tableau Architect
+imageUrl: https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MA9rm&oid=00DF0000000gZsu&lastMod=1746778707000
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Tableau Architect

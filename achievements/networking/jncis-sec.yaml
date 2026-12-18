@@ -1,0 +1,20 @@
+slug: jncis-sec
+title: "Zone Defense"
+description: >
+  You configure NAT, IPsec VPNs, and application-layer security, connecting address books
+  and policies to the traffic they are meant to control. You investigate why a connection
+  behaves as it does before making the rule broader. The packets stop or pass for a reason,
+  not because a typo quietly made the decision.
+category: networking
+rarity: rare
+points: 30
+certName: Juniper Networks Certified Specialist, Security (JNCIS-SEC)
+imageUrl: https://images.credly.com/images/287ecf0e-128f-4573-a7aa-f8aca4af061e/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIS-SEC
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIS-SEC

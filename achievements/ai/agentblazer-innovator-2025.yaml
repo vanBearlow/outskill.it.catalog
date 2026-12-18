@@ -1,0 +1,20 @@
+slug: agentblazer-innovator-2025
+title: "Agentic and Proud (2025)"
+description: >
+  You design, test, and deploy autonomous Agentforce agents across real enterprise workflows.
+  Prompts and actions blend seamlessly, and the robots actually listen to your instructions.
+category: ai
+rarity: rare
+points: 30
+certName: "Agentblazer Innovator 2025"
+imageUrl: "https://trailhead.salesforce.com/assets/agentblazer/agentblazer-level-2-7dcee062f7cbc07086875c87de6163855f43972a4391d85336dd013338a7712e.png"
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_AGENTBLAZER
+  level: 2
+  edition: "2025"
+series:
+  key: agentblazer-innovator
+  kind: edition
+  label: "Agentic and Proud"
+  edition: "2025"

@@ -1,0 +1,18 @@
+slug: google-ai-brainstorming-planning
+title: "Thought Partner in the Cloud"
+description: >
+  You bounce nascent concepts off language models to stress-test business cases, uncover
+  hidden dependencies, and draft risk registers before the kickoff meeting. Your centralized
+  project hubs stay updated with scheduled automations, turning chaotic ideation into an
+  orderly plan.
+category: ai
+rarity: common
+points: 10
+certName: "AI for Brainstorming and Planning"
+imageUrl: "https://images.credly.com/images/0cc90163-22ff-446a-b3bf-d01ca818715b/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AI for Brainstorming and Planning"

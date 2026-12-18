@@ -1,0 +1,16 @@
+slug: sf-superbadge-user-access-fundamentals
+title: "Permission Slip Granted"
+description: >
+  You configure profiles, permission sets, and object access so people can do their jobs
+  without receiving blanket privileges. Explaining who can see or change a record becomes
+  part of the design. The permission slip is approved, but it does not include the keys to
+  the entire org.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: User Access Fundamentals'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_object_access_sbu/0a45484a33c924c1eb1898c662711095_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: User Access Fundamentals

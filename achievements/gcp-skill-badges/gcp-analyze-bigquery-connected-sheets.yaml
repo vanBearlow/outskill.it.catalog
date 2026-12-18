@@ -1,0 +1,14 @@
+slug: gcp-analyze-bigquery-connected-sheets
+title: "Spreadsheet Supercharger"
+description: >
+  Validates the ability to query and analyze BigQuery datasets directly from Google Sheets using Connected Sheets, without writing SQL. Petabyte analytics from the comfort of a spreadsheet; your stakeholders will never know.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Analyze BigQuery Data in Connected Sheets Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "BigQuery Data in Connected Sheets"

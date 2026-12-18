@@ -1,0 +1,20 @@
+slug: redhat-ansible-mgmt
+title: "Automation at Scale"
+description: >
+  You operate Ansible Automation Platform across an enterprise fleet, organizing automation
+  so teams can run it consistently and maintain it over time. A shared source of truth is
+  useful only when the execution and ownership are equally clear. Thousands of nodes are a
+  management problem, not an invitation to repeat a command thousands of times.
+category: devops
+rarity: rare
+points: 30
+certName: Red Hat Certified Specialist in Managing Automation with Ansible (EX467)
+imageUrl: https://images.credly.com/images/2d8f3af9-dd48-41b3-8bf7-8f50be139986/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: red-hat
+  code: EX467
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Red Hat Certified Specialist in Managing Automation

@@ -1,0 +1,16 @@
+slug: msft-skill-github-issues
+title: "Consider It Handled"
+description: >
+  Validates the ability to resolve GitHub Issues by using GitHub Copilot: creating
+  an issue, investigating it with Copilot, fixing it in Copilot agent mode, and
+  closing it out.
+  You opened a ticket and let the robot do the rest.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Resolve GitHub issues by using GitHub Copilot"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Resolve GitHub issues by using GitHub Copilot

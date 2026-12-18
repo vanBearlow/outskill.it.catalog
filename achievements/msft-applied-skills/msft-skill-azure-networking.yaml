@@ -1,0 +1,15 @@
+slug: msft-skill-azure-networking
+title: "The Net is Dark and Full of Packets"
+description: >
+  Validates the ability to configure secure access to workloads using Azure
+  virtual networking, including VNets, DNS, NSGs, and Azure Firewall.
+  The firewall holds. The subnet holds. The firewall holds.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Configure secure access to your workloads using Azure networking"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Configure secure access to your workloads using Azure networking

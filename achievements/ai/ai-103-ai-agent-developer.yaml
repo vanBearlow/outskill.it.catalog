@@ -1,0 +1,24 @@
+slug: ai-103-ai-agent-developer
+title: I Have an Army (of Agents)
+description: >
+  You build AI-powered applications and autonomous agent systems on Azure, connecting
+  models, tools, and application logic into coordinated workflows. You plan how agents hand
+  work to one another and how the application handles an unsuccessful attempt. 'We have a
+  Hulk' is impressive; you have a multi-agent pipeline and a retry policy.
+category: ai
+rarity: rare
+points: 30
+certName: "AI-103: Azure AI Apps and Agents Developer Associate"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg"
+triggerLabel: microsoft.learn
+exam:
+  code: AI-103
+  vendor: microsoft
+  durationMinutes: 120
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-103/
+  betaUntil: "2026-06-11"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AI Apps and Agents

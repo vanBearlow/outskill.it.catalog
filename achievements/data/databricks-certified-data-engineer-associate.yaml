@@ -1,0 +1,18 @@
+slug: databricks-certified-data-engineer-associate
+title: "The Lakehouse Keeper"
+description: >
+  You build data engineering workflows in Databricks, working with Delta tables and the
+  processing steps that turn raw data into usable datasets. You connect the transformations
+  to the way the data will be maintained and consumed. A lakehouse is not a holiday rental,
+  however appealing the name sounds during a late refresh.
+category: data
+rarity: rare
+points: 30
+certName: Databricks Certified Data Engineer Associate
+imageUrl: https://www.databricks.com/sites/default/files/2025-10/associate-badge-de.png?v=1780602421
+triggerLabel: credly.profile
+vendor: databricks
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Databricks Certified Data Engineer Associate

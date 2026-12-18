@@ -1,0 +1,12 @@
+slug: cka-cks-ckad
+title: Balance to the Cluster
+description: >
+  Build it, run it, secure it. No mind tricks required.
+category: cloud
+rarity: epic
+points: 100
+imageUrl: "https://outskill.it/badges/Balancethecluster.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [cka, ckad, cks]

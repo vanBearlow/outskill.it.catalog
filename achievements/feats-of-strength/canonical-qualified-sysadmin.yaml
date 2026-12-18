@@ -1,0 +1,16 @@
+slug: canonical-qualified-sysadmin
+title: sudo Make Me a Sandwich
+description: >
+  All {requiredCount} exams of Canonical's SysAdmin track: the terminal, Ubuntu Desktop,
+  Ubuntu Server, and DevOps principles. Canonical calls this a Qualified SysAdmin. You
+  call it the reason the sandwich finally arrived, because this time you asked with the
+  right privileges.
+category: feats-of-strength
+rarity: epic
+points: 60
+reward: "Canonical Qualified SysAdmin"
+imageUrl: https://images.credly.com/images/ea37ff1d-1088-413c-b0ba-bf6f546f4f54/blob
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [canonical-using-linux-terminal, canonical-using-ubuntu-desktop, canonical-using-ubuntu-server, canonical-using-devops-principles]

@@ -1,0 +1,14 @@
+slug: gcp-get-started-dataplex
+title: "Lake House Rules"
+description: >
+  Validates foundational skills in using Google Cloud Dataplex to manage, monitor, and govern data lakes across distributed storage. Your data now has an address, a name, and a responsible owner.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Get Started with Dataplex Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Get Started with Dataplex"

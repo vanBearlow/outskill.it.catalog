@@ -1,0 +1,23 @@
+slug: lf-mcpa
+title: "I Find Your Lack of Schema Disturbing"
+description: >
+  You hold model tool use to the strictest standards of JSON-RPC 2.0.
+  When an autonomous agent tries to invoke a tool with unstructured parameters
+  and wishful thinking, you raise one hand from across the terminal.
+category: ai
+rarity: rare
+points: 30
+certName: "MCPA: Model Context Protocol Associate"
+imageUrl: "https://images.credly.com/images/acfadd19-9c64-4712-87f4-66ac37a5c5c1/blob"
+triggerLabel: credly.profile
+exam:
+  code: MCPA
+  vendor: linux-foundation
+  durationMinutes: 90
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/model-context-protocol-associate-mcpa/
+  betaUntil: "2026-09-13"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Model Context Protocol Associate"

@@ -1,0 +1,18 @@
+slug: google-agile-essentials
+title: "Standup and Deliver"
+description: >
+  You organize sprint backlogs, estimate user stories, facilitate retrospectives, and
+  prevent daily standups from turning into marathon status meetings. You realize that true
+  agility comes from continuous inspection and steady increments rather than shuffling
+  tickets across a board for decoration.
+category: business
+rarity: common
+points: 10
+certName: "Google Agile Essentials"
+imageUrl: "https://images.credly.com/images/513bc531-f582-4f2a-bf49-892c2a563899/image.png"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Agile Essentials"

@@ -1,0 +1,18 @@
+slug: ranger-danger
+title: Ranger Danger
+description: >
+  Every Salesforce Superbadge in the catalog, plus a Trailhead rank of
+  Double Star Ranger or higher. The badge grind is real and you ground
+  it into dust.
+category: feats-of-strength
+rarity: epic
+points: 60
+imageUrl: "https://outskill.it/badges/superbadgeoutskill.webp"
+triggerLabel: outskill.it
+rule:
+  op: AND
+  children:
+    - op: HAS_ALL_OF_BADGES
+      slugs: [sf-superbadge-advanced-flow-for-agentforce, sf-superbadge-agentforce-service, sf-superbadge-apex-callouts, sf-superbadge-apex-for-agentforce, sf-superbadge-flow-fundamentals, sf-superbadge-prompt-builder-templates, sf-superbadge-mfa-and-sso-settings, sf-superbadge-object-relationships, sf-superbadge-screen-flow-fundamentals, sf-superbadge-data-quality-and-validation, sf-superbadge-approval-process-troubleshooting, sf-superbadge-user-access-fundamentals, sf-superbadge-flow-collections-and-loops, sf-superbadge-scheduled-flow-and-subflow, sf-superbadge-screen-flow-distribution, sf-superbadge-access-governance, sf-superbadge-flow-debugging, sf-superbadge-record-triggered-flow, sf-superbadge-extended-user-access-and-restriction, sf-superbadge-flow-error-handling, sf-superbadge-flow-interactions, sf-superbadge-report-administration-for-agentforce-readiness, sf-superbadge-flow-optimization, sf-superbadge-user-authentication-troubleshooting, sf-superbadge-flow-administration, sf-superbadge-authentication-governance, sf-superbadge-approval-process-management, sf-superbadge-user-authentication-settings, sf-superbadge-formulas, sf-superbadge-apex-web-services, sf-superbadge-data-stream-fundamentals, sf-superbadge-data-categorization-and-access, sf-superbadge-flow-data-collections-optimization, sf-superbadge-user-access-troubleshooting, sf-superbadge-dashboard-insights-for-agentforce-readiness, sf-superbadge-advanced-agentforce-flow-administration, sf-superbadge-agentforce-service-agents]
+    - op: TRAILHEAD_RANK
+      atLeast: Double Star Ranger

@@ -1,0 +1,20 @@
+slug: sf-mc-account-engagement-consultant
+title: "Pardot Me"
+description: >
+  You implement B2B marketing automation with Salesforce, connecting lead scoring, nurture
+  programs, and engagement flows to the sales process. You make the handoff between
+  marketing activity and sales follow-up more deliberate. The sales team looks psychic. It
+  isn't; you just built the flows.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Marketing Cloud Account Engagement Consultant
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/marketing-cloud-account-engagement-consultant.png
+triggerLabel: salesforce.trailhead
+retiredAt: '2027-02-01'
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Marketing Cloud Account Engagement Consultant

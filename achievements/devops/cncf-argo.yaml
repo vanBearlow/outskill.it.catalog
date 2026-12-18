@@ -1,0 +1,23 @@
+slug: cncf-argo
+title: "Continuous Delivery, Continuous Hubris"
+description: >
+  You use Argo CD, Workflows, and Rollouts to deliver and coordinate workloads on
+  Kubernetes. You connect desired state, automated execution, and controlled releases
+  instead of treating every deployment as a fresh adventure. The confidence is serene
+  because the rollback has been tested, not because the release notes said 'minor change.'
+category: devops
+rarity: rare
+points: 30
+certName: Certified Argo Project Associate (CAPA)
+imageUrl: https://images.credly.com/images/12624f9e-6b4a-43f0-b7a2-afb2c6cf8059/image.png
+triggerLabel: credly.profile
+exam:
+  code: CAPA
+  vendor: linux-foundation
+  durationMinutes: 90
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/certified-argo-project-associate-capa/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Argo Project Associate

@@ -1,0 +1,14 @@
+slug: gcp-cloud-architecture-design-implement-manage
+title: "The Full Stack Cloud Architect"
+description: >
+  Validates the ability to design, implement, and manage end-to-end cloud architectures on Google Cloud following best practices for reliability, scalability, and cost. You've seen the whole board, and you made good moves.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Cloud Architecture: Design, Implement, and Manage Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Cloud Architecture: Design, Implement, and Manage"

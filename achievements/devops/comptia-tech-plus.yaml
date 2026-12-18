@@ -1,0 +1,20 @@
+slug: comptia-tech-plus
+title: "Have You Tried Turning It Off"
+description: >
+  You understand basic IT concepts, hardware, and troubleshooting well enough to approach a
+  problem methodically. You can identify the components involved, ask useful questions, and
+  check the simple explanations before inventing an elaborate one. 'Is it plugged in?' has
+  become the first step in a process, not your entire diagnosis.
+category: devops
+rarity: uncommon
+points: 15
+certName: CompTIA Tech+ (FC0-U71)
+imageUrl: https://images.credly.com/images/d358c04b-d081-424f-8221-d5d63f76c144/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: FC0-U71
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA Tech+

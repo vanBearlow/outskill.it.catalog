@@ -1,0 +1,19 @@
+slug: nebius-ai-leader
+title: "We Need to Talk About Tokens"
+description: >
+  You understand AI fundamentals, the modern AI stack, provider and model trade-offs, and
+  Nebius capabilities well enough to connect technical choices to business outcomes. You can
+  talk tokens, cost, performance, and risk without making Finance regret inviting you.
+category: ai
+rarity: uncommon
+points: 15
+certName: "Nebius AI Leader Certification"
+imageUrl: "https://images.credly.com/images/c00afe1d-bba8-4ef0-9cd9-6346c6329735/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: nebius
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nebius Academy
+  value: "Nebius AI Leader Certification"

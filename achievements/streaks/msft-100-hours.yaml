@@ -1,0 +1,19 @@
+slug: msft-100-hours
+title: Century of Hours
+description: >
+  100 hours of Microsoft Learn. Triple digits. You've put in the work and
+  the training history proves it.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: MSFT_TRAINING_HOURS
+  atLeast: 100
+series:
+  key: msft-hours
+  kind: tier
+  label: "Microsoft Training Hours"
+  tier: 2
+  tierLabel: "100 hrs"

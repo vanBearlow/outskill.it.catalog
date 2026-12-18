@@ -1,0 +1,15 @@
+slug: msft-skill-m365-copilot-workflows
+title: "Copilot, Do My Job"
+description: >
+  Validates the ability to streamline business workflows using Microsoft 365 Copilot
+  across Word, PowerPoint, Outlook, Excel, and Edge.
+  You can now delegate your TPS reports to an AI and spend the afternoon looking busy.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Streamline business workflows with AI chat"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Streamline business workflows with AI chat

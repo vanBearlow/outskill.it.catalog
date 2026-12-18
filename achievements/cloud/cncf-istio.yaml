@@ -1,0 +1,23 @@
+slug: cncf-istio
+title: "Sidecar Named Desire"
+description: >
+  You manage application traffic, service identity, and observability through an Istio
+  service mesh. You connect configuration to the behavior of real services and troubleshoot
+  the extra layer you deliberately introduced. The sidecars are everywhere, quietly doing
+  their work, like infrastructure's answer to a very persistent supporting cast.
+category: cloud
+rarity: rare
+points: 30
+certName: Istio Certified Associate (ICA)
+imageUrl: https://images.credly.com/images/d7d4ddc8-7df8-4c03-9343-507b51e0ef99/image.png
+triggerLabel: credly.profile
+exam:
+  code: ICA
+  vendor: linux-foundation
+  durationMinutes: 120
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/istio-certified-associate-ica/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Istio Certified Associate

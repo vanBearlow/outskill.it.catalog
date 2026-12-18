@@ -1,0 +1,19 @@
+slug: ccie-security
+title: "I Am the Law"
+description: >
+  You design, integrate, and troubleshoot network security across a complex environment,
+  keeping policy and enforcement aligned as requirements change. You follow a problem across
+  the controls instead of assuming the firewall is always the whole story. The policy engine
+  does not write itself, but it has acquired a very determined operator.
+category: networking
+rarity: epic
+points: 100
+certName: CCIE Security
+imageUrl: https://images.credly.com/images/726a322c-efb3-42d7-b87e-8ce8a587ec57/cisco_ccie_security.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CCIE Security

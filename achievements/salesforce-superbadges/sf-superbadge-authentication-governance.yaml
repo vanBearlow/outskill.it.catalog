@@ -1,0 +1,16 @@
+slug: sf-superbadge-authentication-governance
+title: "The Login Police"
+description: >
+  You govern sign-in behavior with multi-factor requirements, session controls, and login
+  policies that apply consistently across the org. Exceptions need a reason, and access
+  needs evidence. A familiar name in the login box is a starting point, not an
+  authentication strategy.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Authentication Governance'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_governing_authentication_sbu/c098eb671a4d4b9c8a568f9ef70e500a_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Authentication Governance

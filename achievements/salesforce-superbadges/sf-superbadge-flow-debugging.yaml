@@ -1,0 +1,16 @@
+slug: sf-superbadge-flow-debugging
+title: "It Worked on My Sandbox"
+description: >
+  You inspect execution details, test inputs, and follow decision paths until a failed
+  automation has an explanation you can reproduce. A fix addresses the cause rather than
+  merely making the error disappear. "It worked in the sandbox" is now the opening clue, not
+  the closing argument.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Flow Debugging'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_flow_debugging_sbu/b82cb3c0fed361b9cc3898fb221045fa_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Flow Debugging

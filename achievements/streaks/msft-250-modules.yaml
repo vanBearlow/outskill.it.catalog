@@ -1,0 +1,19 @@
+slug: msft-250-modules
+title: Module Marathoner
+description: >
+  250 Microsoft Learn modules completed. You've seen every diagram, clicked
+  every sandbox, and still came back for more.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: MSFT_MODULES
+  atLeast: 250
+series:
+  key: msft-modules
+  kind: tier
+  label: "Microsoft Modules"
+  tier: 2
+  tierLabel: "250 modules"

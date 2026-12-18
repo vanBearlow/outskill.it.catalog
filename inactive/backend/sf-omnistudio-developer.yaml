@@ -1,0 +1,15 @@
+slug: sf-omnistudio-developer
+title: DataRaptor Wrangler
+description: >
+  Certified to build custom OmniStudio solutions — DataRaptors, Integration
+  Procedures, OmniScripts, and FlexCards for industry cloud accelerators.
+  You know the difference between an Extract and a Transform. Most don't.
+category: backend
+rarity: rare
+points: 25
+certName: "Salesforce Certified OmniStudio Developer"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified OmniStudio Developer

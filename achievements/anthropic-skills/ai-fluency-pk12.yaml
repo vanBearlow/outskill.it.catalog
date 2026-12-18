@@ -1,0 +1,14 @@
+slug: ai-fluency-pk12
+title: "No Child Left Unprompted"
+description: >
+  You bring Claude into the classroom the responsible way, teach kids to think with AI  instead of hiding behind it, and somehow keep thirty of them on task at once.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: AI Fluency for pK–12 Educators
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: AI Fluency for pK–12 Educators

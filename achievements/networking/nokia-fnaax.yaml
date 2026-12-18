@@ -1,0 +1,22 @@
+slug: nokia-fnaax
+title: "Programmable Photons"
+description: >
+  You orchestrate and automate broadband access using Nokia Altiplano northbound interfaces.
+  Crafting RESTCONF and NETCONF integrations, modeling device states in YANG, and engineering
+  declarative workflows bridge physical access hardware to modern cloud operations.
+category: networking
+rarity: epic
+points: 60
+certName: Nokia Certified Fixed Networks Altiplano Automation Expert (FNAAX)
+imageUrl: https://images.credly.com/images/ae0a46a4-88e4-46cf-bbaa-ec5f10809aa6/blob
+triggerLabel: credly.profile
+exam:
+  code: 4A0-F13
+  vendor: nokia
+  title: Nokia Fixed Networks Altiplano Automation Expert Composite
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/altiplano-automation-expert-composite/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Certified Fixed Networks Altiplano Automation Expert

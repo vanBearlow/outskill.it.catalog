@@ -1,0 +1,31 @@
+slug: az-802-windows-server
+title: "Have You Tried Hybrid Mode"
+description: >
+  You manage on-premises Windows Server environments alongside Azure hybrid services,
+  keeping administration consistent across both sides of the connection. You understand how
+  local infrastructure and cloud capabilities support the same operational requirements. The
+  answer is no longer just 'turn it off and on again'; now there is a hybrid option.
+category: devops
+rarity: rare
+points: 30
+certName: 'AZ-802: Windows Server Hybrid Administrator'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AZ-802
+  vendor: microsoft
+  certification: "Microsoft Certified: Windows Server Administrator Associate"
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/az-802/
+  betaUntil: "2026-08-31"
+rule:
+  op: OR
+  children:
+  # AZ-800 + AZ-801 earned "Windows Server Hybrid Administrator Associate";
+  # since AZ-802 Microsoft names it "Windows Server Administrator Associate".
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Windows Server Hybrid Administrator
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Windows Server Administrator Associate

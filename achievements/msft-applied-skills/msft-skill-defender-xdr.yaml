@@ -1,0 +1,15 @@
+slug: msft-skill-defender-xdr
+title: "CSI: Cyber"
+description: >
+  Validates the ability to use Microsoft Defender XDR to detect, investigate,
+  and respond to cyberthreats across endpoints using KQL.
+  Zero-day? More like zero-chance when you're running Advanced Hunting.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Defend against cyberthreats with Microsoft Defender XDR"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Defend against cyberthreats with Microsoft Defender XDR

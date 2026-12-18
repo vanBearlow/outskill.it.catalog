@@ -1,0 +1,15 @@
+slug: mulesoft-hyperautomation
+title: The Automation Overlord
+description: >
+  Certified MuleSoft Hyperautomation Developer — RPA, intelligent document
+  processing, and end-to-end workflow automation that goes beyond API
+  integration into human-task elimination. You automate the automators.
+category: devops
+rarity: rare
+points: 25
+certName: "MuleSoft Certified Hyperautomation Developer"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: MuleSoft Certified Hyperautomation Developer

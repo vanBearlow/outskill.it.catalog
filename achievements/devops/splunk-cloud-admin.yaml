@@ -1,0 +1,20 @@
+slug: splunk-cloud-admin
+title: Someone Else's Splunk (Managed Well)
+description: >
+  You onboard enterprise data sources, configure index routing, and manage tenant workloads across
+  cloud-hosted search tiers. Keeping pipelines healthy requires balancing user queries against
+  resource limits before performance degrades. You don't manage physical servers anymore;
+  you manage the humans who think the cloud manages itself.
+category: devops
+rarity: rare
+points: 30
+certName: "Splunk Cloud Certified Admin (SPLK-1005)"
+imageUrl: "https://images.credly.com/images/dfce1613-ad7b-4bfd-b173-98902167d45a/20-14376-SPLK-Certification-Badge-Youracclaim.com-101_Splunk-Cloud-Certified-Admin.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-1005
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Cloud Certified Admin

@@ -1,0 +1,14 @@
+slug: gcp-develop-google-cloud-network
+title: "Network Cultivator"
+description: >
+  Validates the ability to extend and evolve a Google Cloud network architecture with advanced routing, interconnect options, and hybrid connectivity. Your network grows, adapts, and never goes down at the wrong moment.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Develop your Google Cloud Network Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Develop your Google Cloud Network"

@@ -1,0 +1,23 @@
+slug: gcp-workspace-admin
+title: "Identity Theft Is Not a Joke, Jim!"
+description: >
+  You manage Workspace users, policies, and shared drives, connecting access decisions to
+  how an organization actually collaborates. You keep account administration and content
+  sharing consistent as teams change. Your calm authority comes from having personally
+  revoked edit access from the person who deleted the company all-hands document.
+category: cloud
+rarity: rare
+points: 30
+certName: Associate Google Workspace Administrator
+imageUrl: https://images.credly.com/images/2a0b01fd-ef7b-4b82-b4d3-395df951f389/blob
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/associate-google-workspace-administrator
+  betaUntil: "2024-11-12"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Google Workspace Administrator
+

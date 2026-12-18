@@ -1,0 +1,24 @@
+slug: canonical-using-ubuntu-server
+title: "The /etc/init.d Survivor"
+description: >
+  You deploy and administer Ubuntu Server, managing jobs, services, and security while
+  investigating the faults that appear in real environments. You use the terminal to make
+  deliberate changes and verify their effects. The SSH session is calm because you know what
+  the command does, not because the server is forgiving.
+category: devops
+rarity: rare
+points: 30
+certName: Using Ubuntu Server
+imageUrl: https://images.credly.com/images/685d2daa-ca07-4625-970c-20be550540c0/blob
+triggerLabel: credly.profile
+exam:
+  vendor: canonical
+  title: Using Ubuntu Server
+  durationMinutes: 90
+  deliveredBy: vendor
+  bookingUrl: https://academy.canonical.com/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Using Ubuntu Server
+

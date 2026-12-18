@@ -1,0 +1,16 @@
+slug: sf-superbadge-flow-data-collections-optimization
+title: "Fewer Loops, More Glory"
+description: >
+  You streamline how automations assemble, filter, and process groups of records, reducing
+  repeated operations and unnecessary iteration. The same business outcome arrives with less
+  work for the platform. The collection still gets handled; it simply stops taking the
+  scenic route through every element.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Flow Data Collections Optimization'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_collections_optimization_sbu/554ba2a5f2da8276d937307870c9145a_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Flow Data Collections Optimization

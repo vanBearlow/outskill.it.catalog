@@ -1,0 +1,14 @@
+slug: ai-fluency-small-business
+title: "Mom-and-Pop Prompt Shop"
+description: >
+  You bring practical AI workflows to teams without an innovation department, and the  bakery's social posts have never looked better.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: AI Fluency for Small Businesses
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: AI Fluency for Small Businesses

@@ -1,0 +1,26 @@
+slug: az-401
+title: "Honey, My Agent Shipped the Build"
+description: >
+  You build delivery pipelines across Azure DevOps and GitHub that let AI agents do part of
+  the work, while the checks stay yours. You decide what an agent may change, what a gate
+  must verify, and when a person signs off before production. The agent fixed the failing
+  deploy at 3 a.m., and the pager still has your name on it.
+category: devops
+rarity: epic
+points: 60
+certName: 'AZ-401: Microsoft Certified: Agentic DevOps Engineer Expert'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AZ-401
+  certification: "Microsoft Certified: Agentic DevOps Engineer Expert"
+  vendor: microsoft
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/az-401/
+  requiresAnyOf:
+    - azure-administrator
+    - azure-developer
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Agentic DevOps Engineer Expert

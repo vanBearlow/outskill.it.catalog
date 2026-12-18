@@ -1,0 +1,17 @@
+slug: golden-kubestronaut
+title: A Badge Far, Far Away
+description: >
+  All {requiredCount} certifications in the CNCF galaxy: Kubernetes core,
+  observability, service mesh, GitOps, policy, platform engineering, and LFCS
+  holding it up. The Linux Foundation calls this Golden Kubestronaut. Your
+  partner called it insanity.
+category: feats-of-strength
+rarity: legendary
+points: 250
+reward: "Golden Kubestronaut"
+imageUrl: "https://www.cncf.io/wp-content/uploads/2025/04/golden-kubestronaut-color.svg"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [cka, ckad, cks, kcna, kcsa, cncf-prometheus, cncf-istio, cncf-cilium, cncf-argo, cncf-gitops, cncf-backstage, cncf-opentelemetry, cncf-kyverno, lf-cnpa, lf-cnpe, lf-lfcs]
+

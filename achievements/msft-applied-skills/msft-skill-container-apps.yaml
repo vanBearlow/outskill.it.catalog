@@ -1,0 +1,15 @@
+slug: msft-skill-container-apps
+title: "Microservice With a Smile"
+description: >
+  Validates the ability to deploy cloud-native applications using Azure Container
+  Apps, including CI/CD pipelines, scaling, and revision management.
+  The orchestrator is someone else's problem now.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Deploy cloud-native apps using Azure Container Apps"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Deploy cloud-native apps using Azure Container Apps

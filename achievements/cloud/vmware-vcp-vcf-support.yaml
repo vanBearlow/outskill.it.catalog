@@ -1,0 +1,19 @@
+slug: vmware-vcp-vcf-support
+title: "vSOS: Virtual Support of Salvation"
+description: >
+  You troubleshoot Cloud Foundation environments end to end, following symptoms across the
+  layers instead of assuming the first warning identifies the cause. You turn what you learn
+  into repeatable support procedures and tested recovery steps. Your runbooks have runbooks,
+  and neither set exists merely to fill a shared drive.
+category: cloud
+rarity: epic
+points: 60
+certName: 'VCP-VCF Support: VMware Cloud Foundation Support'
+imageUrl: https://images.credly.com/images/2709307c-75e0-4ebe-b271-e2621d1f2b9b/blob
+triggerLabel: credly.profile
+exam:
+  vendor: vmware
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: VMware Cloud Foundation Support

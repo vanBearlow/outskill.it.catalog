@@ -1,0 +1,17 @@
+slug: aws-agentic-ai-demonstrated
+title: "Westworld"
+description: >
+  You build, orchestrate, and govern autonomous AI agents across AWS services, proving
+  your architecture under a timed live-sandbox clock. Designing reliable tool-calling and
+  evaluation loops takes precedence over wishful prompt engineering. You didn't just read
+  about AI agents; you actually made them do things.
+category: aws-skills
+rarity: common
+points: 10
+certName: "AWS Agentic AI Demonstrated"
+imageUrl: "https://images.credly.com/images/6f40bf38-1725-40d8-99a2-f6bb1bafec0e/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AWS Agentic AI Demonstrated"

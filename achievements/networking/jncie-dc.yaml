@@ -1,0 +1,21 @@
+slug: jncie-dc
+title: "The Fabric Speaks Through You"
+description: >
+  You build and troubleshoot complex multi-tenant data center fabrics, bringing
+  configuration details together into a working environment under demanding requirements.
+  The individual features need to cooperate as a system rather than simply appear in the
+  configuration. The fabric works, the traffic has a path, and the line cards have become
+  strangely reassuring company.
+category: networking
+rarity: epic
+points: 100
+certName: Juniper Networks Certified Expert, Data Center (JNCIE-DC)
+imageUrl: https://images.credly.com/images/8817f7f5-2d3d-473d-ba38-4b557d4cde71/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIE-DC
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIE-DC

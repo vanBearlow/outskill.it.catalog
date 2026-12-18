@@ -1,0 +1,15 @@
+slug: intro-mcp
+title: "Context Is Everything"
+description: >
+  Servers, tools, and resources: you wire models to the outside world through MCP
+  instead of copy-pasting JSON like it is 2023.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Introduction to Model Context Protocol
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Introduction to Model Context Protocol

@@ -1,0 +1,17 @@
+slug: aws-mlops-demonstrated
+title: "Ops! I Trained It Again"
+description: >
+  You deploy foundation models, manage fine-tuning pipelines, configure endpoint autoscaling,
+  and wire up model observability in SageMaker. Packaging artifacts and monitoring drift under
+  a timed lab clock proves your deployment works when it counts. You shipped the model, watched
+  it misbehave in production, and retrained it: the circle of MLOps life.
+category: aws-skills
+rarity: common
+points: 10
+certName: "AWS MLOps Demonstrated"
+imageUrl: "https://images.credly.com/images/60d4b86c-cbec-4d31-aeb1-5e86864305a1/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AWS MLOps Demonstrated"

@@ -1,0 +1,20 @@
+slug: trailhead-25-badges
+title: "Trailhead: 25 Badges"
+description: >
+  Awarded for earning 25 badges on Salesforce Trailhead, marking the milestone where
+  learning becomes a habit. Reaching Adventurer rank shows consistent commitment to
+  growing your Salesforce skills.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://res.cloudinary.com/trailhead/image/upload/public-trailhead/assets/images/ranks/adventurer.png"
+triggerLabel: salesforce.trailhead
+rule:
+  op: TRAILHEAD_BADGES
+  atLeast: 25
+series:
+  key: trailhead-badges
+  kind: tier
+  label: "Trailhead Badges"
+  tier: 1
+  tierLabel: "25 badges"

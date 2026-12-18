@@ -1,0 +1,20 @@
+slug: splunk-enterprise-security-admin
+title: Notable Events Only
+description: >
+  You administer Splunk Enterprise Security by managing correlation searches, identity lookups,
+  threat intelligence feeds, and risk-based alerting frameworks. Tuning out benign anomalies
+  ensures the security operations team only gets woken up for genuine emergencies. Your SIEM
+  surfaces what matters and silences what doesn't; the ratio is the hard part.
+category: security
+rarity: epic
+points: 60
+certName: "Splunk Enterprise Security Certified Admin (SPLK-3001)"
+imageUrl: "https://images.credly.com/images/dedbc2bf-dfb8-4034-9a07-f655744b1ff4/20-14376-SPLK-Certification-Badge-Youracclaim.com-101_Splunk-Enterprise-Security-Certified-Admin.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-3001
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Enterprise Security Certified Admin

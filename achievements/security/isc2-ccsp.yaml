@@ -1,0 +1,20 @@
+slug: isc2-ccsp
+title: "Head in the Cloud (Security-First)"
+description: >
+  You evaluate cloud architecture, data protection, operational responsibilities, and
+  compliance across service models. Security decisions follow the workload and its risks
+  rather than a single provider's console layout. The threat model has enough detail to
+  explain who protects what when the infrastructure belongs to somebody else.
+category: security
+rarity: epic
+points: 60
+certName: Certified Cloud Security Professional (CCSP)
+imageUrl: https://images.credly.com/images/38b12225-5b48-44e1-8750-20928cc595ea/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: isc2
+  code: CCSP
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Certified Cloud Security Professional

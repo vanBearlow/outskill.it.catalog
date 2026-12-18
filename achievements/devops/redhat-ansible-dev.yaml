@@ -1,0 +1,20 @@
+slug: redhat-ansible-dev
+title: "Idempotency Is a Lifestyle"
+description: >
+  You develop Ansible Content Collections, reusable roles, and tests that keep automation
+  understandable as it grows. You describe the desired result and make repeated execution
+  behave predictably rather than accumulating side effects. Running the playbook twice
+  changes nothing unexpected. That is the point, and that is the art.
+category: devops
+rarity: rare
+points: 30
+certName: Red Hat Certified Specialist in Developing Automation with Ansible (EX374)
+imageUrl: https://images.credly.com/images/5bf013c6-fcb7-40cf-94d8-79a2320fee5f/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: red-hat
+  code: EX374
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Red Hat Certified Specialist in Developing Automation

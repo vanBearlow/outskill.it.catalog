@@ -1,0 +1,29 @@
+slug: azure-devops-expert
+title: "Honey, I Shipped the Build"
+description: >
+  You connect repositories, build pipelines, work tracking, and test plans into a dependable
+  delivery process on Azure. Releases have a path from change to production, with checks
+  that mean something along the way. Shipping becomes the boring part of the day, which is
+  exactly what the rest of the team wanted.
+category: devops
+rarity: epic
+points: 60
+retiredAt: "2027-02-01"
+certName: 'AZ-400: Designing and Implementing Microsoft DevOps Solutions'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AZ-400
+  certification: "Microsoft Certified: DevOps Engineer Expert"
+  title: "Designing and Implementing Microsoft DevOps Solutions"
+  vendor: microsoft
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/az-400/
+  requiresAnyOf:
+    - azure-administrator
+    - azure-developer
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: DevOps Engineer Expert
+  notContains: Agentic

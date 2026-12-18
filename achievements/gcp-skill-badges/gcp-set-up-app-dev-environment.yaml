@@ -1,0 +1,14 @@
+slug: gcp-set-up-app-dev-environment
+title: "Dev Environment, Assembled"
+description: >
+  Validates the ability to configure a complete application development environment on Google Cloud including APIs, service accounts, and development tooling. You've assembled your cloud workbench; now build something.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Set Up an App Dev Environment on Google Cloud Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "App Dev Environment on Google Cloud"

@@ -1,0 +1,21 @@
+slug: oci-2025-networking-professional
+title: "Ping and Prejudice"
+description: >
+  You design and operate Oracle Cloud networks with VCNs, FastConnect, load balancers, and
+  network security controls. Connectivity and policy need to support the workload together
+  rather than become separate troubleshooting queues. The subnets do not actually tremble,
+  but the routing decisions have become much harder to hide from you.
+category: networking
+rarity: epic
+points: 60
+certName: Oracle Cloud Infrastructure 2025 Certified Networking Professional (1Z0-1124-25)
+imageUrl: https://brm-workforce.oracle.com/pdf/certview/images/OCI25NWOCP.png
+triggerLabel: oracle.certs
+retiredAt: '2026-05-29'
+exam:
+  vendor: oracle
+  code: 1Z0-1124-25
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: Cloud Infrastructure 2025 Certified Networking Professional

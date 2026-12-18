@@ -1,0 +1,15 @@
+slug: sf-superbadge-data-stream-fundamentals
+title: "Streaming, No Subscription Required"
+description: >
+  You connect source data to the platform, configure ingestion, and verify that incoming
+  records arrive in a usable form. A working stream needs more than a connection that was
+  green once. The data keeps moving, and the next team can see where it came from.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Data Stream Fundamentals'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-data-stream-fundamentals-sbu/5cfe65afcba56a4ff85a39f59e659807_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Data Stream Fundamentals

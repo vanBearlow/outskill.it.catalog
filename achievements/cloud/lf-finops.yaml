@@ -1,0 +1,22 @@
+slug: lf-finops
+title: "Show Me the Money (Optimised)"
+description: >
+  You connect cloud spending to business value through shared accountability, useful cost
+  data, and collaboration between engineering and finance. You can distinguish a sensible
+  optimization from a saving that simply moves the problem elsewhere. The bill now has an
+  explanation, and the explanation is not just 'more traffic.'
+category: cloud
+rarity: rare
+points: 30
+certName: FinOps Certified Practitioner (FOCP)
+imageUrl: https://images.credly.com/images/08a5010a-0c0a-448c-981e-c116fedd380c/image.png
+triggerLabel: credly.profile
+exam:
+  code: FOCP
+  vendor: linux-foundation
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/certified-finops/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: FinOps Certified Practitioner

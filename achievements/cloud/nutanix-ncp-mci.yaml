@@ -1,0 +1,20 @@
+slug: nutanix-ncp-mci
+title: "Multipass"
+description: >
+  You deploy and manage Nutanix infrastructure across on-premises and cloud environments,
+  keeping the operational model consistent as workloads move. Compute, storage, and
+  management choices need to support one another rather than compete for attention. One
+  cluster to rule them all, one Prism to find them.
+category: cloud
+rarity: epic
+points: 60
+certName: Nutanix Certified Professional - Multicloud Infrastructure (NCP-MCI)
+imageUrl: https://images.credly.com/images/900300dc-7a22-4471-86c5-aa7e723b2d2b/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCP-MCI
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Professional - Multicloud Infrastructure

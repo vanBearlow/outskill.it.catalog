@@ -1,0 +1,24 @@
+slug: sf-field-service-consultant
+title: "The Dispatch Maestro"
+description: >
+  You configure scheduling, dispatching, work orders, and mobile workforce processes in
+  Salesforce. You connect office planning to the people carrying out work in the field,
+  where GPS lies and vans break down. Logistics is still chaos, but yours has a schedule
+  attached.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Agentforce Field Service and Operations Consultant
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Field-Service-Consultant.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Salesforce Certified Field Service Consultant
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Salesforce Certified Agentforce Field Service and Operations Consultant

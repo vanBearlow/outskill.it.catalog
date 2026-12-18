@@ -1,0 +1,15 @@
+slug: sf-data-architect
+title: Schema Sovereign
+description: >
+  Certified Salesforce Data Architect — data modeling, large data volumes,
+  archiving strategy, and keeping 50 million records from turning your org
+  into a read timeout. Every object relationship has a cost. You price them.
+category: backend
+rarity: epic
+points: 40
+certName: "Salesforce Certified Platform Data Architect"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Platform Data Architect

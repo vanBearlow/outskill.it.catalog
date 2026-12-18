@@ -1,0 +1,16 @@
+slug: googolian
+title: Googolian
+description: >
+  Every currently active Google Cloud certification, from Digital Leader to
+  every Professional track. You architect, secure, automate, and analyze on
+  GCP and you still can't explain it to your AWS friends.
+category: feats-of-strength
+rarity: legendary
+points: 200
+reward: "Googolian"
+imageUrl: "https://outskill.it/badges/Googolian.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [gcp-cloud-digital-leader, gcp-genai-leader, gcp-associate-cloud-engineer, gcp-associate-data-practitioner, gcp-workspace-admin, gcp-professional-whisperer, gcp-cloud-developer, gcp-cloud-devops, gcp-cloud-network-engineer, gcp-cloud-security, gcp-cloud-database-engineer, gcp-data-engineer, gcp-ml-engineer, gcp-security-ops-engineer, gcp-agentic-architect]
+

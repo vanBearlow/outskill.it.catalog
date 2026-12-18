@@ -1,0 +1,15 @@
+slug: msft-skill-copilot-autonomous-agents
+title: "Agents Gone Rogue (On Purpose)"
+description: >
+  Validates the ability to enhance Copilot Studio agents with autonomous capabilities,
+  including event triggers, agent flows, and error handling for agentic behavior.
+  Your agent now acts without being told to, and this time that is intentional.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Enhance agents with autonomous capabilities"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Enhance agents with autonomous capabilities

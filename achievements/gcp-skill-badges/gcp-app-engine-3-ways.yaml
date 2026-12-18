@@ -1,0 +1,14 @@
+slug: gcp-app-engine-3-ways
+title: "Serverless Trilogy"
+description: >
+  Validates the ability to deploy applications to Google App Engine using three distinct approaches: standard, flexible, and with custom runtimes. Three flavors of managed compute, one badge to prove you tried them all.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "App Engine: 3 Ways Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "App Engine: 3 Ways"

@@ -1,0 +1,14 @@
+slug: gcp-manage-kubernetes-google-cloud
+title: "Cluster Shepherd"
+description: >
+  Validates the ability to manage GKE clusters including upgrades, node pool configuration, autoscaling, and workload identity. You keep the cluster healthy so the developers can keep breaking their apps.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Manage Kubernetes in Google Cloud Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Manage Kubernetes in Google Cloud"

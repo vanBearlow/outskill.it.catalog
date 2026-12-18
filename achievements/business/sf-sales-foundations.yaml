@@ -1,0 +1,24 @@
+slug: sf-sales-foundations
+title: "Always Be Certifying"
+description: >
+  You understand how leads, opportunities, and forecasting fit into a Salesforce sales
+  pipeline. You can connect the core concepts to the work of following a deal from initial
+  interest towards a close. Glengarry Glen Ross would have been shorter with a properly
+  maintained CRM.
+category: business
+rarity: uncommon
+points: 15
+certName: Salesforce Certified Agentforce Sales Foundations
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Sales-Representative.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Salesforce Certified Sales Foundations
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Salesforce Certified Agentforce Sales Foundations

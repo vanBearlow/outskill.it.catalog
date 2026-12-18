@@ -1,0 +1,14 @@
+slug: gcp-automate-data-capture-document-ai
+title: "Paper Trail Terminated"
+description: >
+  Validates the ability to automate document ingestion and data extraction at scale using Google Cloud Document AI processors. Manually keying in forms is now a problem for past-you.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Automate Data Capture at Scale with Document AI Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Document AI"

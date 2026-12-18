@@ -1,0 +1,19 @@
+slug: vmware-vcp-vvf-admin
+title: "The Hypervisor's Apprentice"
+description: >
+  You administer vSphere Foundation environments across virtualization, storage, and
+  networking, keeping the host and workload configuration aligned. Creating a virtual
+  machine is only part of managing the platform it depends on. You can still spin one up
+  faster than most people spin up an opinion.
+category: cloud
+rarity: epic
+points: 60
+certName: 'VCP-VVF Administrator: VMware vSphere Foundation Administrator'
+imageUrl: https://images.credly.com/images/54b5aa26-3614-4a71-a01c-e7debaef129d/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: vmware
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: VMware vSphere Foundation Administrator

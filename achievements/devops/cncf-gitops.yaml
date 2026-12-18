@@ -1,0 +1,24 @@
+slug: cncf-gitops
+title: "Git Push to Production. In Prod."
+description: >
+  You use version-controlled desired state and automated reconciliation to manage
+  infrastructure and applications consistently. Changes have a reviewable history, and the
+  running environment has something definite to reconcile against. The repository is the
+  source of truth; a forgotten command typed into a production shell no longer gets the
+  final vote.
+category: devops
+rarity: rare
+points: 30
+certName: GitOps Certified Associate (CGOA)
+imageUrl: https://images.credly.com/images/7219d055-4e97-439c-b244-8fbe885fa06b/image.png
+triggerLabel: credly.profile
+exam:
+  code: CGOA
+  vendor: linux-foundation
+  durationMinutes: 90
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/certified-gitops-associate-cgoa/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: GitOps Certified Associate

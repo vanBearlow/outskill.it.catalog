@@ -1,0 +1,20 @@
+slug: redhat-rhce
+title: "Ansible-Bodied"
+description: >
+  You automate RHEL administration with Ansible, combining system roles and reusable
+  playbooks into repeatable operational work. The configuration has to be understandable and
+  safe to run again, not just successful once. You moved beyond the tutorial, and other
+  teams are now asking whether they can use your playbooks.
+category: devops
+rarity: rare
+points: 30
+certName: Red Hat Certified Engineer - RHCE (EX294)
+imageUrl: https://images.credly.com/images/7d4ee7c1-e4ef-434c-897b-7e2161243428/blob
+triggerLabel: credly.profile
+exam:
+  vendor: red-hat
+  code: EX294
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Red Hat Certified Engineer

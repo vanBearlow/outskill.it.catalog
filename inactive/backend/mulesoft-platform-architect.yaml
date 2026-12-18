@@ -1,0 +1,15 @@
+slug: mulesoft-platform-architect
+title: The API Economy Architect
+description: >
+  Certified MuleSoft Platform Architect — Anypoint Platform governance, API
+  strategy, runtime fabric deployment, and enterprise integration architecture.
+  You don't build APIs. You build the platform that builds APIs.
+category: backend
+rarity: epic
+points: 45
+certName: "MuleSoft Certified Platform Architect"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: MuleSoft Certified Platform Architect

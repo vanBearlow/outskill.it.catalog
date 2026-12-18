@@ -1,0 +1,18 @@
+slug: google-project-management
+title: "The Triple Constraint"
+description: >
+  You steer deliverables from project charters and work breakdown structures all the way
+  through retrospectives and formal closing documentation. You balance budgets, align
+  stubborn stakeholders, and mitigate risks before scope creep can turn a single milestone
+  into a runaway crisis.
+category: business
+rarity: common
+points: 10
+certName: "Google Project Management Certificate"
+imageUrl: "https://images.credly.com/images/c3ce934c-ea35-4c7d-9319-578209747fb7/image.png"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Project Management Certificate"

@@ -1,0 +1,24 @@
+slug: canonical-using-linux-terminal
+title: "apt-get certified"
+description: >
+  You navigate the Ubuntu terminal, manage files and permissions, work with users and
+  groups, and perform routine system maintenance. The command line is an interface you can
+  reason about rather than a place to paste hopeful incantations. You know what the command
+  does before adding sudo to the front.
+category: devops
+rarity: common
+points: 10
+certName: Using Linux Terminal
+imageUrl: https://images.credly.com/images/87d21350-6463-4247-9611-438d67e12dab/blob
+triggerLabel: credly.profile
+exam:
+  vendor: canonical
+  title: Using Linux Terminal
+  durationMinutes: 75
+  deliveredBy: vendor
+  bookingUrl: https://academy.canonical.com/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Using Linux Terminal
+

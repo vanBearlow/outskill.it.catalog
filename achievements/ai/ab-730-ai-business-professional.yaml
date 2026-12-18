@@ -1,0 +1,25 @@
+slug: ab-730-ai-business-professional
+title: "Working 9 to AI"
+description: >
+  You use Microsoft 365 Copilot across everyday business workflows, from meeting preparation
+  and document drafting to the emails you should have just not sent. You turn useful prompts
+  into useful work while checking the result before passing it on. The AI helps; the
+  judgement is still on you.
+category: ai
+rarity: uncommon
+points: 15
+certName: "AB-730: AI Business Professional"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/ai-business-professional.svg"
+triggerLabel: microsoft.learn
+exam:
+  code: AB-730
+  vendor: microsoft
+  durationMinutes: 45
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-730/
+  betaUntil: "2026-01-26"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AI Business Professional
+

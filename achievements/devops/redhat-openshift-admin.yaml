@@ -1,0 +1,21 @@
+slug: redhat-openshift-admin
+title: "Cluster Lord"
+description: >
+  You provision and administer OpenShift clusters, manage role-based access, and
+  troubleshoot the conditions that prevent workloads from running properly. The platform
+  needs consistent configuration as well as healthy nodes. The dashboard is green because
+  you investigated the problem, not because you changed the alert threshold until it stopped
+  complaining.
+category: devops
+rarity: rare
+points: 30
+certName: Red Hat Certified Specialist in OpenShift Administration (EX280)
+imageUrl: https://images.credly.com/images/e7a34dc0-feb1-44a1-b8e7-3f825faf1c8e/blob
+triggerLabel: credly.profile
+exam:
+  vendor: red-hat
+  code: EX280
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Red Hat Certified Specialist in OpenShift Administration

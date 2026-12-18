@@ -1,0 +1,20 @@
+slug: sf-b2c-commerce-developer
+title: The Storefront Whisperer
+description: >
+  Certified in Salesforce B2C Commerce Cloud development — SFRA cartridges,
+  Business Manager, controllers, and the retail customer experience that
+  justifies your cart abandonment re-engagement emails from the other cert.
+category: backend
+rarity: rare
+points: 25
+certName: "Salesforce Certified B2C Commerce Developer"
+triggerLabel: credly.profile
+rule:
+  op: OR
+  children:
+    - op: HAS_BADGE
+      matchBy: name_contains
+      value: Salesforce Certified B2C Commerce Cloud Developer
+    - op: HAS_BADGE
+      matchBy: name_contains
+      value: Salesforce Certified B2C Commerce Developer

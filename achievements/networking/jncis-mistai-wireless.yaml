@@ -1,0 +1,21 @@
+slug: jncis-mistai-wireless
+title: "Thin Air Support"
+description: >
+  You plan and tune wireless networks using RF design, radio resource management,
+  service-level expectations, and location services. You use Marvis and telemetry to
+  distinguish infrastructure problems from the environment around a client. The Wi-Fi may be
+  fine, but the user in the elevator still deserves an explanation grounded in radio
+  behavior.
+category: networking
+rarity: rare
+points: 30
+certName: Juniper Networks Certified Specialist, Mist AI Wireless (JNCIS-MistAI-Wireless)
+imageUrl: https://images.credly.com/images/9dec8458-72f3-45f4-9553-2d6f1852b22b/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIS-MistAI-Wireless
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIS-MistAI-Wireless

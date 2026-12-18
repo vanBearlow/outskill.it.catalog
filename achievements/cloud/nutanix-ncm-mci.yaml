@@ -1,0 +1,20 @@
+slug: nutanix-ncm-mci
+title: "Single Pane, No Gain"
+description: >
+  You work through complex multicloud infrastructure scenarios, applying operational
+  knowledge to configuration, troubleshooting, and design decisions on Nutanix. The
+  practical work has to hold together as a system, not just as a set of correct answers. You
+  did not simply click next; you made the environment behave.
+category: cloud
+rarity: epic
+points: 50
+certName: Nutanix Certified Master - Multicloud Infrastructure (NCM-MCI)
+imageUrl: https://images.credly.com/images/1f0293ae-3d8d-4d74-99fa-8374e61e2c34/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCM-MCI
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Master - Multicloud Infrastructure

@@ -1,0 +1,20 @@
+slug: redhat-ansible-network
+title: "The Network Bends to the Playbook"
+description: >
+  You automate routers, switches, and firewalls with Ansible network modules, turning
+  configuration tasks into repeatable roles and playbooks. You check the resulting state
+  instead of assuming a successful script means a correct network. Manual CLI work is no
+  longer the default answer; you have a role for that.
+category: networking
+rarity: rare
+points: 30
+certName: Red Hat Certified Specialist in Ansible Network Automation (EX457)
+imageUrl: https://images.credly.com/images/4c31b83c-3570-4fed-9bb3-8518a6eb81ca/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: red-hat
+  code: EX457
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Red Hat Certified Specialist in Ansible Network Automation

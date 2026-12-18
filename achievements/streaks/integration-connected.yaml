@@ -1,0 +1,14 @@
+slug: integration-connected
+title: Patch Me Through
+description: >
+  First provider wired into the switchboard. Years of credentials just stopped
+  living in a folder called certs_final_v2 and started answering for
+  themselves.
+category: streaks
+rarity: common
+points: 5
+imageUrl: "https://outskill.it/badges/Patchmethrough.webp"
+triggerLabel: outskill.it
+rule:
+  op: PLATFORM_MILESTONE
+  event: integration-connected

@@ -1,0 +1,25 @@
+slug: dp-600-fabric-analytics
+title: "One Fabric to Rule Them All"
+description: >
+  You build analytics solutions across Fabric lakehouses, data pipelines, and semantic
+  models, connecting preparation to the reports people actually use. The data needs a
+  consistent meaning as well as a place to live. One platform to ingest them all and in the
+  workspace bind them.
+category: data
+rarity: rare
+points: 30
+certName: 'DP-600: Implementing Analytics Solutions Using Microsoft Fabric'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: DP-600
+  certification: "Microsoft Certified: Fabric Analytics Engineer Associate"
+  title: "Implementing Analytics Solutions Using Microsoft Fabric"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-600/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Fabric Analytics Engineer

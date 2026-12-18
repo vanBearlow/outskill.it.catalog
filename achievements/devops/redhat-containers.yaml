@@ -1,0 +1,29 @@
+slug: redhat-containers
+title: "Containerised Souls"
+description: >
+  You build, run, and manage OCI-compliant containers on RHEL, working with images and
+  runtime configuration through Podman. You understand the boundary between the application
+  and its environment rather than assuming packaging makes operational questions disappear.
+  The container runs without Docker, and the tools have no opinion about your previous
+  habits.
+category: devops
+rarity: rare
+points: 30
+certName: Red Hat Certified Specialist in Containers (EX188)
+imageUrl: https://images.credly.com/images/3101e76a-194b-491f-9e68-ce33ed7119e2/blob
+triggerLabel: credly.profile
+# EX188 was rebranded to "Red Hat Certified Developer in Cloud-native
+# Applications"; older badges still carry the "Specialist in Containers" name,
+# so match either.
+exam:
+  vendor: red-hat
+  code: EX188
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Red Hat Certified Specialist in Containers
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Developer in Cloud-native Applications

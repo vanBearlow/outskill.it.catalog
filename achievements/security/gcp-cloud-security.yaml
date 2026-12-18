@@ -1,0 +1,21 @@
+slug: gcp-cloud-security
+title: "Default Deny"
+description: >
+  You protect Google Cloud resources with carefully scoped identities, network boundaries,
+  and controls around sensitive data. IAM policies and VPC Service Controls become parts of
+  an enforceable design rather than isolated checkboxes. Least privilege can require more
+  thought, but it should not require giving everyone everything.
+category: security
+rarity: epic
+points: 60
+certName: Professional Cloud Security Engineer
+imageUrl: https://images.credly.com/images/4ea0ec5c-6258-4c26-9282-6ed233c0c7ac/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/cloud-security-engineer
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Professional Cloud Security Engineer

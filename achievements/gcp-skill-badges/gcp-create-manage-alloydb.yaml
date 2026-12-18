@@ -1,0 +1,14 @@
+slug: gcp-create-manage-alloydb
+title: "Postgres, But Make It Cloud-Native"
+description: >
+  Validates the ability to create, configure, and manage AlloyDB for PostgreSQL instances including high availability and read pool setup. PostgreSQL's trustworthy reputation, turbocharged by Google's infrastructure.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Create and Manage AlloyDB Instances Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AlloyDB Instances"

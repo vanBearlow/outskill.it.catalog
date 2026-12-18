@@ -1,0 +1,25 @@
+slug: md-102-endpoint-admin
+title: "Device Tamer"
+description: >
+  You deploy and manage Windows endpoints, enforce compliance through Intune, and keep
+  configuration consistent across a changing device fleet. Enrollment, policy, and everyday
+  support need to work together so a managed laptop stays managed beyond its first sign-in.
+  Every device has a place; none should need to go feral.
+category: devops
+rarity: rare
+points: 30
+certName: 'MD-102: Microsoft 365 Certified: Endpoint Administrator'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: MD-102
+  certification: "Microsoft 365 Certified: Endpoint Administrator Associate"
+  title: "Endpoint Administrator"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/md-102/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Endpoint Administrator Associate

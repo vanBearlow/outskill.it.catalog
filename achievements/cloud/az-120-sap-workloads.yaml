@@ -1,0 +1,25 @@
+slug: az-120-sap-workloads
+title: "Enterprise Resource Planning, Cloud Edition"
+description: >
+  You plan, migrate, and operate SAP landscapes on Azure, matching HANA sizing and
+  infrastructure choices to business requirements. High availability and recovery are part
+  of the design, not an appendix added after an outage. The system that quietly runs the
+  company has to keep doing exactly that.
+category: cloud
+rarity: rare
+points: 30
+certName: 'AZ-120: Planning and Administering Microsoft Azure for SAP Workloads'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-specialty-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AZ-120
+  certification: "Microsoft Certified: Azure for SAP Workloads Specialty"
+  title: "Planning and Administering Microsoft Azure for SAP Workloads"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/az-120/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure for SAP Workloads

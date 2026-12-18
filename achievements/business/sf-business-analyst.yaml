@@ -1,0 +1,19 @@
+slug: sf-business-analyst
+title: "Tell Me What You Want (Really, Really Want)"
+description: >
+  You elicit requirements, map user stories, and connect Salesforce solutions to real
+  business needs. You bridge the gap between what stakeholders say they want and the problem
+  the implementation actually has to solve. Translating fluent Stakeholder into English
+  remains an essential part of the job.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Business Analyst
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Business%20Analyst.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Business Analyst

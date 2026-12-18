@@ -1,0 +1,20 @@
+slug: splunk-cybersecurity-engineer
+title: Defence in Depth (With Dashboards)
+description: >
+  You engineer custom correlation rules, tune detection pipelines, and accelerate data models to
+  spot evasive adversarial behavior. Reliable detection relies on clean parsing and low search
+  latency rather than collecting alerts like trading cards. You don't wait for threats to be
+  reported; you hunt them before lunch.
+category: security
+rarity: epic
+points: 60
+certName: "Splunk Certified Cybersecurity Defense Engineer (SPLK-5002)"
+imageUrl: "https://images.credly.com/images/a0332e45-ff4d-47fa-b9a8-9c1de9e6f529/image.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-5002
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Certified Cybersecurity Defense Engineer

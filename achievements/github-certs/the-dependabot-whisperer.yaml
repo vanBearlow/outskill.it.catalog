@@ -1,0 +1,20 @@
+slug: the-dependabot-whisperer
+title: "Patch Adams"
+description: >
+  You configure secret scanning, triage code scanning alerts, and manage dependency updates
+  across repositories. Security findings become work that can be prioritized and resolved
+  rather than a growing collection of warning banners. Dependabot still has plenty to say,
+  but its suggestions now fit into a process.
+category: github-certs
+rarity: rare
+points: 30
+certName: 'GH-500: GitHub Advanced Security'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/github-advanced-security.svg
+triggerLabel: microsoft.learn
+exam:
+  vendor: github
+  code: GH-500
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: GitHub Advanced Security

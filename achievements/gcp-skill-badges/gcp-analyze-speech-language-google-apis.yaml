@@ -1,0 +1,14 @@
+slug: gcp-analyze-speech-language-google-apis
+title: "Ears and Brain, Outsourced"
+description: >
+  Validates the ability to process audio and text using Google Cloud Speech-to-Text and Natural Language APIs together in a unified pipeline. When your app needs to listen and understand, not just transcribe.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Analyze Speech and Language with Google APIs Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Speech and Language with Google APIs"

@@ -1,0 +1,20 @@
+slug: jncip-sec
+title: "Threat-Adjacent Professional"
+description: >
+  You manage advanced security policy, IDP, AppSecure, and chassis-cluster behavior so
+  threat prevention and availability support each other. You investigate how the controls
+  behave during failure as well as during a clean demonstration. Failover is useful when it
+  actually fails over, not when it simply changes which dashboard is red.
+category: networking
+rarity: epic
+points: 60
+certName: Juniper Networks Certified Professional, Security (JNCIP-SEC)
+imageUrl: https://images.credly.com/images/ab94063d-f4a1-4605-8206-adaf5ab57f95/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIP-SEC
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIP-SEC

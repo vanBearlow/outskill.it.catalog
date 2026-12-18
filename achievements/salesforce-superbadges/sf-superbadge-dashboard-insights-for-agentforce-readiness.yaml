@@ -1,0 +1,16 @@
+slug: sf-superbadge-dashboard-insights-for-agentforce-readiness
+title: "Dashboards the Agent Actually Reads"
+description: >
+  You organize dashboard components and underlying reports so an AI agent can work with
+  clear, relevant business information. Filters, access, and data context support useful
+  insights rather than confident guesses. The charts now have an audience that reads them
+  without asking for a slide deck.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Dashboard Insights for Agentforce Readiness'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/dashboard_insights_for_agentforce_readiness_superbadge_unit/d9bb3117d6bb2f1386bcfb004d6e013a_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Dashboard Insights for Agentforce Readiness

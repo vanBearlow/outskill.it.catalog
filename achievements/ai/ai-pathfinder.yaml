@@ -1,0 +1,14 @@
+slug: ai-pathfinder
+title: Trias Agentica
+description: >
+  Azure AI Fundamentals, GCP Generative AI Leader, and AWS AI Practitioner.
+  You've triangulated AI across all three clouds and emerged with three
+  distinct opinions about tokens, embeddings, and billing.
+category: ai
+rarity: rare
+points: 30
+imageUrl: "https://outskill.it/badges/TriasAgentica.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [azure-ai-fundamentals, gcp-genai-leader, aws-ai-practitioner]

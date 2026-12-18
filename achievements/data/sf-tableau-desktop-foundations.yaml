@@ -1,0 +1,19 @@
+slug: sf-tableau-desktop-foundations
+title: "Bars and Lines (Mostly Bars)"
+description: >
+  You connect Tableau Desktop to data, build clear views, and share workbooks that other
+  people can use. You understand how the source and the visual relate instead of treating a
+  chart as decoration. You have graduated from pasting everything into Excel, although the
+  stakeholders may still request an export.
+category: data
+rarity: uncommon
+points: 15
+certName: Salesforce Certified Tableau Desktop Foundations
+imageUrl: https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MACL0&oid=00DF0000000gZsu&lastMod=1746778831000
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Tableau Desktop Foundations

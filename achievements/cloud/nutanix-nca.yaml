@@ -1,0 +1,20 @@
+slug: nutanix-nca
+title: "Hyper-What Now?"
+description: >
+  You understand how hyperconverged infrastructure brings compute and storage together, and
+  how AOS and Prism support everyday administration. You can describe the platform's
+  building blocks without using a rack diagram as a substitute for an explanation. The
+  dinner-party version still loses half the table, but it is technically sound.
+category: cloud
+rarity: rare
+points: 30
+certName: Nutanix Certified Associate (NCA)
+imageUrl: https://images.credly.com/images/af456ad3-b7d9-4252-a642-181a604103b2/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCA
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Associate

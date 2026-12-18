@@ -1,0 +1,14 @@
+slug: gcp-share-data-google-data-cloud
+title: "Sharing Is Caring (Securely)"
+description: >
+  Validates the ability to share datasets across organizational boundaries using Google Cloud's data sharing mechanisms including Analytics Hub. Data generosity, with access controls: the best kind of generosity.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Share Data Using Google Data Cloud Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Share Data Using Google Data Cloud"

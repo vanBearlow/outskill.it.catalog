@@ -1,0 +1,20 @@
+slug: oci-2025-foundations
+title: "Foundations, Vintage 2025"
+description: >
+  You understand Oracle Cloud's core services, basic architecture, and pricing concepts well
+  enough to connect a workload to the resources it needs. The service catalog is becoming a
+  map rather than a wall of product names. Somewhere in Redwood Shores, Larry is nodding
+  approvingly.
+category: cloud
+rarity: uncommon
+points: 15
+certName: Oracle Cloud Infrastructure 2025 Certified Foundations Associate
+imageUrl: https://brm-workforce.oracle.com/pdf/certview/images/OCI25FNDCFA.png
+triggerLabel: oracle.certs
+retiredAt: '2026-05-29'
+exam:
+  vendor: oracle
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: Cloud Infrastructure 2025 Certified Foundations Associate

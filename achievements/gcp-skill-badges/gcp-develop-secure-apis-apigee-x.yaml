@@ -1,0 +1,14 @@
+slug: gcp-develop-secure-apis-apigee-x
+title: "API Gatekeeper"
+description: >
+  Validates the ability to design, secure, and publish APIs using Apigee X with OAuth, API keys, rate limiting, and threat protection policies. Your APIs have policies, quotas, and security, unlike most public APIs.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Develop and Secure APIs with Apigee X Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Develop and Secure APIs with Apigee X"

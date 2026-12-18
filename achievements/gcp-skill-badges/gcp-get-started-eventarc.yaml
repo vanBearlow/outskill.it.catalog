@@ -1,0 +1,14 @@
+slug: gcp-get-started-eventarc
+title: "Event Horizon Crossed"
+description: >
+  Validates foundational Eventarc skills including creating triggers, routing events between Google Cloud services, and processing CloudEvents. You've wired up the event bus; now every action has a reaction.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Get Started with Eventarc Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Get Started with Eventarc"

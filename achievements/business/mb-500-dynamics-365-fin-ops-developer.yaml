@@ -1,0 +1,25 @@
+slug: mb-500-dynamics-365-fin-ops-developer
+title: "X++ and Chill"
+description: >
+  You build extensions, customisations, and integrations for Dynamics 365 Finance and
+  Operations in X++. You turn business requirements into ERP features while working within
+  the application's development model. The language answers the question 'what if C# had
+  more bureaucracy', and you still ship the feature.
+category: business
+rarity: rare
+points: 30
+certName: 'MB-500: Microsoft Dynamics 365: Finance and Operations Apps Developer Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: MB-500
+  certification: "Microsoft Certified: Dynamics 365: Finance and Operations Apps Developer Associate"
+  title: "Microsoft Dynamics 365: Finance and Operations Apps Developer"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-500/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Finance and Operations Apps Developer

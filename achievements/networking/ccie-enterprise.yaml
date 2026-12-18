@@ -1,0 +1,19 @@
+slug: ccie-enterprise
+title: "You Are the Network"
+description: >
+  You integrate and troubleshoot complex enterprise networks, connecting routing, switching,
+  infrastructure services, and automation into an operational whole. You can explain the
+  behavior across the design rather than just the configuration of one device. The diagram
+  is no longer a wall of boxes; it is a system you can make behave.
+category: networking
+rarity: epic
+points: 100
+certName: CCIE Enterprise Infrastructure
+imageUrl: https://images.credly.com/images/838c1e62-78d4-4214-a51e-f136beabf891/CCIE_Enterprise_large.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CCIE Enterprise Infrastructure

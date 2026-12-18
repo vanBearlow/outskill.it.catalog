@@ -1,0 +1,20 @@
+slug: trailhead-200-badges
+title: "Trailhead: 200 Badges"
+description: >
+  Awarded for earning 200 badges on Salesforce Trailhead, reaching Double Star Ranger
+  rank. This elite milestone marks you as an exceptionally dedicated learner in the
+  Trailblazer community.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://res.cloudinary.com/trailhead/image/upload/public-trailhead/assets/images/ranks/double-star-ranger.png"
+triggerLabel: salesforce.trailhead
+rule:
+  op: TRAILHEAD_BADGES
+  atLeast: 200
+series:
+  key: trailhead-badges
+  kind: tier
+  label: "Trailhead Badges"
+  tier: 4
+  tierLabel: "200 badges"

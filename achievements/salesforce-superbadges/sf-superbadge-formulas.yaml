@@ -1,0 +1,16 @@
+slug: sf-superbadge-formulas
+title: "Math Without the Apex"
+description: >
+  You combine cross-object references, conditional expressions, and calculated values to
+  express business logic without writing Apex. The result has to remain readable as well as
+  correct when records change. Nested IFs may be inevitable; making the next administrator
+  fear opening them is optional.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Formulas'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_formulas_sbu/d8b1a48dd87c3e43e309002c095b2319_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Formulas

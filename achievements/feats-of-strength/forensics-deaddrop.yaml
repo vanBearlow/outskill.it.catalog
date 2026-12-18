@@ -1,0 +1,14 @@
+slug: forensics-deaddrop
+title: "Pics or It Didn't Happen"
+description: >
+  Dug a hidden flag out of an innocent-looking image, buried in the least
+  significant bits of the pixels where nobody thinks to look. No console
+  screenshots, no honor system. Proof was in the picture all along.
+category: feats-of-strength
+rarity: rare
+points: 30
+imageUrl: "https://outskill.it/badges/picsoritdidnthappen.webp"
+triggerLabel: challenge.forensics-deaddrop
+rule:
+  op: COMPLETED_CHALLENGE
+  challenge: forensics-deaddrop

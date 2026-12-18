@@ -1,0 +1,17 @@
+slug: claude-certified-architect-foundations
+title: "Enterprise-Grade Adult Supervision"
+description: >
+  You design agentic systems with orchestration, MCP tools, structured outputs, context
+  management, and reliable Claude Code workflows. Because every autonomous agent needs a
+  responsible adult with an architecture diagram.
+category: ai
+rarity: uncommon
+points: 15
+certName: "Claude Certified Architect - Foundations"
+imageUrl: "https://images.credly.com/images/f2040db3-3904-4240-8966-e87b1510bea0/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Anthropic
+  value: "Claude Certified Architect - Foundations"

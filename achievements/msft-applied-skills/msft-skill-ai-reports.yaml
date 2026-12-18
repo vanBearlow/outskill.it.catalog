@@ -1,0 +1,15 @@
+slug: msft-skill-ai-reports
+title: "My Research Agent Did My Homework"
+description: >
+  Validates the ability to generate business reports using AI research agents in
+  Microsoft Copilot, from scoping and sourcing to drafting and refining.
+  The report writes itself; you just take the credit.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Generate reports with AI research agents"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Generate reports with AI research agents

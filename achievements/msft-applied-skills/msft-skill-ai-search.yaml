@@ -1,0 +1,16 @@
+slug: msft-skill-ai-search
+title: "Search Me, I Dare You"
+description: >
+  Validates the ability to implement Azure AI Search solutions with custom skill
+  sets, enrichment pipelines, and indexed knowledge bases.
+  You trained the search engine to think; now it knows where the bodies are buried.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Implement knowledge mining with Azure AI Search"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+retiredAt: "2026-05-28"
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Implement knowledge mining with Azure AI Search

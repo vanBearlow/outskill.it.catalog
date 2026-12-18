@@ -1,0 +1,20 @@
+slug: nutanix-ncp-mca
+title: "Look Ma, No Hands"
+description: >
+  You use Nutanix Calm to turn application deployments into repeatable blueprints, runbooks,
+  and lifecycle operations across environments. You define the desired outcome and the steps
+  needed to maintain it, instead of documenting another sequence of manual clicks. You
+  declare intent and let the automation handle the repetition.
+category: cloud
+rarity: epic
+points: 60
+certName: Nutanix Certified Professional - Multicloud Automation (NCP-MCA)
+imageUrl: https://images.credly.com/images/45a90430-7001-46c5-9cb3-a9ec7dddac6c/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCP-MCA
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Professional - Multicloud Automation

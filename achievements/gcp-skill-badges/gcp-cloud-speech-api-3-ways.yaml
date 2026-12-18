@@ -1,0 +1,14 @@
+slug: gcp-cloud-speech-api-3-ways
+title: "Triple Threat Transcriber"
+description: >
+  Validates the ability to invoke the Cloud Speech API via three distinct integration patterns: REST, client libraries, and gRPC streaming. Three ways to listen, one badge to prove you nailed them all.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Cloud Speech API: 3 Ways Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Cloud Speech API: 3 Ways"

@@ -1,0 +1,18 @@
+slug: google-digital-marketing
+title: "Abandoned Cart No More"
+description: >
+  You design end-to-end customer funnels, calibrate search and display campaigns, run
+  automated email journeys, and attribute revenue without falling for vanity metrics. You
+  know what a click costs, where drop-offs happen, and how to turn a curious browser into
+  a repeat customer.
+category: business
+rarity: common
+points: 10
+certName: "Google Digital Marketing & E-commerce Certificate"
+imageUrl: "https://images.credly.com/images/fc41b07a-152e-4599-808f-56cc6fd49da5/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Digital Marketing"

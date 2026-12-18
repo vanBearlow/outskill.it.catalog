@@ -1,0 +1,16 @@
+slug: sf-superbadge-agentforce-service
+title: "Agentforce Service"
+description: >
+  You configure customer-service agents that retrieve knowledge, route cases, and escalate
+  when an automated answer is not enough. Each handoff carries the context the next person
+  needs. The conversation may start with a robot, but it should not end with the customer
+  repeating everything.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: "Superbadge: Agentforce Service"
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-agentforce-service-sbu/8b15afebd3bc004b830549d6becc8e46_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Agentforce Service

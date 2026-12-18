@@ -1,0 +1,25 @@
+slug: mb-800-dynamics-365-business-central
+title: "Small Business, Big ERP Energy"
+description: >
+  You configure finance, inventory, and project processes in Dynamics 365 Business Central.
+  You translate business requirements into an ERP implementation for organisations that have
+  outgrown their previous tools but not quite outgrown chaos. You make it work, and you make
+  it look easy.
+category: business
+rarity: rare
+points: 30
+certName: 'MB-800: Microsoft Dynamics 365 Business Central Functional Consultant Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: MB-800
+  certification: "Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate"
+  title: "Microsoft Dynamics 365 Business Central Functional Consultant"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-800/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Business Central Functional Consultant

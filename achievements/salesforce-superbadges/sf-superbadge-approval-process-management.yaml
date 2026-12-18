@@ -1,0 +1,16 @@
+slug: sf-superbadge-approval-process-management
+title: "The Rubber Stamp Department"
+description: >
+  You configure multi-step approvals, choose approvers dynamically, and define what happens
+  when a request needs escalation. Records move through a process people can trace instead
+  of disappearing between inboxes. The rubber stamp still exists, but at least it now has a
+  documented route.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Approval Process Management'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_ap_management_sbu/ea60717089dafd755b0ee249ff7664e0_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Approval Process Management

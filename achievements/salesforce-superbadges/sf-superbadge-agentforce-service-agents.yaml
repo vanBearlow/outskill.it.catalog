@@ -1,0 +1,16 @@
+slug: sf-superbadge-agentforce-service-agents
+title: "Your Call Is Important to the Agent"
+description: >
+  You customize Agentforce service agents in Agentforce Builder: prompt templates, custom
+  subagents, agent actions, and the routing that decides where each conversation goes next.
+  The agent answers the customer's question instead of reading them the FAQ. Hold music is
+  now optional.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: "Superbadge: Agentforce Service Agents"
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-agentforce-service-agents/0a89fdc229197b3a252074187f4c3a57_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Agentforce Service Agents

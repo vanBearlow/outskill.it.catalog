@@ -1,0 +1,25 @@
+slug: the-minister-of-fundamentals
+title: "The Minister of Fundamentals"
+description: >
+  You understand cloud service models and the Azure building blocks for compute, networking,
+  and storage. Resource groups, governance, and pricing now belong in the same conversation
+  rather than in separate browser tabs. You know what a resource group is, and you are not
+  afraid to say so at parties.
+category: cloud
+rarity: uncommon
+points: 15
+certName: 'AZ-900: Microsoft Azure Fundamentals'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AZ-900
+  certification: "Microsoft Certified: Azure Fundamentals"
+  title: "Microsoft Azure Fundamentals"
+  vendor: microsoft
+  durationMinutes: 45
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/az-900/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Fundamentals

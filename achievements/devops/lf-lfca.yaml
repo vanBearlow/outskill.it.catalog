@@ -1,0 +1,23 @@
+slug: lf-lfca
+title: "The Penguin Awakens"
+description: >
+  You understand the Linux, cloud, and DevOps concepts that underpin everyday infrastructure
+  work. You can connect basic system behavior to the tools and practices used to manage it,
+  instead of treating each command as an isolated trick. The terminal no longer stares back
+  blankly, and neither do you.
+category: devops
+rarity: uncommon
+points: 15
+certName: Linux Foundation Certified IT Associate (LFCA)
+imageUrl: https://outskill.it/badges/LFCA.webp
+triggerLabel: credly.profile
+exam:
+  code: LFCA
+  vendor: linux-foundation
+  durationMinutes: 90
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/linux-foundation-certified-it-associate-lfca/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Linux Foundation Certified IT Associate

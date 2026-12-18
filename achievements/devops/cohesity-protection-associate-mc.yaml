@@ -1,0 +1,19 @@
+slug: cohesity-protection-associate-mc
+title: "Nothing Lost. Ever. (Multicloud Edition)"
+description: >
+  You understand backup, replication, and recovery across cloud environments, including how
+  protected copies support a broader data protection plan. Several copies are useful only
+  when their purpose and recovery path are clear. The data lives in more than one place, and
+  you know which one to reach for when something goes wrong.
+category: devops
+rarity: common
+points: 10
+certName: Cohesity Certified Protection Associate - Multicloud
+imageUrl: https://images.credly.com/images/24061a19-b79f-4c9d-9b8c-305113a22505/blob
+triggerLabel: credly.profile
+exam:
+  vendor: cohesity
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cohesity Certified Protection Associate - Multicloud

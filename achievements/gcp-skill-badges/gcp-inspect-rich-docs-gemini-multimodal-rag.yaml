@@ -1,0 +1,14 @@
+slug: gcp-inspect-rich-docs-gemini-multimodal-rag
+title: "The Docs Have Eyes"
+description: >
+  Validates the ability to process and query complex, multimodal documents using Gemini's multimodal capabilities and Retrieval-Augmented Generation pipelines. You taught a model to read PDFs so you don't have to.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Inspect Rich Documents with Gemini Multimodality and Multimodal RAG Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Gemini Multimodality and Multimodal RAG"

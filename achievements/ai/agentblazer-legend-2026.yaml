@@ -1,0 +1,22 @@
+slug: agentblazer-legend-2026
+title: "Blazer of Glory (2026)"
+description: >
+  You architect enterprise-scale autonomous agents with complex reasoning loops and custom
+  action integrations across Salesforce. Pushing autonomous decision-making into core business
+  processes requires deep governance and zero panic when an agent takes the wheel. You pushed
+  the boundaries of enterprise agent design all through 2026.
+category: ai
+rarity: epic
+points: 60
+certName: "Agentblazer Legend 2026"
+imageUrl: "https://trailhead.salesforce.com/assets/agentblazer/agentblazer-level-3-d0cf93044b60f8ffceb4bb5237b98d21046790da89cc84bb90cd31119ec7960c.png"
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_AGENTBLAZER
+  level: 3
+  edition: "2026"
+series:
+  key: agentblazer-legend
+  kind: edition
+  label: "Blazer of Glory"
+  edition: "2026"

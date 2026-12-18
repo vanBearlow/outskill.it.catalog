@@ -1,0 +1,19 @@
+slug: vmware-vcp-vcf-admin
+title: "Cloud of Clouds"
+description: >
+  You administer the compute, storage, networking, and management layers of Cloud Foundation
+  as a complete software-defined data center. Configuration choices in one layer need to
+  make sense in the others. The stack is virtualized, the responsibilities are real, and the
+  environment is yours to keep in order.
+category: cloud
+rarity: epic
+points: 60
+certName: 'VCP-VCF Administrator: VMware Cloud Foundation Administrator'
+imageUrl: https://images.credly.com/images/027d67c2-a2e7-4132-b5cd-42eb8e311688/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: vmware
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: VMware Cloud Foundation Administrator

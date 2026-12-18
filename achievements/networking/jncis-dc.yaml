@@ -1,0 +1,20 @@
+slug: jncis-dc
+title: "Tunnel Vision"
+description: >
+  You configure EVPN-VXLAN fabrics and virtual chassis, connecting data center switching
+  choices to the way workloads communicate. You can explain the roles of the fabric and the
+  overlay rather than adding tunnels until connectivity appears. Spanning tree still has its
+  place; it simply no longer has to explain your entire architecture.
+category: networking
+rarity: rare
+points: 30
+certName: Juniper Networks Certified Specialist, Data Center (JNCIS-DC)
+imageUrl: https://images.credly.com/images/e650b29c-64b6-4324-9418-d52e4f58919a/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIS-DC
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIS-DC

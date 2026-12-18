@@ -1,0 +1,19 @@
+slug: cohesity-impl-smartfiles
+title: "Files, But Make It Intelligent"
+description: >
+  You implement unstructured data services with SmartFiles, planning NAS consolidation and
+  storage tiering around the way information is used. You connect where files live to the
+  policies that manage them over time. The file server has opinions about data placement,
+  and this time those opinions came from a design.
+category: devops
+rarity: epic
+points: 60
+certName: Cohesity Certified Implementation Professional - SmartFiles
+imageUrl: https://images.credly.com/images/bed69e8f-7384-403e-86a0-b9f32ba04c03/blob
+triggerLabel: credly.profile
+exam:
+  vendor: cohesity
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cohesity Certified Implementation Professional - SmartFiles

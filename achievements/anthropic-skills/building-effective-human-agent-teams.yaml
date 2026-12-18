@@ -1,0 +1,15 @@
+slug: building-effective-human-agent-teams
+title: "Teamwork Makes the Prompt Work"
+description: >
+  You have moved beyond a solo chat window and learned how people and
+  agents can work as a team. The stand-up just got a little more interesting.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: "Building Effective Human Agent Teams (Beta)"
+imageUrl: "https://outskill.it/badges/claude.webp"
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: "Building Effective Human Agent Teams"

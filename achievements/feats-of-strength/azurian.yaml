@@ -1,0 +1,17 @@
+slug: azurian
+title: Azurian
+description: >
+  You collected every active Microsoft certification and the whole GitHub
+  suite. Your Learn transcript needs its own scrollbar, Pearson VUE knows your
+  order, and Applied Skills didn't even make the cut. Redmond should just mail
+  you a desk.
+category: feats-of-strength
+rarity: legendary
+points: 250
+reward: "Azurian"
+imageUrl: "https://outskill.it/badges/Azurian.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [ab-100-agentic-ai-architect, ab-620-ai-agent-builder, ab-650-m365-ai-services-admin, ab-730-ai-business-professional, ab-731-ai-transformation-leader, ai-102-ai-engineer, ai-103-ai-agent-developer, ai-200-ai-cloud-developer, ai-300-mlops-engineer, azure-ai-fundamentals, azure-developer, mb-210-dynamics-365-sales, mb-220-dynamics-365-marketing, mb-230-dynamics-365-customer-service, mb-240-dynamics-365-field-service, mb-260-dynamics-365-customer-insights, mb-310-dynamics-365-finance, mb-330-dynamics-365-supply-chain, mb-335-dynamics-365-supply-chain-expert, mb-500-dynamics-365-fin-ops-developer, mb-700-dynamics-365-fin-ops-architect, mb-800-dynamics-365-business-central, mb-820-dynamics-365-business-central-dev, pl-200-power-platform-consultant, pl-500-power-automate-rpa, pl-600-power-platform-architect, pl-900-power-platform, ab-900-copilot-fundamentals, azure-administrator, azurely-certified, ms-102-m365-admin, ms-700-teams-admin, the-minister-of-fundamentals, azure-data-engineer, azure-data-fundamentals, dp-100-data-scientist, dp-300-database-admin, dp-420-cosmos-db-developer, dp-600-fabric-analytics, dp-750-databricks, dp-800-sql-ai-developer, pl-300-power-bi, az-802-windows-server, azure-devops-expert, md-102-endpoint-admin, az-700-network-engineer, azure-security-engineer, azure-security-fundamentals, sc-100-cybersecurity-architect, sc-200-security-ops, sc-300-identity-access, sc-401-info-security, sc-500-cloud-ai-security, sc-730-cyber-biz, ab-410-intelligent-apps-builder, ab-210-d365-sales-ai-consultant, ab-250-d365-contact-center-ai-engineer, ab-330-d365-scm-ai-consultant, mb-910-dynamics-365-crm-fundamentals, mb-920-dynamics-365-erp-fundamentals, azure-m365-fundamentals, ms-721-comms-engineer, az-140-virtual-desktop, az-120-sap-workloads, ai-500-multi-agent-ai-solutions, action-figure, branch-manager, co-pilot-in-command, the-dependabot-whisperer, agentic-ai-developer, the-org-herder, gh-700, az-401]
+

@@ -1,0 +1,20 @@
+slug: nutanix-ncp-cn
+title: "Pods on Bare Metal (Sort of)"
+description: >
+  You manage Kubernetes-based workloads on Nutanix infrastructure, connecting container
+  operations to the compute, storage, and networking beneath them. You understand which
+  responsibilities belong to the cluster and which belong to the platform. Containers on
+  hyperconverged infrastructure remain the compromise that makes everyone moderately happy.
+category: cloud
+rarity: epic
+points: 60
+certName: Nutanix Certified Professional - Cloud Native (NCP-CN)
+imageUrl: https://images.credly.com/images/35886aaf-ebf6-401e-9bef-699f973424d6/blob
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCP-CN
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Professional - Cloud Native

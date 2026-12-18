@@ -1,0 +1,14 @@
+slug: gcp-create-manage-bigtable
+title: "Wide Column, Wider Ambitions"
+description: >
+  Validates the ability to provision and manage Cloud Bigtable instances for high-throughput, low-latency NoSQL workloads at massive scale. When milliseconds matter and rows number in the billions, Bigtable is your arena.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Create and Manage Bigtable Instances Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Bigtable Instances"

@@ -1,0 +1,21 @@
+slug: nokia-4a0-f11
+title: "Access Controlled"
+description: >
+  You passed the Nokia Altiplano Access Controller Administration exam, verifying system
+  deployment, identity integrations, and operational troubleshooting skills.
+category: networking
+rarity: common
+points: 0
+certName: Nokia Altiplano Access Controller Administration Exam (4A0-F11)
+imageUrl: https://images.credly.com/images/778d13fc-4329-4634-88ad-ab596071f7c3/blob
+triggerLabel: credly.profile
+exam:
+  code: 4A0-F11
+  vendor: nokia
+  title: Nokia Altiplano Access Controller Administration Exam
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/altiplano-access-controller-administration/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Altiplano Access Controller Administration Exam

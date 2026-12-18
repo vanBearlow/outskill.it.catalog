@@ -1,0 +1,14 @@
+slug: gcp-monitor-log-observability
+title: "Observe and Report"
+description: >
+  Validates the ability to use Google Cloud Observability tools (Cloud Monitoring, Cloud Logging, and Cloud Trace) to gain operational visibility into distributed systems. You've made the invisible visible, one metric at a time.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Monitor and Log with Google Cloud Observability Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Cloud Observability"

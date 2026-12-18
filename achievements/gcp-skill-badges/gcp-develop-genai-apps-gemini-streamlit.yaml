@@ -1,0 +1,14 @@
+slug: gcp-develop-genai-apps-gemini-streamlit
+title: "Ship It with Streamlit"
+description: >
+  Validates the ability to develop and deploy generative AI applications using Gemini as the backend and Streamlit as the interactive frontend. Because even brilliant AI deserves a pretty face.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Develop GenAI Apps with Gemini and Streamlit Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Gemini and Streamlit"

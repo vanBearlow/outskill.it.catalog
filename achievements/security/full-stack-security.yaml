@@ -1,0 +1,12 @@
+slug: full-stack-security
+title: Full Stack of Compliance
+description: >
+  Security+ and CISSP together: you protect the stack from packet
+  level to boardroom level, and your threat model has a threat model.
+category: security
+rarity: epic
+points: 60
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [comptia-security-plus, rite-of-passage]

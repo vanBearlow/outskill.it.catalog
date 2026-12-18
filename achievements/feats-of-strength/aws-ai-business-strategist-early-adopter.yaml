@@ -1,0 +1,16 @@
+slug: aws-ai-business-strategist-early-adopter
+title: "First-Mover Advantage"
+description: >
+  AWS Certified AI Business Strategist Early Adopter. You passed AIB-C01 before
+  15 February 2027, and AWS issued a second badge to say you were early. Every
+  strategy deck calls that a moat. It is worth zero points here, which is its
+  own small lesson in valuation.
+category: feats-of-strength
+rarity: common
+points: 0
+imageUrl: "https://images.credly.com/images/b7716dcd-7fd1-4cb2-bcc8-23685f1bcdd8/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified AI Business Strategist Early Adopter

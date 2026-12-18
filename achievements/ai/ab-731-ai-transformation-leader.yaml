@@ -1,0 +1,25 @@
+slug: ab-731-ai-transformation-leader
+title: Change Management, But Make It AI
+description: >
+  You guide organisations through AI adoption by connecting strategy, culture, governance,
+  and practical business change. You work through the human side of transformation as
+  carefully as the technology, including convincing people the robots are not their enemies.
+  Spoiler: they are not. Mostly.
+category: ai
+rarity: uncommon
+points: 15
+certName: "AB-731: AI Transformation Leader"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/ai-transformation-leader.svg"
+triggerLabel: microsoft.learn
+exam:
+  code: AB-731
+  vendor: microsoft
+  durationMinutes: 45
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-731/
+  betaUntil: "2026-01-26"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AI Transformation Leader
+

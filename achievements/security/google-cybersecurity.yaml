@@ -1,0 +1,18 @@
+slug: google-cybersecurity
+title: "Triage in the SOC"
+description: >
+  You inspect packet captures, comb through SIEM event logs, automate defense tasks with
+  Python, and identify vulnerabilities across Linux workstations. You understand how
+  adversaries move through networks and apply the NIST framework to contain incidents
+  before they make the morning headlines.
+category: security
+rarity: common
+points: 10
+certName: "Google Cybersecurity Certificate"
+imageUrl: "https://images.credly.com/images/50cc91fd-d223-4ef0-a512-ab251ba7e812/image.png"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Cybersecurity Certificate"

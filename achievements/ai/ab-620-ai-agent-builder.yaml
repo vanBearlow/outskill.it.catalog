@@ -1,0 +1,21 @@
+slug: ab-620-ai-agent-builder
+title: "Copilot Studio: It's Giving Main Character Energy"
+description: >
+  You design integrated AI solutions and autonomous agents in Copilot Studio, connecting
+  tools, knowledge sources, and triggers to business workflows. You define how the pieces
+  work together, then watch your creation do exactly what you told it to do, which is
+  terrifying and wonderful in equal measure.
+category: ai
+rarity: rare
+points: 30
+certName: "AB-620: AI Agent Builder Associate"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg"
+triggerLabel: microsoft.learn
+exam:
+  code: AB-620
+  vendor: microsoft
+  betaUntil: "2026-06-14"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AI Agent Builder Associate

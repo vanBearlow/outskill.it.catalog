@@ -1,0 +1,20 @@
+slug: jncia-sec
+title: "No Country for Old Ports"
+description: >
+  You configure security zones and policies on Juniper SRX devices, connecting traffic
+  requirements to the controls that enforce them. You can explain why a flow is allowed or
+  rejected instead of opening everything until the application works. You have met the SRX,
+  and both of you agree that permit-all is not a strategy.
+category: networking
+rarity: uncommon
+points: 15
+certName: Juniper Networks Certified Associate, Security (JNCIA-SEC)
+imageUrl: https://images.credly.com/images/e8c4f4ef-72a7-4593-b01d-1be8e9b581ca/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIA-SEC
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIA-SEC

@@ -1,0 +1,16 @@
+slug: the-tricell-blueprint
+title: The Tricell Blueprint
+description: >
+  All three HashiCorp Associate certifications: Terraform, Vault, and Consul.
+  Tricell would have paid handsomely for this dossier. Perfect for locking
+  down the triad of Provisioning, Securing, and Connecting. No bioweapons
+  required, just immaculate HCL.
+category: feats-of-strength
+imageUrl: "https://outskill.it/badges/TricelInc.webp"
+rarity: rare
+points: 30
+retiredAt: "2026-07-15"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [hashi-terraform-associate, hashi-vault-associate, hashi-consul-associate]

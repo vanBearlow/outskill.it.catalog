@@ -1,0 +1,20 @@
+slug: splunk-enterprise-architect
+title: I Know Kung Fu (It's SPL)
+description: >
+  You design distributed Splunk topologies across search head clusters, indexer clusters,
+  and multi-site deployments with strict capacity requirements. Planning for peak ingestion
+  means understanding where data bottlenecks before an outage teaches you the hard way.
+  Your architecture diagram requires a second monitor and an explanatory legend.
+category: devops
+rarity: epic
+points: 60
+certName: "Splunk Enterprise Certified Architect (SPLK-2002)"
+imageUrl: "https://images.credly.com/images/e4688cd6-fb54-4993-bd26-bcfa927b0ce2/20-14376-SPLK-Certification-Badge-Youracclaim.com-101_Splunk-Enterprise-Certified-Architect.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-2002
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Enterprise Certified Architect

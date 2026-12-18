@@ -1,0 +1,19 @@
+slug: vmware-vcap-automation
+title: "Lights Out"
+description: >
+  You automate Cloud Foundation pipelines and lifecycle operations using infrastructure as
+  code and repeatable workflows. You connect provisioning to the work needed to maintain an
+  environment, rather than treating a successful deployment as the end of the job. Manual
+  deployments are for processes that have not met your automation yet.
+category: cloud
+rarity: epic
+points: 60
+certName: 'VCAP-VCF Automation: VMware Cloud Foundation 9.0 Automation'
+imageUrl: https://images.credly.com/images/2fde30ed-c6e8-4269-9d87-b38b03ed5698/blob
+triggerLabel: credly.profile
+exam:
+  vendor: vmware
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cloud Foundation Automation

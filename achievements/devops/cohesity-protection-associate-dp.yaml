@@ -1,0 +1,19 @@
+slug: cohesity-protection-associate-dp
+title: "Back It Up (With Receipts)"
+description: >
+  You understand how DataProtect backs up and restores workloads, and how routine protection
+  tasks fit into a recovery plan. You can explain why a completed backup is not the same
+  thing as a tested restore. You have checked both, which makes you unusually reassuring in
+  a room full of green status icons.
+category: devops
+rarity: common
+points: 10
+certName: Cohesity Certified Protection Associate - DataProtect
+imageUrl: https://images.credly.com/images/92a24f2b-8fb5-4305-a3ad-769bac0e3014/blob
+triggerLabel: credly.profile
+exam:
+  vendor: cohesity
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cohesity Certified Protection Associate - DataProtect

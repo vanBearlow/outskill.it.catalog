@@ -1,0 +1,20 @@
+slug: nebius-ai-solutions-architect
+title: "Three GPUs in a Trench Coat"
+description: >
+  You design end-to-end AI infrastructure on Nebius Cloud, translating machine learning
+  workload requirements into decisions about GPU compute, networking, storage,
+  performance, and cost. You explain the architectural trade-offs to stakeholders
+  and defend the choices behind the design. It is three GPUs in a trench coat.
+  Finance would like to speak to the coat.
+category: ai
+rarity: epic
+points: 60
+certName: "Nebius AI Solutions Architect Certification"
+triggerLabel: credly.profile
+exam:
+  vendor: nebius
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nebius Academy
+  value: "AI Solutions Architect"

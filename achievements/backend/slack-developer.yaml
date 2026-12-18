@@ -1,0 +1,19 @@
+slug: slack-developer
+title: The Workflow Weaver
+description: >
+  You build interactive Block Kit interfaces, wire up event APIs, and streamline daily
+  operations with custom workflow automations. Delivering tools directly into shared channels
+  cuts down context switching across the team. You automate Slack from within Slack, which
+  feels slightly recursive but very on-brand.
+category: backend
+rarity: rare
+points: 30
+certName: "Salesforce Certified Slack Developer"
+imageUrl: "https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MAHuA&oid=00DF0000000gZsu&lastMod=1746781969000"
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Slack Developer

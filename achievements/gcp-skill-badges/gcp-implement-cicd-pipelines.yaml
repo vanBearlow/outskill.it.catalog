@@ -1,0 +1,14 @@
+slug: gcp-implement-cicd-pipelines
+title: "Push It Real Good"
+description: >
+  Validates the ability to build and manage CI/CD pipelines on Google Cloud using Cloud Build, Artifact Registry, and Cloud Deploy for continuous delivery. Your code goes from commit to production without a single manual step, mostly.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Implement CI/CD Pipelines on Google Cloud Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "CI/CD Pipelines on Google Cloud"

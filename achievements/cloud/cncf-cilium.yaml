@@ -1,0 +1,23 @@
+slug: cncf-cilium
+title: "Layer 3 Is My Love Language"
+description: >
+  You use eBPF-powered networking to connect, observe, and secure Kubernetes workloads with
+  Cilium. Network policy is something you can inspect and reason about, not just a rule
+  applied before hoping traffic still flows. You follow the packets into the kernel and pay
+  no iptables tax.
+category: cloud
+rarity: rare
+points: 30
+certName: Cilium Certified Associate (CCA)
+imageUrl: https://images.credly.com/images/729367b3-0344-4b00-a6da-53e1807f808a/image.png
+triggerLabel: credly.profile
+exam:
+  code: CCA
+  vendor: linux-foundation
+  durationMinutes: 90
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/cilium-certified-associate-cca/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cilium Certified Associate

@@ -1,0 +1,21 @@
+slug: nokia-4a0-f12
+title: "Optical Operations Composite"
+description: >
+  You passed the Nokia Fiber Access Networks Operation Composite exam, covering advanced
+  operation, maintenance, and diagnostics across fixed fiber access systems.
+category: networking
+rarity: common
+points: 0
+certName: Nokia Fiber Access Networks Operation Composite Exam (4A0-F12)
+imageUrl: https://images.credly.com/images/da9ed3d2-cc9e-4ae7-a9d8-b8d7dbcfc760/blob
+triggerLabel: credly.profile
+exam:
+  code: 4A0-F12
+  vendor: nokia
+  title: Nokia Fiber Access Networks Operation Composite Exam
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/fiber-access-networks-operation-composite/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Fiber Access Networks Operation Composite Exam

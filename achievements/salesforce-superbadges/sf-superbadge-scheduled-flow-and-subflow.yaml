@@ -1,0 +1,16 @@
+slug: sf-superbadge-scheduled-flow-and-subflow
+title: "Cron Job's Salesforce Cousin"
+description: >
+  You schedule recurring automation and move shared logic into reusable components with
+  explicit inputs and outputs. Repeated business tasks run on time without multiplying
+  almost-identical flows. The family resemblance is intentional, and changing one shared
+  component no longer requires hunting through seventeen cousins.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Scheduled Flow and Subflow'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_scheduled_and_subflows_sbu/7ea7e2b796a337b0ba2583d2f2adfd44_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Scheduled Flow and Subflow

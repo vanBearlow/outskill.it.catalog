@@ -1,0 +1,20 @@
+slug: comptia-data-ai
+title: "Feed Me Seymour"
+description: >
+  You connect AI and machine learning concepts to practical data workflows, understanding
+  how training data, model choices, and evaluation affect the result. You can explain what a
+  model learns without pretending it understands the business by itself. You also know when
+  to stop feeding it production data.
+category: data
+rarity: rare
+points: 30
+certName: CompTIA DataAI (DY0-001)
+imageUrl: https://images.credly.com/images/3da804aa-1ea4-4248-9ad6-1ca479a72ce1/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: DY0-001
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA DataAI

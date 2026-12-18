@@ -1,0 +1,20 @@
+slug: redhat-security-linux
+title: "Hardened by Fire"
+description: >
+  You harden Linux systems with SELinux policy, cryptographic settings, auditing, and a
+  baseline that can be inspected and maintained. Security configuration needs to remain
+  useful after the first successful test. The audit evidence is ready, and this time the
+  baseline is more than a document nobody applied.
+category: security
+rarity: rare
+points: 30
+certName: 'Red Hat Certified Specialist in Security: Linux (EX415)'
+imageUrl: https://images.credly.com/images/120daa40-07be-4bb5-b673-85f6ac97d775/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: red-hat
+  code: EX415
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: 'Red Hat Certified Specialist in Security: Linux'

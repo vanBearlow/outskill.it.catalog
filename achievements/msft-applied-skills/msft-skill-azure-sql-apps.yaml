@@ -1,0 +1,15 @@
+slug: msft-skill-azure-sql-apps
+title: "Rows, Rows, Rows Your App"
+description: >
+  Validates the ability to develop data-driven applications using Microsoft Azure
+  SQL Database, integrating cloud-native app patterns with relational data.
+  Your app now talks to a database and both of them understand each other.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Develop data-driven applications by using Microsoft Azure SQL Database"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Develop data-driven applications by using Microsoft Azure SQL Database

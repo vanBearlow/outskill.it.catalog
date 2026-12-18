@@ -1,0 +1,15 @@
+slug: msft-skill-power-automate
+title: "Set It and Forget It"
+description: >
+  Validates the ability to create and manage automated processes in Power Automate,
+  including triggers, conditional logic, notifications, and approvals.
+  Your inbox approval flow now runs itself, and no one will email you again.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Create and manage automated processes by using Power Automate"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Create and manage automated processes by using Power Automate

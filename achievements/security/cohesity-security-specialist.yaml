@@ -1,0 +1,19 @@
+slug: cohesity-security-specialist
+title: Ransomware's Worst Nightmare
+description: >
+  You configure immutable backup policies, integrate threat intelligence with DataHawk,
+  and design isolated clean-room recovery procedures. A ransomware defense strategy is only
+  as solid as the uncorrupted recovery you proved under pressure. Your backups are untouchable,
+  your recovery is tested, and ransomware groups have you on a list.
+category: security
+rarity: epic
+points: 60
+certName: "Cohesity Certified Security Specialist"
+imageUrl: "https://images.credly.com/images/5a4b114e-7f92-41f4-9116-b1d306b645c7/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: cohesity
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cohesity Certified Security Specialist

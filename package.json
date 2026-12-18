@@ -1,0 +1,27 @@
+{
+  "name": "outskill-it-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Achievement catalog for outskill.it: one YAML file per certification, synced into the live app.",
+  "homepage": "https://outskill.it/docs/achievements",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vanBearlow/outskill.it.catalog.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "npm run validate && npm run lint:titles && npm run lint:series && npm run combos:check",
+    "validate": "node scripts/validate-catalog.mjs",
+    "lint:titles": "node scripts/lint-titles.mjs",
+    "lint:series": "node scripts/lint-series.mjs",
+    "combos": "node scripts/gen-category-combos.mjs",
+    "combos:check": "node scripts/gen-category-combos.mjs --check",
+    "impact": "node scripts/review-impact.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "js-yaml": "^4.1.0"
+  }
+}

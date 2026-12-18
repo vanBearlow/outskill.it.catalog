@@ -1,0 +1,21 @@
+slug: dp-800-sql-ai-developer
+title: "SELECT * FROM The Matrix"
+description: >
+  You connect SQL-based data sources to AI-powered applications and analytics in Azure. You
+  consider how the application retrieves and uses its data instead of simply attaching a
+  model to the nearest database. Two very confident technologies are now working together,
+  with your implementation responsible for the introduction.
+category: data
+rarity: rare
+points: 30
+certName: 'DP-800: SQL AI Developer Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: DP-800
+  vendor: microsoft
+  betaUntil: "2026-04-30"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: SQL AI Developer

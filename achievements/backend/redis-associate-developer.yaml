@@ -1,0 +1,20 @@
+slug: redis-associate-developer
+title: "Keyspace Invader"
+description: >
+  You build with Redis data structures, cache-aside patterns, TTLs, transactions, and
+  persistence using the client library that fits your application. You connect those choices
+  to how data is read, changed, and retained. You know when to SET, when to WATCH, and why
+  KEYS is never the answer in production.
+category: backend
+rarity: rare
+points: 30
+certName: Redis Associate Developer Certification
+imageUrl: https://outskill.it/badges/redis-associate-developer.webp
+triggerLabel: accredible.wallet
+exam:
+  vendor: redis
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Redis
+  value: Redis Associate Developer

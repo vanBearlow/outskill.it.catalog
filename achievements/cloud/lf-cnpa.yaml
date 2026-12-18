@@ -1,0 +1,23 @@
+slug: lf-cnpa
+title: "Container Cadet, Platform Division"
+description: >
+  You understand how containers, orchestration, and platform services fit together to
+  support application teams. You can reason about the design and operation of a cloud-native
+  platform instead of treating the cluster as the entire solution. One step closer to
+  running the cluster, and to explaining who it is actually for.
+category: cloud
+rarity: rare
+points: 30
+certName: Certified Cloud Native Platform Engineering Associate (CNPA)
+imageUrl: https://images.credly.com/images/bf3fc97e-a12c-4567-86ea-01639b9b15fb/blob
+triggerLabel: credly.profile
+exam:
+  code: CNPA
+  vendor: linux-foundation
+  durationMinutes: 120
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineering-associate-cnpa/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cloud Native Platform Engineering Associate

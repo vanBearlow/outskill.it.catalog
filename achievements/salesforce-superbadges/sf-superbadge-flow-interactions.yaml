@@ -1,0 +1,16 @@
+slug: sf-superbadge-flow-interactions
+title: "When Flows Collide"
+description: >
+  You coordinate automations that call one another, exchange values, and share
+  responsibility for a larger process. Clear inputs and outputs keep reusable components
+  from interfering with each other. The flows have learned to collaborate without all trying
+  to update the same record at once.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Flow Interactions'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_flow_interactions_sbu/020a8bd7157346730c69c18edd03011d_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Flow Interactions

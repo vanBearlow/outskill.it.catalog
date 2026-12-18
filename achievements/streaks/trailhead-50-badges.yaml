@@ -1,0 +1,20 @@
+slug: trailhead-50-badges
+title: "Trailhead: 50 Badges"
+description: >
+  Awarded for earning 50 badges on Salesforce Trailhead, placing you in Mountaineer
+  rank. This milestone reflects a broad base of Salesforce knowledge built through
+  consistent, hands-on learning.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://res.cloudinary.com/trailhead/image/upload/public-trailhead/assets/images/ranks/mountaineer.png"
+triggerLabel: salesforce.trailhead
+rule:
+  op: TRAILHEAD_BADGES
+  atLeast: 50
+series:
+  key: trailhead-badges
+  kind: tier
+  label: "Trailhead Badges"
+  tier: 2
+  tierLabel: "50 badges"

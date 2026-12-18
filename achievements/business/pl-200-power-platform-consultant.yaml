@@ -1,0 +1,23 @@
+slug: pl-200-power-platform-consultant
+title: "Citizen Kane"
+description: >
+  You discover business requirements and translate them into automated, data-driven
+  solutions using Power Platform. You connect applications, data, and flows so the result
+  reflects the process people actually need. Clients think you're a wizard; you know it's
+  just well-configured connectors.
+category: business
+rarity: rare
+points: 30
+certName: 'PL-200: Microsoft Power Platform Functional Consultant'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2026-08-31'
+exam:
+  code: PL-200
+  certification: "Microsoft Certified: Power Platform Functional Consultant Associate"
+  title: "Microsoft Power Platform Functional Consultant"
+  vendor: microsoft
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Power Platform Functional Consultant

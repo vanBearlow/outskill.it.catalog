@@ -1,0 +1,15 @@
+slug: sf-platform-developer
+title: Apex Predator
+description: >
+  Certified Salesforce Platform Developer — Apex classes, Visualforce,
+  Lightning Web Components, SOQL, and the governor limits that keep you humble.
+  You can now write code that breaks prod in ways mere admins cannot dream of.
+category: backend
+rarity: rare
+points: 25
+certName: "Salesforce Certified Platform Developer"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Platform Developer

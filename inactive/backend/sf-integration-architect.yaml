@@ -1,0 +1,15 @@
+slug: sf-integration-architect
+title: The Middleware Mandalorian
+description: >
+  Certified Salesforce Integration Architect — REST, SOAP, Platform Events,
+  Change Data Capture, and knowing when to use each one. This is the way:
+  real-time when needed, async when acceptable, batch when forced to.
+category: backend
+rarity: epic
+points: 40
+certName: "Salesforce Certified Platform Integration Architect"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Platform Integration Architect

@@ -1,0 +1,18 @@
+slug: google-business-intelligence
+title: "Dashboard Diplomacy"
+description: >
+  You architect dimensional schemas, optimize heavy queries in BigQuery, and build polished
+  executive reporting dashboards that establish a single source of truth. You turn messy
+  operational data into clean visual metrics that stop department heads from arguing about
+  whose numbers are right.
+category: data
+rarity: common
+points: 10
+certName: "Google Business Intelligence Certificate"
+imageUrl: "https://images.credly.com/images/1c5d0bfa-f87b-46bd-a515-3b63a726ffdc/image.png"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Business Intelligence Certificate"

@@ -1,0 +1,20 @@
+slug: nutanix-ncp-us
+title: "Hoarders"
+description: >
+  You manage file, object, and block storage services on Nutanix, matching Files, Objects,
+  and Volumes to application requirements. You can explain how each access model fits into
+  the platform rather than treating every storage request as another shared folder. The
+  storage is software-defined; the opinions remain strongly typed.
+category: cloud
+rarity: epic
+points: 60
+certName: Nutanix Certified Professional - Unified Storage (NCP-US)
+imageUrl: https://images.credly.com/images/928ac876-c736-42e7-8152-7a42c5a0cba4/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCP-US
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Professional - Unified Storage

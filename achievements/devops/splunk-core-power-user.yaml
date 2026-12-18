@@ -1,0 +1,20 @@
+slug: splunk-core-power-user
+title: "Captain's Log"
+description: >
+  You create calculated fields, event types, and complex transforming lookups that turn massive
+  raw log streams into structured business insights. When an incident unfolds, you extract the
+  exact timeline while others are still guessing at search terms. Your searches have subsearches,
+  and your subsearches have feelings.
+category: devops
+rarity: rare
+points: 30
+certName: "Splunk Core Certified Power User (SPLK-1002)"
+imageUrl: "https://images.credly.com/images/e3d0d18a-edd0-49b3-bad9-f09fffaa29e3/20-14376-SPLK-Certification-Badge-Youracclaim.com-101_Splunk-Core-Certified-Power-User.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-1002
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Core Certified Power User

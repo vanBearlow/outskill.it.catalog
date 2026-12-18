@@ -1,0 +1,25 @@
+slug: az-700-network-engineer
+title: "You Shall Not Pass (Unauthorized Traffic)"
+description: >
+  You design and manage Azure virtual networks, VPNs, and ExpressRoute connectivity,
+  connecting routing choices to the access workloads actually need. You can trace the path
+  and explain which policy allows it. Gandalf had a staff; you have BGP route tables and
+  network security group rules.
+category: networking
+rarity: rare
+points: 30
+certName: 'AZ-700: Designing and Implementing Microsoft Azure Networking Solutions'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AZ-700
+  certification: "Microsoft Certified: Azure Network Engineer Associate"
+  title: "Designing and Implementing Microsoft Azure Networking Solutions"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/az-700/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Network Engineer

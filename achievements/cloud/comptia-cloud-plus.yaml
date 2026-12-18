@@ -1,0 +1,20 @@
+slug: comptia-cloud-plus
+title: "Partly Cloudy, Mostly Certified"
+description: >
+  You work across cloud architecture, security, deployment, and operations without relying
+  on one provider's vocabulary to explain everything. You connect workload requirements to
+  infrastructure choices and troubleshoot the service that results. Your cloud opinions are
+  portable, even when the workloads require considerably more planning.
+category: cloud
+rarity: rare
+points: 30
+certName: CompTIA Cloud+ (CV0-004)
+imageUrl: https://images.credly.com/images/b2e3c623-cc4a-4f0c-8a3b-aa6231e138fe/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: CV0-004
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA Cloud+

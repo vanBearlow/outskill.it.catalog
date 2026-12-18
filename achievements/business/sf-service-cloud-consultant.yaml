@@ -1,0 +1,23 @@
+slug: sf-service-cloud-consultant
+title: "Ticket to Ride"
+description: >
+  You implement case management, Omni-Channel routing, and knowledge bases in Salesforce.
+  You connect incoming requests to a support process that can get the right work to the
+  right person. The customer still calls when the answer is in the FAQ. Empathy, automated.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Agentforce Service Consultant
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Service-Cloud-Consultant.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Salesforce Certified Service Cloud Consultant
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Salesforce Certified Agentforce Service Consultant

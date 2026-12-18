@@ -1,0 +1,19 @@
+slug: sf-mc-engagement-consultant
+title: "Journey Builder General"
+description: >
+  You implement marketing campaigns, customer journeys, personalisation, and multichannel
+  orchestration in Salesforce. You connect a client's objectives to an experience that works
+  across its messages and touchpoints. You engineer the customer experience; the customer
+  just thinks they got lucky.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Marketing Cloud Engagement Consultant
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Marketing-Cloud-Consultant.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Marketing Cloud Engagement Consultant

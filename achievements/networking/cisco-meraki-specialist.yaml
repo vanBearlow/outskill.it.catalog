@@ -1,0 +1,19 @@
+slug: cisco-meraki-specialist
+title: "Cloud Dashboard Cowboy"
+description: >
+  You configure and operate Meraki networks from the cloud dashboard, connecting
+  provisioning, policy, and troubleshooting across the deployment. The browser interface
+  simplifies the controls, but you still need to understand what the devices are doing.
+  Zero-touch provisioning is working; zero time spent looking at the dashboard remains a
+  separate goal.
+category: networking
+rarity: rare
+points: 30
+certName: Meraki Solutions Specialist (ECMS 500-220)
+imageUrl: https://images.credly.com/images/95e17042-ac61-496e-a685-1e7a0973dcf4/blob
+triggerLabel: credly.profile
+vendor: cisco
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Meraki Solutions Specialist

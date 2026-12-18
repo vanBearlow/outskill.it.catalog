@@ -1,0 +1,20 @@
+slug: splunk-core-advanced
+title: SPL or Die
+description: >
+  You build advanced statistical correlations, custom visualisations, and multi-stage subsearches
+  across high-cardinality datasets. Optimising search performance means knowing when to drop
+  fields and when an `eval` command is silently killing your job. You write SPL the way poets
+  write verse: with purpose, precision, and zero tolerance for syntax errors.
+category: devops
+rarity: epic
+points: 60
+certName: "Splunk Core Certified Advanced Power User (SPLK-1004)"
+imageUrl: "https://images.credly.com/images/fd3c9184-95e7-45a1-96cf-628a3ea3068e/20-14376-SPLK-Certification-Badge-Youracclaim.com-101_Splunk-Core-Certified-Advanced-Power-User.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-1004
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Core Certified Advanced Power User

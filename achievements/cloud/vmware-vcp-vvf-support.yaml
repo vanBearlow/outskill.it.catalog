@@ -1,0 +1,19 @@
+slug: vmware-vcp-vvf-support
+title: "A VM Within a VM"
+description: >
+  You diagnose issues across vSphere Foundation deployments, separating workload symptoms
+  from host, storage, and network causes. You work toward a reproducible explanation rather
+  than collecting screenshots of warning icons. Moving the virtual machine to another host
+  is a troubleshooting step, not your entire theory of the incident.
+category: cloud
+rarity: epic
+points: 60
+certName: 'VCP-VVF Support: VMware vSphere Foundation Support'
+imageUrl: https://images.credly.com/images/b0a8218d-afe5-4424-b01d-a76cfc35e056/blob
+triggerLabel: credly.profile
+exam:
+  vendor: vmware
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: VMware vSphere Foundation Support

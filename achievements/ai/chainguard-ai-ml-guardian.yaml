@@ -1,0 +1,18 @@
+slug: chainguard-ai-ml-guardian
+title: "Supply Chain Hero: Keeping AI Containers Squeaky Clean"
+description: >
+  You secure AI and machine learning workloads through hardened, minimal container images
+  that eliminate vulnerabilities before code ever reaches your inference pipeline. Stripping
+  out unnecessary packages and attack surfaces keeps production clusters quiet. Because the
+  only thing scarier than a rogue model is a rogue model running in an unpatched container.
+category: ai
+rarity: common
+points: 10
+certName: "Chainguard AI/ML Guardian"
+imageUrl: "https://images.credly.com/images/f107790d-06d9-4271-aef5-9b66d5f7caa7/blob"
+triggerLabel: credly.profile
+vendor: chainguard
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Chainguard AI/ML Guardian"

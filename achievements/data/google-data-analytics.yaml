@@ -1,0 +1,18 @@
+slug: google-data-analytics
+title: "Clean Data, Sound Mind"
+description: >
+  You clean dirty records, join relational tables with multi-clause SQL queries, script
+  exploratory analyses in R, and design interactive Tableau dashboards that reveal genuine
+  trends. You respect the data pipeline enough to never let raw, unvalidated figures
+  dictate executive decisions.
+category: data
+rarity: common
+points: 10
+certName: "Google Data Analytics Certificate"
+imageUrl: "https://images.credly.com/images/c697cca4-0ae9-4821-ac6f-6156a041243f/image.png"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Data Analytics Certificate"

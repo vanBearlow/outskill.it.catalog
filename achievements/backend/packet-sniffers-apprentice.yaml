@@ -1,0 +1,20 @@
+slug: packet-sniffers-apprentice
+title: "Layer Cake"
+description: >
+  You understand how network components and protocols fit together and use the OSI model to
+  reason about connectivity and troubleshooting. You can trace a problem through the layers
+  instead of blaming the cable by default. Mentioning the model whenever networking comes up
+  is apparently part of the package.
+category: backend
+rarity: common
+points: 30
+certName: CompTIA Network+ (N10-009)
+imageUrl: https://images.credly.com/images/c70ba73e-3c8a-46fa-9d60-4a9af94ad662/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: N10-009
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA Network+

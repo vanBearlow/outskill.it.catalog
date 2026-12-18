@@ -1,0 +1,16 @@
+slug: gcp-analyze-visualize-looker
+title: "Look Who's Modeling Now"
+description: >
+  Validates the ability to explore data in Looker, build LookML models, and
+  assemble dashboards that turn a data warehouse into something a stakeholder
+  will actually click on. You spoke fluent LookML and the charts obeyed.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Analyze and Visualize Looker Data Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Analyze and Visualize Looker Data"

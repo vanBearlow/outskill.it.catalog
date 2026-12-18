@@ -1,0 +1,19 @@
+slug: sf-omnistudio-consultant
+title: "Vlocity Raptor"
+description: >
+  You build guided industry workflows using FlexCards, OmniScripts, DataRaptors, and
+  Integration Procedures. You connect the user-facing steps to the data and services behind
+  them instead of leaving the journey at a collection of screens. The Vlocity history still
+  bewilders anyone who missed that acquisition announcement.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified OmniStudio Consultant
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/OmniStudio-Consultant.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified OmniStudio Consultant

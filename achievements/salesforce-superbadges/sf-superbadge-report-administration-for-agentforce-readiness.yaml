@@ -1,0 +1,16 @@
+slug: sf-superbadge-report-administration-for-agentforce-readiness
+title: "Reports So Clean the Robots Approve"
+description: >
+  You build and organize reports with the data, filters, and access an AI agent needs to
+  answer business questions usefully. Report administration becomes part of preparing
+  reliable context rather than merely arranging folders. The robot can read the numbers; you
+  made sure they were worth reading.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Report Administration for Agentforce Readiness'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_reports_admin_for_agentforce_readiness_sbu/13e9969c3fdcf2bad09f900279841f46_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Report Administration for Agentforce Readiness

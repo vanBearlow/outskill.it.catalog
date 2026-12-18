@@ -1,0 +1,18 @@
+slug: google-ai-fundamentals
+title: "The Collaborator Mindset"
+description: >
+  You treat generative models as capable partners rather than magical oracle boxes,
+  setting clear context and reviewing every claim before sharing the output. You apply
+  Google's Ask, Check, Tell framework so hallucinations, biases, and private data leaks
+  stop squarely at your desk.
+category: ai
+rarity: common
+points: 10
+certName: "AI Fundamentals"
+imageUrl: "https://images.credly.com/images/8360742d-0a66-47a0-9439-7524e3aea718/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google AI Fundamentals"

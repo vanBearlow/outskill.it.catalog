@@ -1,0 +1,19 @@
+slug: ccie-data-center
+title: "The Silence of the LANs"
+description: >
+  You work across data center infrastructure from physical connectivity to ACI policy,
+  integrating and troubleshooting the layers as a complete system. You understand why a
+  fault in one place can surface somewhere quite different. The data center hums differently
+  when you arrive, mostly because somebody is finally investigating the right layer.
+category: networking
+rarity: epic
+points: 100
+certName: CCIE Data Center
+imageUrl: https://images.credly.com/images/f352403a-abe2-45a4-ab5d-33ff92d35ffb/cisco_ccie_datacenter.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CCIE Data Center

@@ -1,0 +1,20 @@
+slug: jncis-ent
+title: "VLANs Were a Mistake"
+description: >
+  You configure enterprise switching and routing with OSPF, BGP, and a clear understanding
+  of Layer 2 behavior. You can read route output and connect it to the topology instead of
+  treating every unexpected path as a hardware fault. Spanning tree has stopped being
+  sorcery, although you still appreciate why EVPN exists.
+category: networking
+rarity: rare
+points: 30
+certName: Juniper Networks Certified Specialist, Enterprise Routing and Switching (JNCIS-ENT)
+imageUrl: https://images.credly.com/images/e7fc8f68-7883-4424-8523-f487b9f06184/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIS-ENT
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIS-ENT

@@ -1,0 +1,18 @@
+slug: google-ai-app-building
+title: "Certified Vibe Coder"
+description: >
+  You analyze personal and team bottlenecks, open your editor, and converse working web
+  applications into existence using natural language. You embrace the velocity of vibe
+  coding while inspecting the generated architecture closely enough that subtle bugs and
+  hallucinations never survive into deployment.
+category: ai
+rarity: common
+points: 10
+certName: "AI for App Building"
+imageUrl: "https://images.credly.com/images/a417319e-16a2-496d-9760-b8518b2d61a5/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AI for App Building"

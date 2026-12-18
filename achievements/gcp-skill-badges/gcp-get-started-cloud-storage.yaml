@@ -1,0 +1,14 @@
+slug: gcp-get-started-cloud-storage
+title: "Object Lesson"
+description: >
+  Validates foundational Cloud Storage skills including bucket creation, object management, access control, and basic storage classes. Every cloud journey begins with a bucket; now you've got one.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Get Started with Cloud Storage Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Get Started with Cloud Storage"

@@ -1,0 +1,15 @@
+slug: claude-code-101
+title: "Terminal Velocity"
+description: >
+  You set Claude loose in the terminal, learned what it can touch and when it asks
+  first, and your shell history has never been this interesting.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Claude Code 101
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Claude Code 101

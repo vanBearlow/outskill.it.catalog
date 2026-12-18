@@ -1,0 +1,17 @@
+slug: nvidia-ncp-ads
+title: "Amdahl's Law Has Entered the Chat"
+description: >
+  You build and optimize GPU-accelerated data science workflows, balancing parallel compute against serial work and data transfer. The speedup is impressive until the fraction you cannot parallelize asks for the microphone.
+category: data
+rarity: rare
+points: 30
+certName: "NVIDIA-Certified Professional Accelerated Data Science"
+imageUrl: "https://images.credly.com/size/340x340/images/8ab96265-25a1-4e3c-a246-03534b96dfab/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: nvidia
+  code: NCP-ADS
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Professional Accelerated Data Science"

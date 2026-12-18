@@ -1,0 +1,23 @@
+slug: dp-100-data-scientist
+title: "Your Model Is in Another Castle"
+description: >
+  You design machine learning solutions in Azure, using Azure Machine Learning to connect
+  preparation, training, evaluation, and deployment. You can explain the model's behavior as
+  well as demonstrate its output. You trained it, deployed it, and confirmed it works. Now
+  watch someone ask for Excel.
+category: data
+rarity: rare
+points: 30
+certName: 'DP-100: Designing and Implementing a Data Science Solution on Azure'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2026-06-01'
+exam:
+  code: DP-100
+  certification: "Microsoft Certified: Azure Data Scientist Associate"
+  title: "Designing and Implementing a Data Science Solution on Azure"
+  vendor: microsoft
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Data Scientist

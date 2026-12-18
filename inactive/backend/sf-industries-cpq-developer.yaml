@@ -1,0 +1,15 @@
+slug: sf-industries-cpq-developer
+title: Quote or Die
+description: >
+  Certified to build and extend Industries CPQ solutions — product catalog,
+  pricing logic, guided selling, and the custom rules that make every quote
+  unique. You code the math behind every discount that Sales "just needs approved."
+category: backend
+rarity: rare
+points: 25
+certName: "Salesforce Certified Industries CPQ Developer"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Industries CPQ Developer

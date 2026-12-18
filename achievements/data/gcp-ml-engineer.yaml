@@ -1,0 +1,21 @@
+slug: gcp-ml-engineer
+title: "Vertex of the Matter"
+description: >
+  You design, build, and productionize machine learning models on Google Cloud, connecting
+  experiments to repeatable workflows and usable services. You evaluate the result in the
+  context where it will run rather than declaring victory at the notebook. 'It works in
+  Jupyter' is the beginning of the journey, not the end.
+category: data
+rarity: epic
+points: 60
+certName: Professional Machine Learning Engineer
+imageUrl: https://images.credly.com/images/05e71e7e-92a1-4821-8530-4176b2e3c4b4/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/machine-learning-engineer
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Professional Machine Learning Engineer

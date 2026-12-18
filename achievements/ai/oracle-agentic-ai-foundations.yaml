@@ -1,0 +1,19 @@
+slug: oracle-agentic-ai-foundations
+title: "Agent Stole my Standup"
+description: >
+  You orchestrate autonomous agents, tool invocations, and multi-step reasoning loops
+  across cloud workloads. Delegating tasks to models requires setting clear boundaries so
+  autonomous actions never run away from human oversight. You used to give the status update
+  yourself; now the agent reads off what it shipped overnight, lists its blockers, and you just nod.
+category: ai
+rarity: uncommon
+points: 15
+certName: "Oracle Agentic AI Certified Foundations Associate"
+imageUrl: "https://brm-workforce.oracle.com/pdf/certview/images/AAI26OFA.png"
+triggerLabel: oracle.certs
+exam:
+  vendor: oracle
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: "Agentic AI Certified Foundations Associate"

@@ -1,0 +1,18 @@
+slug: google-advanced-data-analytics
+title: "Regression to the Mean"
+description: >
+  You build predictive machine learning models in Jupyter notebooks, tune gradient-boosted
+  trees, and evaluate statistical hypotheses across massive datasets. You take questions
+  well beyond historical summaries into predictive inference where statistical significance
+  is demonstrated with real rigor.
+category: data
+rarity: common
+points: 10
+certName: "Google Advanced Data Analytics Certificate"
+imageUrl: "https://images.credly.com/images/a3095823-9691-42e8-b080-de188a9998af/image.png"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Advanced Data Analytics Certificate"

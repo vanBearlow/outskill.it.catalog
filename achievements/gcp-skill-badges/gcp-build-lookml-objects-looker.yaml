@@ -1,0 +1,14 @@
+slug: gcp-build-lookml-objects-looker
+title: "Looker, I Hardly Know Her"
+description: >
+  Validates the ability to define dimensions, measures, views, and explores using LookML to build a governed semantic data layer in Looker. YAML met SQL had a baby, and you've learned to raise it right.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Build LookML Objects in Looker Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "LookML Objects in Looker"

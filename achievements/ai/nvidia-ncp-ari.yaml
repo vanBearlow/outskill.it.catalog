@@ -1,0 +1,16 @@
+slug: nvidia-ncp-ari
+title: "Cable Management Is Load-Bearing"
+description: >
+  You install, cable, and interconnect AI infrastructure with the precision required by high-density systems. Rack layouts, power, connectivity, and physical handling all matter. The cable diagram is no longer decorative documentation.
+category: ai
+rarity: rare
+points: 30
+certName: "NVIDIA-Certified Professional AI Rack and Interconnect"
+triggerLabel: credly.profile
+exam:
+  vendor: nvidia
+  code: NCP-ARI
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Professional AI Rack and Interconnect"

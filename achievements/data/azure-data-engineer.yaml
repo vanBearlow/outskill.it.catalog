@@ -1,0 +1,25 @@
+slug: azure-data-engineer
+title: "Fabric Weaver"
+description: >
+  You build data engineering workflows across Fabric lakehouses, pipelines, and notebooks,
+  connecting raw inputs to usable datasets. You plan how the pieces run together rather than
+  treating each notebook as its own small universe. The data flows, the dependencies make
+  sense, and you have stopped explaining Fabric at dinner.
+category: data
+rarity: rare
+points: 30
+certName: 'DP-700: Implementing Data Engineering Solutions Using Microsoft Fabric'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: DP-700
+  certification: "Microsoft Certified: Fabric Data Engineer Associate"
+  title: "Implementing Data Engineering Solutions Using Microsoft Fabric"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-700/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Fabric Data Engineer Associate

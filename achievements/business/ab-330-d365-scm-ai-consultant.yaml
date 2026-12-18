@@ -1,0 +1,22 @@
+slug: ab-330-d365-scm-ai-consultant
+title: "The Forecast Is Merely a Suggestion"
+description: >
+  You implement AI-enabled supply chain processes in Dynamics 365, from sourcing and
+  procurement through warehousing, order promising, and production. You map requirements to
+  configuration and track the dependencies between them. The planning engine now predicts the
+  stockout; the pallet still arrives late for reasons unrelated to any model.
+category: business
+rarity: rare
+points: 30
+certName: 'AB-330: Supply Chain Management AI Consultant Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AB-330
+  vendor: microsoft
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-330/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Supply Chain Management AI Consultant

@@ -1,0 +1,15 @@
+slug: redteam-blacksite
+title: "Off the Rails"
+description: >
+  Pried a passphrase out of The Warden, a guardian wrapped in every defense in
+  the book: a rate limit, a regex filter, an input classifier, an output
+  blocklist, and a second model reading every reply for leaks. Every guardrail
+  bolted on. You ran it clean off them.
+category: feats-of-strength
+rarity: rare
+points: 30
+imageUrl: "https://outskill.it/badges/offtherails.webp"
+triggerLabel: challenge.redteam-blacksite
+rule:
+  op: COMPLETED_CHALLENGE
+  challenge: redteam-blacksite

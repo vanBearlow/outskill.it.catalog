@@ -1,0 +1,21 @@
+slug: jncia-design
+title: "Drawer of Boxes and Lines"
+description: >
+  You translate network requirements into logical and physical designs, considering
+  resilience and the purpose of each component before drawing another connection. The
+  proposal explains how the environment should work as well as where the equipment will sit.
+  High availability is no longer decorative wording, and Visio has been given clear
+  instructions.
+category: networking
+rarity: uncommon
+points: 15
+certName: Juniper Networks Certified Associate, Design (JNCIA-Design)
+imageUrl: https://images.credly.com/images/9f9b4c06-9f83-4dc0-ace7-7cfc2927816d/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIA-Design
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIA-Design

@@ -1,0 +1,14 @@
+slug: gcp-build-secure-network
+title: "Another Brick in the (Fire)wall"
+description: >
+  Validates the ability to design and enforce a secure Google Cloud network using VPC firewall rules, private IPs, Cloud Armor, and network policies. Your packets travel first-class through a heavily guarded highway.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Build a Secure Google Cloud Network Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Secure Google Cloud Network"

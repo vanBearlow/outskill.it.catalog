@@ -1,0 +1,18 @@
+slug: claude-certified-architect-professional
+title: "Who Authorized the Autonomous Agent?"
+description: >
+  You lead enterprise Claude deployments across integration architecture, evaluation,
+  optimization, governance, safety, risk, and lifecycle strategy. You know exactly who
+  authorized the autonomous agent, what it is allowed to do, and where the kill switch
+  lives.
+category: ai
+rarity: epic
+points: 60
+certName: "Claude Certified Architect - Professional"
+imageUrl: "https://images.credly.com/images/7583afbc-4aab-4c7d-8af4-d9af72786ab3/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Anthropic
+  value: "Claude Certified Architect - Professional"

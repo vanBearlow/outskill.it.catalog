@@ -1,0 +1,25 @@
+slug: ms-700-teams-admin
+title: "Can You Hear Me Now"
+description: >
+  You plan, deploy, and manage Microsoft Teams across meetings, voice, chat, and
+  collaboration policies. You keep the service usable while managing the endless sprawl of
+  channels nobody archives. Somewhere out there, a user is still muted, and the ticket has
+  somehow become an infrastructure incident.
+category: cloud
+rarity: rare
+points: 30
+certName: 'MS-700: Managing Microsoft Teams'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: MS-700
+  certification: "Microsoft 365 Certified: Teams Administrator Associate"
+  title: "Managing Microsoft Teams"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-700/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Teams Administrator Associate

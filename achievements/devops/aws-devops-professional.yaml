@@ -1,0 +1,23 @@
+slug: aws-devops-professional
+title: "DevOps Emissary"
+description: >
+  You build AWS delivery and operational workflows that make releases repeatable and
+  infrastructure easier to maintain. You connect automation to monitoring and recovery so a
+  successful deployment is not the last useful event in the pipeline. The things that used
+  to wake people up now have a procedure instead of an audience.
+category: devops
+rarity: epic
+points: 60
+certName: AWS Certified DevOps Engineer - Professional (DOP-C02)
+imageUrl: https://images.credly.com/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png
+triggerLabel: credly.profile
+exam:
+  code: DOP-C02
+  vendor: aws
+  durationMinutes: 180
+  bookingUrl: https://aws.amazon.com/certification/certified-devops-engineer-professional/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified DevOps Engineer
+  level: Professional

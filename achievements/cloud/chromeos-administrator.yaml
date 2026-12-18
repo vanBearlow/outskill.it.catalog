@@ -1,0 +1,21 @@
+slug: chromeos-administrator
+title: "Have You Tried Powerwashing It?"
+description: >
+  You manage ChromeOS fleets through policy, enrollment, and the Admin console, connecting
+  device settings to how a school or office actually works. Updates, extensions, and user
+  access stay consistent across hundreds of identical laptops. Every ticket you have ever
+  received was solved by one of three actions: sign out, update, or powerwash.
+category: cloud
+rarity: rare
+points: 30
+certName: Professional ChromeOS Administrator
+imageUrl: https://templates.images.credential.net/17114730032431145725734185355641.png
+triggerLabel: accredible.wallet
+exam:
+  vendor: google
+  bookingUrl: https://www.chromeoscertification.com/chromeos-administrator
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: ChromeOS
+  value: Professional ChromeOS Administrator

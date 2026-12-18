@@ -1,0 +1,16 @@
+slug: sf-superbadge-user-authentication-settings
+title: "Prove It's Really You"
+description: >
+  You configure password requirements, sign-in policies, and identity verification so users
+  enter through a defined set of checks. The settings need to protect access without leaving
+  their purpose to guesswork. A successful login proves more than the ability to remember a
+  familiar username.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: User Authentication Settings'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-user-authentication-settings/da69b7644d137bd8cf5239499bd80d26_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: User Authentication Settings

@@ -1,0 +1,23 @@
+slug: cka
+title: "Return of the Admin"
+description: >
+  You configure and operate Kubernetes clusters, manage workloads and networking, and
+  troubleshoot the failures that do not announce their cause politely. Storage, access, and
+  the control plane all need to work together. The nodes are ready, the control plane lives,
+  and balance is restored to the cluster.
+category: cloud
+rarity: epic
+points: 60
+certName: Certified Kubernetes Administrator (CKA)
+imageUrl: https://outskill.it/badges/cka.webp
+triggerLabel: credly.profile
+exam:
+  code: CKA
+  vendor: linux-foundation
+  durationMinutes: 120
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Certified Kubernetes Administrator

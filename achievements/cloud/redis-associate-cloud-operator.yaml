@@ -1,0 +1,19 @@
+slug: redis-associate-cloud-operator
+title: "Cloudy With a Chance of Cache"
+description: >
+  You operate Redis Cloud deployments, choosing between service tiers, shards, replicas, and
+  connectivity options with a clear view of their tradeoffs. Monitoring, automation, and
+  capacity planning keep the service predictable as workloads grow. You know that high  availability is not the same thing as twice the write capacity.
+category: cloud
+rarity: rare
+points: 30
+certName: Redis Associate Cloud Operator Certification
+imageUrl: https://outskill.it/badges/redis-associate-cloud-operator.webp
+triggerLabel: accredible.wallet
+exam:
+  vendor: redis
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Redis
+  value: Redis Associate Cloud Operator

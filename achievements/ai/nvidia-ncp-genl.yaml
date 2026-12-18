@@ -1,0 +1,17 @@
+slug: nvidia-ncp-genl
+title: "The Checkpoint Ate the Weekend"
+description: >
+  You design, train, fine-tune, and optimize large language models using advanced techniques and distributed computing. You can explain parallelism, memory constraints, and checkpoint strategy. You can also explain why the training run is still going.
+category: ai
+rarity: rare
+points: 30
+certName: "NVIDIA-Certified Professional Generative AI LLMs"
+imageUrl: "https://images.credly.com/size/340x340/images/4b94e285-07f8-484f-9bb5-aff9d9d5c709/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: nvidia
+  code: NCP-GENL
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Professional Generative AI LLMs"

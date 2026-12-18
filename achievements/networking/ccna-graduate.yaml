@@ -1,0 +1,20 @@
+slug: ccna-graduate
+title: "Two-for-the-Price-of-One"
+description: >
+  You configure and troubleshoot network connectivity, using switching, routing, addressing,
+  and security fundamentals to explain how packets reach their destination. You can subnet a
+  network and connect the calculation to the actual design. The packet diagrams are still
+  suspiciously good-looking, but now the traffic follows them for a reason.
+category: networking
+rarity: rare
+points: 30
+certName: CCNA (200-301)
+imageUrl: https://images.credly.com/images/683783d8-eaac-4c37-a14d-11bd8a36321d/ccna_600.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+  code: 200-301
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cisco Certified Network Associate

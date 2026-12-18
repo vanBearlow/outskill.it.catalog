@@ -1,0 +1,14 @@
+slug: gcp-detect-manufacturing-defects-visual-inspection-ai
+title: "Quality Control, Upgraded"
+description: >
+  Validates the ability to deploy Visual Inspection AI to automatically detect defects in manufactured goods using computer vision models. The factory floor just got a pair of very precise robot eyes.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Detect Manufacturing Defects using Visual Inspection AI Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Visual Inspection AI"

@@ -1,0 +1,14 @@
+slug: gcp-integrate-vertex-ai-search-voice-chat
+title: "Say the Magic Word"
+description: >
+  Validates the ability to embed Vertex AI Search and Conversation capabilities into voice and chat application interfaces. Your app now listens, searches, and responds, like a very helpful, cloud-powered intern.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Integrate Vertex AI Search and Conversation into Voice and Chat Apps Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Vertex AI Search and Conversation"

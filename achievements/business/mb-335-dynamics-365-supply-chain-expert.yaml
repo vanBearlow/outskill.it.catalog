@@ -1,0 +1,23 @@
+slug: mb-335-dynamics-365-supply-chain-expert
+title: "Grand Vizier of the Warehouse Kingdom"
+description: >
+  You optimise master planning, advanced warehousing, and IoT integration in Dynamics 365 to
+  improve supply operations. You connect detailed configuration decisions to the wider flow
+  of inventory and resources. You don't just manage the pallets; you squeeze margin from
+  them and charge a professional services rate to explain how.
+category: business
+rarity: epic
+points: 60
+certName: 'MB-335: Dynamics 365 Supply Chain Management Functional Consultant Expert'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2026-06-30'
+exam:
+  code: MB-335
+  vendor: microsoft
+  requiresAnyOf:
+    - mb-330-dynamics-365-supply-chain
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Supply Chain Management Functional Consultant Expert

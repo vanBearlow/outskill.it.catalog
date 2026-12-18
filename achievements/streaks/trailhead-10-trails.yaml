@@ -1,0 +1,20 @@
+slug: trailhead-10-trails
+title: "Trailhead: 10 Trails"
+description: >
+  Awarded for completing 10 trails on Salesforce Trailhead, showing you've followed
+  guided learning paths across multiple topics. Completing trails demonstrates structured,
+  end-to-end understanding rather than isolated badge collecting.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://res.cloudinary.com/trailhead/image/upload/public-trailhead/assets/images/ranks/explorer.png"
+triggerLabel: salesforce.trailhead
+rule:
+  op: TRAILHEAD_TRAILS
+  atLeast: 10
+series:
+  key: trailhead-trails
+  kind: tier
+  label: "Trailhead Trails"
+  tier: 1
+  tierLabel: "10 trails"

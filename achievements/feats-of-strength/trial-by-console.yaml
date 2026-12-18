@@ -1,0 +1,14 @@
+slug: trial-by-console
+title: Trial by Console
+description: >
+  {requiredCount} AWS Demonstrated badges, every one earned the hard way: hands on the
+  keyboard, infrastructure live, clock running. Builds that had to work under
+  pressure, again and again, until the whole set was yours.
+category: feats-of-strength
+rarity: epic
+points: 60
+imageUrl: "https://outskill.it/badges/trailbyconsole.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [aws-agentic-ai-demonstrated, aws-application-networking-demonstrated, aws-incident-response-demonstrated, aws-serverless-demonstrated, aws-mlops-demonstrated, aws-data-lakehouse-demonstrated, aws-data-streaming-demonstrated, aws-data-visualization-demonstrated, aws-databases-for-agentic-ai-demonstrated, aws-securing-agent-identities-demonstrated]

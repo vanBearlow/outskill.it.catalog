@@ -1,0 +1,20 @@
+slug: jncia-devops
+title: "Junos Speaks Python Now"
+description: >
+  You use NETCONF, YANG, Ansible, and PyEZ to make Junos configuration and operational tasks
+  repeatable. You understand how structured interfaces connect to the device rather than
+  merely replacing one pasted command with a longer script. The configuration now travels
+  through a pipeline, not a collection of PuTTY windows.
+category: networking
+rarity: uncommon
+points: 15
+certName: Juniper Networks Certified Associate, Automation and DevOps (JNCIA-DevOps)
+imageUrl: https://images.credly.com/images/894d0d62-f905-49f7-b1d2-f54d35cbf69f/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIA-DevOps
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIA-DevOps

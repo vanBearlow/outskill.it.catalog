@@ -1,0 +1,23 @@
+slug: comptia-securityx
+title: "Final Form Unlocked"
+description: >
+  You connect enterprise security architecture with governance, risk decisions, and advanced
+  threat analysis. Complex environments demand controls that work together instead of
+  collecting individually impressive products. The security design has to survive a
+  difficult review, not merely look like the final form of a certification roadmap.
+category: security
+rarity: epic
+points: 60
+certName: CompTIA SecurityX (CAS-005)
+imageUrl: https://images.credly.com/images/5343b652-c9a0-418e-bfaf-7ed5a2ddd0c4/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: CAS-005
+  betaFrom: "2024-05-17"
+  betaUntil: "2024-07-23"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA SecurityX
+

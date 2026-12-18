@@ -1,0 +1,27 @@
+slug: redhat-openshift-ai
+title: "Models in the Machine"
+description: >
+  You deploy and manage AI and machine learning workloads on OpenShift AI, connecting
+  notebook environments to production model serving. You consider the platform requirements
+  around the model instead of treating the notebook as the entire system. The cluster is the
+  GPU cluster now, and it still needs someone to operate it.
+category: data
+rarity: rare
+points: 30
+certName: Red Hat Certified Specialist in OpenShift AI (EX267)
+imageUrl: https://images.credly.com/images/0a4e7132-911d-4c47-af11-259b9629dbde/blob
+triggerLabel: credly.profile
+# EX267 was rebranded to "Red Hat Certified Developer in AI"; older badges still
+# carry the "Specialist in OpenShift AI" name, so match either.
+exam:
+  vendor: red-hat
+  code: EX267
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Red Hat Certified Specialist in OpenShift AI
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Red Hat Certified Developer in AI

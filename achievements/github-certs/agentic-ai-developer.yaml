@@ -1,0 +1,22 @@
+slug: agentic-ai-developer
+title: "Ground Control to Agent Tom"
+description: >
+  You deploy, integrate, and govern AI agents across production software workflows, using
+  GitHub to coordinate their work. MCP tools, output evaluation, and multi-agent
+  orchestration need clear boundaries as well as useful capabilities. Someone has to
+  supervise the fleet when an agent discovers that 'do the task' leaves room for
+  interpretation.
+category: github-certs
+rarity: rare
+points: 30
+certName: 'GH-600: GitHub Agentic AI Developer'
+imageUrl: https://learn.microsoft.com/en-us/credentials/images/badges/github-agentic-ai-developer.svg
+triggerLabel: microsoft.learn
+exam:
+  vendor: github
+  code: GH-600
+  betaUntil: "2026-07-23"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Agentic AI Developer

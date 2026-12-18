@@ -1,0 +1,14 @@
+slug: triple-practitioner
+title: The Triple Practitioner
+description: >
+  AWS, Azure, and GCP fundamentals, all three. You've survived three
+  vendor onboarding experiences and your cloud opinions are now
+  appropriately non-denominational.
+category: cloud
+rarity: rare
+points: 30
+imageUrl: "https://outskill.it/badges/TheTriplePractitioner.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [aws-cloud-practitioner, the-minister-of-fundamentals, gcp-cloud-digital-leader]

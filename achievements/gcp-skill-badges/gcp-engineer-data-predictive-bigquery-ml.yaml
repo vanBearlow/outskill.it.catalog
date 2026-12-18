@@ -1,0 +1,14 @@
+slug: gcp-engineer-data-predictive-bigquery-ml
+title: "Feature Factory Foreman"
+description: >
+  Validates the ability to engineer and transform raw data into high-quality features for predictive models using BigQuery ML. Good features make good models. You're the architect behind the curtain.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Engineer Data for Predictive Modeling with BigQuery ML Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Predictive Modeling with BigQuery ML"

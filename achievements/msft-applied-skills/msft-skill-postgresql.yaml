@@ -1,0 +1,15 @@
+slug: msft-skill-postgresql
+title: "Elephant Never Forgets (to Replicate)"
+description: >
+  Validates the ability to migrate and configure Azure Database for PostgreSQL,
+  including HA, replication, performance tuning, and identity management.
+  You moved the elephant to Azure and it barely flinched.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Configure and migrate to Azure Database for PostgreSQL"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Configure and migrate to Azure Database for PostgreSQL

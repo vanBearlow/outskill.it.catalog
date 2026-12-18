@@ -1,0 +1,21 @@
+slug: hashi-consul-associate
+title: "The Red Queen's Protocol"
+description: >
+  You configure service discovery and service-mesh communication with Consul, using
+  intentions to make service relationships explicit. You understand how applications find
+  and connect to one another rather than leaving those details to a growing list of
+  addresses. Your services introduce themselves, so you no longer have to host the
+  networking event.
+category: devops
+rarity: rare
+points: 30
+certName: 'HashiCorp Certified: Consul Associate'
+imageUrl: https://images.credly.com/images/0e839ba3-a45b-41a3-9b8f-818de0d9278e/blob
+triggerLabel: credly.profile
+retiredAt: '2026-07-15'
+exam:
+  vendor: hashicorp
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: 'HashiCorp Certified: Consul Associate'

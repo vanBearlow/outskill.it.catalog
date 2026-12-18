@@ -1,0 +1,16 @@
+slug: msft-skill-copilot-security-compliance
+title: "Copilot Has Seen Things"
+description: >
+  Validates the ability to prepare Microsoft 365 security and compliance settings
+  to safely support Microsoft 365 Copilot deployment.
+  Locking down AI before it reads your embarrassing email drafts.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Prepare security and compliance to support Microsoft 365 Copilot"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+retiredAt: "2026-06-30"
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Prepare security and compliance to support Microsoft 365 Copilot

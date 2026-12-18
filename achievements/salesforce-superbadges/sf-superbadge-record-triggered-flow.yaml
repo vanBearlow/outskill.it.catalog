@@ -1,0 +1,16 @@
+slug: sf-superbadge-record-triggered-flow
+title: "Pull the Trigger, on Save"
+description: >
+  You configure automations that react to record changes, evaluate the right conditions, and
+  update the intended data at the appropriate point in the transaction. A save becomes a
+  controlled business event. The flow responds promptly without treating every edit as an
+  invitation to start everything again.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Record-Triggered Flow'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_record_triggered_flows_sbu/3a82d839acd6d2ddc08ac9420bc3d340_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Record-Triggered Flow

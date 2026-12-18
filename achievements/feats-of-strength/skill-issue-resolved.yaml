@@ -1,0 +1,14 @@
+slug: skill-issue-resolved
+title: Skill Issue (Resolved)
+description: >
+  Every single Microsoft Applied Skill, all {requiredCount} of them. Each one a
+  hands-on lab in a live Azure environment. At this point Microsoft
+  should be asking you to validate their scenarios.
+category: feats-of-strength
+rarity: epic
+points: 60
+imageUrl: "https://outskill.it/badges/appliedoutskill.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [msft-skill-active-directory, msft-skill-agent-integrated-tools, msft-skill-ai-reports, msft-skill-azure-devops-security, msft-skill-azure-management-tasks, msft-skill-azure-monitor, msft-skill-azure-networking, msft-skill-azure-sql-apps, msft-skill-blob-storage, msft-skill-canvas-apps, msft-skill-cloud-security-monitoring, msft-skill-container-apps, msft-skill-copilot-autonomous-agents, msft-skill-copilot-studio-agent, msft-skill-csharp-classes, msft-skill-defender-cloud, msft-skill-defender-xdr, msft-skill-entra-identity, msft-skill-fabric-realtime, msft-skill-foundry-agents-start, msft-skill-foundry-chat-sdk, msft-skill-github-copilot-dev, msft-skill-github-issues, msft-skill-github-load-testing, msft-skill-github-secret-scanning, msft-skill-m365-copilot-workflows, msft-skill-mcp-foundry, msft-skill-postgresql, msft-skill-postgresql-ai, msft-skill-power-automate, msft-skill-purview-copilot, msft-skill-purview-dlp, msft-skill-purview-retention, msft-skill-secure-ai-cloud, msft-skill-sql-migration]

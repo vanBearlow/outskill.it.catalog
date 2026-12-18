@@ -1,0 +1,24 @@
+slug: mb-910-dynamics-365-crm-fundamentals
+title: "Synergy Stakeholder In Training"
+description: >
+  You understand how Dynamics 365 supports sales, customer service, marketing, and field
+  service at a foundational level. You can connect the applications to the customer-facing
+  processes they support. You now know what a 'lead' means in software and can sit through a
+  Dynamics demo without glazing over.
+category: business
+rarity: uncommon
+points: 15
+certName: 'MB-910: Microsoft Dynamics 365 Fundamentals (CRM)'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: "2025-12-31"
+exam:
+  code: MB-910
+  certification: "Microsoft Certified: Dynamics 365 Fundamentals (CRM)"
+  title: "Microsoft Dynamics 365 Fundamentals (CRM)"
+  vendor: microsoft
+  durationMinutes: 45
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Fundamentals (CRM)

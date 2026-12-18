@@ -1,0 +1,19 @@
+slug: ccnp-data-center
+title: "Down in the Server Room"
+description: >
+  You operate data center networking with fabric interconnects, ACI, and NX-OS, connecting
+  the configuration to the workloads and infrastructure around it. You can investigate how a
+  policy or connectivity change affects the wider environment. You speak fluent rack unit,
+  and the server room remains an unusually comfortable place to think.
+category: networking
+rarity: epic
+points: 60
+certName: CCNP Data Center Core (DCCOR 350-601)
+imageUrl: https://images.credly.com/images/94815c25-cd60-4d27-b722-45c62ef03fa6/cisco_ccnp_datacenter.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CCNP Data Center

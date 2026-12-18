@@ -1,0 +1,16 @@
+slug: sf-superbadge-user-access-troubleshooting
+title: "Why Can't They See the Button"
+description: >
+  You investigate missing tabs, unavailable actions, and inaccessible records by tracing
+  profiles, permission sets, and sharing configuration. The goal is the right access, not
+  simply more access. The button reappears, and nobody had to become a system administrator
+  just to click it.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: User Access Troubleshooting'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_user_access_troubleshooting_sbu/ed30526efa8c255e0dacbabb1d9f1332_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: User Access Troubleshooting

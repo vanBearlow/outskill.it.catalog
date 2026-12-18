@@ -1,0 +1,20 @@
+slug: jncip-sp
+title: "Carrier-Grade Caffeine"
+description: >
+  You work with Layer 3 VPNs, multicast VPNs, Class of Service, and routing policy across
+  service provider environments. You connect customer requirements to the mechanisms that
+  carry and prioritize their traffic. The route reflectors have a clear job, and the coffee
+  is now supporting the engineer rather than absorbing the engineer's confusion.
+category: networking
+rarity: epic
+points: 60
+certName: Juniper Networks Certified Professional, Service Provider Routing and Switching (JNCIP-SP)
+imageUrl: https://images.credly.com/images/29e09e01-d2e2-49b9-86f9-900347140187/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIP-SP
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIP-SP

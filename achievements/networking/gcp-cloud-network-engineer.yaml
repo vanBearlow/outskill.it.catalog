@@ -1,0 +1,21 @@
+slug: gcp-cloud-network-engineer
+title: "Subnet Zero"
+description: >
+  You design Google Cloud VPCs, firewall rules, and hybrid connectivity, aligning the
+  traffic path with the requirements of the workload. You reason about routing and access
+  together instead of treating a connected network as automatically a secure one. It is
+  architecture, not dark magic, however the BGP session chooses to present itself.
+category: networking
+rarity: epic
+points: 60
+certName: Professional Cloud Network Engineer
+imageUrl: https://images.credly.com/images/08a802bf-f2fa-44fb-8110-92acf6195738/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/cloud-network-engineer
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Professional Cloud Network Engineer

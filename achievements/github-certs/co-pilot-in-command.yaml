@@ -1,0 +1,20 @@
+slug: co-pilot-in-command
+title: "Co-Pilot in Command"
+description: >
+  You use AI assistance to explain code, develop changes, and work through software tasks
+  while reviewing the results against the actual requirement. A plausible suggestion still
+  needs verification before it belongs in the repository. You may have accepted it
+  mid-sentence, but the code review still has your name on it.
+category: github-certs
+rarity: rare
+points: 30
+certName: 'GH-300: GitHub Copilot'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/github-copilot.svg
+triggerLabel: microsoft.learn
+exam:
+  vendor: github
+  code: GH-300
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: GitHub Copilot

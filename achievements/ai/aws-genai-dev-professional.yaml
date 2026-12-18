@@ -1,0 +1,25 @@
+slug: aws-genai-dev-professional
+title: "Speak, Friend, and Inference"
+description: >
+  You build applications around foundation models on AWS, connecting model inputs and
+  outputs to useful software workflows. You turn generative capabilities into application
+  behaviour rather than leaving them in an isolated prompt window. You can explain what a
+  token is without a whiteboard, though the billing conversation may still require one.
+category: ai
+rarity: epic
+points: 60
+certName: "AWS Certified Generative AI Developer - Professional (AIP-C01)"
+imageUrl: "https://images.credly.com/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob"
+triggerLabel: credly.profile
+exam:
+  code: AIP-C01
+  vendor: aws
+  durationMinutes: 180
+  bookingUrl: https://aws.amazon.com/certification/certified-generative-ai-developer-professional/
+  betaUntil: "2026-03-31"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified Generative AI Developer
+  level: Professional
+

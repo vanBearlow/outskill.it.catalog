@@ -1,0 +1,17 @@
+slug: aws-data-streaming-demonstrated
+title: "Look At My Hose, My Hose Is Amazing"
+description: >
+  You troubleshoot real-time streaming pipelines across Kinesis, MSK, Data Firehose, and
+  Managed Apache Flink while the clock is running. Managing backpressure and shard saturation
+  in production means the data never backs up. The records never stopped arriving and neither
+  did you.
+category: aws-skills
+rarity: common
+points: 10
+certName: "AWS Data Streaming Demonstrated"
+imageUrl: "https://images.credly.com/images/6c76e6fe-d95c-46b1-a824-1effb29d2ae9/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AWS Data Streaming Demonstrated"

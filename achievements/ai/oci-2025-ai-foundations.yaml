@@ -1,0 +1,21 @@
+slug: oci-2025-ai-foundations
+title: Rookie Numbers in the AI-verse
+description: >
+  You navigate cloud AI services, machine learning fundamentals, and enterprise generative
+  models across Oracle Cloud. Connecting foundational data patterns to practical automation
+  proves you know where predictive capabilities actually fit. The algorithm noticed you,
+  and it's cautiously optimistic.
+category: ai
+rarity: uncommon
+points: 15
+certName: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate (1Z0-1122-25)"
+imageUrl: "https://brm-workforce.oracle.com/pdf/certview/images/OCI25AICFA.png"
+triggerLabel: oracle.certs
+retiredAt: "2026-05-29"
+exam:
+  vendor: oracle
+  code: 1Z0-1122-25
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: "Cloud Infrastructure 2025 Certified AI Foundations Associate"

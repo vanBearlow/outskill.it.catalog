@@ -1,0 +1,23 @@
+slug: gcp-agentic-architect
+title: "See You Later, Delegator"
+description: >
+  You design coordinated agent workflows on Google Cloud, splitting a larger job between
+  planners, coders, and custom ADK agents. You connect those responsibilities to evaluations
+  so the system has a way to check the work as well as delegate it. The work finishes
+  without you, which was the entire design.
+category: ai
+rarity: epic
+points: 60
+certName: "Professional Agentic Architect"
+imageUrl: "https://images.credly.com/images/aa463b72-a112-4858-8677-7cae3e00ec2e/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/agentic-architect
+  betaUntil: "2026-09-30"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Professional Agentic Architect
+

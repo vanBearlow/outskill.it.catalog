@@ -1,0 +1,22 @@
+slug: nokia-fanos
+title: "Hands in the Strand"
+description: >
+  You have proved operational excellence under live conditions across Nokia fiber access
+  infrastructures. Navigating complex failure scenarios, provisioning composite services,
+  and passing hands-on lab evaluations prove your optical access craft.
+category: networking
+rarity: rare
+points: 30
+certName: Nokia Certified Fixed Access Networks Operation Specialist (FANOS)
+imageUrl: https://images.credly.com/images/baba75ea-56cf-46a2-8c49-b3831230519d/blob
+triggerLabel: credly.profile
+exam:
+  code: FANOS-LE
+  vendor: nokia
+  title: Nokia Fiber Access Networks Operation Specialist Lab Exam
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/fanos-lab-exam/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Certified Fixed Access Networks Operation Specialist

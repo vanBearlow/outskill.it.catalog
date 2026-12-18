@@ -1,0 +1,19 @@
+slug: tableau-consultant
+title: "A Picture's Worth a Thousand Rows"
+description: >
+  You translate business requirements into Tableau solutions and guide clients through
+  implementation choices. You connect the questions people need answered to the data and
+  views that can answer them. Fluent in both SQL and stakeholder, you spend less time
+  debating chart types and more time finding out what the chart is for.
+category: data
+rarity: rare
+points: 30
+certName: Salesforce Certified Tableau Consultant
+imageUrl: https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MA8MG&oid=00DF0000000gZsu&lastMod=1746778751000
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Tableau Consultant

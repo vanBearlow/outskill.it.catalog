@@ -1,0 +1,27 @@
+slug: nebius-physical-ai
+title: "The Roomba Has Requested an H100"
+description: >
+  You design and build Physical AI systems that connect model training and inference to
+  machines operating in the real world, including robots and autonomous systems. You
+  evaluate their behavior for safety, responsiveness, and reliable operation. The
+  vacuum has requested an H100. Nobody wants to explain the electricity bill.
+category: ai
+rarity: rare
+points: 30
+certName: "Nebius Physical AI Certification"
+imageUrl: "https://images.credly.com/images/4ccd1a18-ca8b-4ea2-b8a7-a2fd80ca8979/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: nebius
+resources:
+  - type: official
+    label: Certification page
+    url: https://nebius.com/certification/physical-ai
+  - type: official
+    label: Credly badge details
+    url: https://www.credly.com/org/nebius-academy/badge/nebius-physical-ai-certification
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nebius Academy
+  value: "Nebius Physical AI Certification"

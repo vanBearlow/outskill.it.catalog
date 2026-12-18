@@ -1,0 +1,14 @@
+slug: gcp-using-speech-api
+title: "Words into Wire"
+description: >
+  Validates hands-on skill with the Google Cloud Speech-to-Text API, including configuring recognition, audio encoding, and streaming transcription. Audio bytes transformed into actionable text: like magic, but billed per minute.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Using the Google Cloud Speech API Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Cloud Speech API"

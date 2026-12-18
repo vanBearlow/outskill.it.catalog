@@ -1,0 +1,25 @@
+slug: ab-900-copilot-fundamentals
+title: "I Have a Copilot Now"
+description: >
+  You understand how Microsoft 365 Copilot uses organizational data, how administrators
+  configure access, and how AI agents fit into a governed tenant. You can explain the
+  deployment choices without confusing a helpful assistant with an unrestricted account. The
+  AI is here; you filed the ticket.
+category: cloud
+rarity: uncommon
+points: 15
+certName: 'AB-900: Microsoft 365 Copilot and Agent Administration Fundamentals'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AB-900
+  vendor: microsoft
+  durationMinutes: 45
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-900/
+  betaUntil: "2026-01-26"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Copilot and Agent Admin
+

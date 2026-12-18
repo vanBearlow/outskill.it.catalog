@@ -1,0 +1,24 @@
+slug: canonical-using-ubuntu-desktop
+title: "Snapped Into Shape"
+description: >
+  You install and maintain Ubuntu Desktop, manage packages, gather diagnostic information,
+  and apply security policies while troubleshooting everyday problems. You can connect a
+  user's symptoms to the system beneath the interface. The Linux desktop has an advocate;
+  the printer still has its own ideas about cooperation.
+category: devops
+rarity: common
+points: 10
+certName: Using Ubuntu Desktop
+imageUrl: https://images.credly.com/images/154f7ad8-13e4-479f-9284-4a2d9e7806ae/blob
+triggerLabel: credly.profile
+exam:
+  vendor: canonical
+  title: Using Ubuntu Desktop
+  durationMinutes: 90
+  deliveredBy: vendor
+  bookingUrl: https://academy.canonical.com/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Using Ubuntu Desktop
+

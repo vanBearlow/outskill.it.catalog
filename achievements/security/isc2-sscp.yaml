@@ -1,0 +1,20 @@
+slug: isc2-sscp
+title: "The Dark Knight Shift"
+description: >
+  You operate access controls, apply cryptographic protections, and support monitoring and
+  incident response across systems and networks. Daily administration becomes part of
+  maintaining a defensible environment rather than a separate chore. The night shift still
+  has alerts, but it also has someone who knows what to check.
+category: security
+rarity: rare
+points: 30
+certName: Systems Security Certified Practitioner (SSCP)
+imageUrl: https://images.credly.com/images/c4320f01-2ff4-4508-984a-415fc94e3aec/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: isc2
+  code: SSCP
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Systems Security Certified Practitioner

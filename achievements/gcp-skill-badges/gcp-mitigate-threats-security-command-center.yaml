@@ -1,0 +1,14 @@
+slug: gcp-mitigate-threats-security-command-center
+title: "Threat Hunter on Duty"
+description: >
+  Validates the ability to use Security Command Center to detect misconfigurations, identify vulnerabilities, and respond to active threats in a Google Cloud environment. You've turned on all the alarms and you actually respond to them.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Mitigate Threats and Vulnerabilities with Security Command Center Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Security Command Center"

@@ -1,0 +1,21 @@
+slug: sc-500-cloud-ai-security
+title: "The Machines Have Terms and Conditions"
+description: >
+  You protect cloud workloads and AI systems by controlling model access, limiting data
+  exposure, and addressing adversarial risks. The safeguards must follow the application
+  from configuration to operation. The model may not read the policy, but its permissions
+  and deployment boundaries still have to obey it.
+category: security
+rarity: rare
+points: 30
+certName: 'SC-500: Cloud and AI Security Engineer Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: SC-500
+  vendor: microsoft
+  betaUntil: "2026-07-20"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cloud and AI Security

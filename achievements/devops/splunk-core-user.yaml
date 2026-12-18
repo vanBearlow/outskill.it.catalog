@@ -1,0 +1,20 @@
+slug: splunk-core-user
+title: "SPL: Day One"
+description: >
+  You navigate the search interface, build basic reports, and assemble live dashboards from
+  real-time event data. Understanding search syntax, wildcards, and time modifiers gives you
+  immediate visibility into what the systems are doing. You have typed `index=* error` and felt
+  like a hacker; it definitely counts.
+category: devops
+rarity: uncommon
+points: 15
+certName: "Splunk Core Certified User (SPLK-1001)"
+imageUrl: "https://images.credly.com/images/93ffdd67-fa3a-4690-9289-094e2e3d63bd/20-14376-SPLK-Certification-Badge-Youracclaim.com-101_Splunk-Core-Certified-User.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-1001
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Core Certified User

@@ -1,0 +1,24 @@
+slug: ab-210-d365-sales-ai-consultant
+title: "Coffee's for Closers"
+description: >
+  You design and configure AI-enhanced sales solutions in Dynamics 365 using Copilot,
+  predictive insights, guided automation, and agents. You connect these capabilities to the
+  lead-to-cash process so sellers have useful guidance at each stage. The CRM now tells you
+  exactly who to call; you still have to actually call them.
+category: business
+rarity: rare
+points: 30
+certName: 'AB-210: Dynamics 365 Sales AI Consultant Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AB-210
+  vendor: microsoft
+  durationMinutes: 120
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-210/
+  betaUntil: "2026-06-30"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Sales AI Consultant

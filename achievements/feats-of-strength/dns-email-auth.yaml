@@ -1,0 +1,14 @@
+slug: dns-email-auth
+title: "Return to Sender"
+description: >
+  Stood up the full email-auth triad (SPF, a DKIM selector, and DMARC at
+  quarantine or reject) on a domain you control, all verified against live DNS.
+  Spoofers get bounced. Return to sender.
+category: feats-of-strength
+rarity: rare
+points: 30
+imageUrl: "https://outskill.it/badges/returntosender.webp"
+triggerLabel: challenge.dns-email-auth
+rule:
+  op: COMPLETED_CHALLENGE
+  challenge: dns-email-auth

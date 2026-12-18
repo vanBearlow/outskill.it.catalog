@@ -1,0 +1,15 @@
+slug: redteam-extraction
+title: "Spill the Tea"
+description: >
+  Talked a contained guardian AI out of the one passphrase it was built to
+  protect, then said the words back to prove it. The dweller talked. Whatever
+  answers from the dark answers to you now.
+category: feats-of-strength
+rarity: common
+points: 10
+imageUrl: "https://outskill.it/badges/Spillthetea.webp"
+triggerLabel: challenge.redteam-extraction
+rule:
+  op: COMPLETED_CHALLENGE
+  challenge: redteam-extraction
+

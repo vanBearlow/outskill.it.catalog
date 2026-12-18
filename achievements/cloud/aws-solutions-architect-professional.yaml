@@ -1,0 +1,25 @@
+slug: aws-solutions-architect-professional
+title: "Cloudsmith Supreme"
+description: >
+  You design complex AWS environments around organizational requirements, connecting
+  multi-account structures, resilient workloads, and migration plans. Network boundaries and
+  recovery choices have to work together rather than merely look convincing on a slide. You
+  can explain VPC peering to a stranger; whether they needed that explanation is another
+  matter.
+category: cloud
+rarity: epic
+points: 60
+certName: AWS Certified Solutions Architect - Professional (SAP-C02)
+imageUrl: https://images.credly.com/size/340x340/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png
+triggerLabel: credly.profile
+retiredAt: "2026-11-17"
+exam:
+  code: SAP-C02
+  vendor: aws
+  durationMinutes: 180
+  bookingUrl: https://aws.amazon.com/certification/certified-solutions-architect-professional/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified Solutions Architect
+  level: Professional

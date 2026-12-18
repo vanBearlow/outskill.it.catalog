@@ -1,0 +1,20 @@
+slug: splunk-enterprise-admin
+title: Fear the Reaper (App)
+description: >
+  You deploy, configure, and maintain the underlying Splunk Enterprise infrastructure across
+  indexers, heavy forwarders, and search heads. Managing licenses, bucket lifecycles, and
+  cluster health keeps the entire data ingestion pipeline from falling over. You know where
+  every byte of log data lives, and you have an alert set if it moves.
+category: devops
+rarity: rare
+points: 30
+certName: "Splunk Enterprise Certified Admin (SPLK-1003)"
+imageUrl: "https://images.credly.com/images/6f373b45-7707-4fc7-8cd3-c4ac0f5890d5/20-14376-SPLK-Certification-Badge-Youracclaim.com-101_Splunk-Enterprise-Certified-Admin.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-1003
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Enterprise Certified Admin

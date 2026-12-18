@@ -1,0 +1,25 @@
+slug: azure-data-fundamentals
+title: "Data Acolyte"
+description: >
+  You understand relational and non-relational data, common analytical workloads, and the
+  Azure services that support them. You can distinguish a storage choice from a processing
+  requirement and explain why both matter. A database no longer becomes the right answer
+  simply because it is the one you used last time.
+category: data
+rarity: uncommon
+points: 15
+certName: 'DP-900: Microsoft Azure Data Fundamentals'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: DP-900
+  certification: "Microsoft Certified: Azure Data Fundamentals"
+  title: "Microsoft Azure Data Fundamentals"
+  vendor: microsoft
+  durationMinutes: 45
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-900/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Data Fundamentals

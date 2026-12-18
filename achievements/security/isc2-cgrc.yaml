@@ -1,0 +1,20 @@
+slug: isc2-cgrc
+title: "Risk It for the Biscuit"
+description: >
+  You connect governance requirements with risk assessments, control selection, and evidence
+  that safeguards are operating as intended. Frameworks become a working process for
+  explaining and reviewing decisions. The spreadsheets still exist, but each one is expected
+  to answer a question rather than simply survive the next audit.
+category: security
+rarity: rare
+points: 30
+certName: Certified Governance, Risk and Compliance (CGRC)
+imageUrl: https://images.credly.com/images/99604367-38e0-4da1-9566-d1b591edb026/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: isc2
+  code: CGRC
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Certified Governance, Risk and Compliance

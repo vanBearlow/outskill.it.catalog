@@ -1,0 +1,25 @@
+slug: dp-300-database-admin
+title: "Elden Admin"
+description: >
+  You manage Azure SQL environments, balancing query performance, security, and high
+  availability as workloads change. You investigate the reasons behind a slow query instead
+  of treating a larger service tier as the only troubleshooting tool. A Tarnished of the
+  database, you have faced the query planner and returned.
+category: data
+rarity: rare
+points: 30
+certName: 'DP-300: Administering Microsoft Azure SQL Solutions'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: DP-300
+  certification: "Microsoft Certified: Azure Database Administrator Associate"
+  title: "Administering Microsoft Azure SQL Solutions"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-300/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Database Administrator

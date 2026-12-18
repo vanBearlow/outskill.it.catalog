@@ -1,0 +1,23 @@
+slug: cncf-kyverno
+title: "Admission Granted"
+description: >
+  You write Kubernetes policies that validate and mutate resources as they enter the
+  cluster. Kyverno turns requirements into checks that run consistently rather than advice
+  buried in a wiki. The bad configuration gets rejected at the gate, before somebody has to
+  explain why it was allowed to become an incident.
+category: devops
+rarity: rare
+points: 30
+certName: Kyverno Certified Associate (KCA)
+imageUrl: https://images.credly.com/images/2592935a-d8fa-405d-b40a-711a75454fc2/image.png
+triggerLabel: credly.profile
+exam:
+  code: KCA
+  vendor: linux-foundation
+  durationMinutes: 90
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/kyverno-certified-associate-kca/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Kyverno Certified Associate

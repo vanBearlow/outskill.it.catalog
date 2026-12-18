@@ -1,0 +1,19 @@
+slug: sf-experience-cloud-consultant
+title: "Now You're Thinking with Portals"
+description: >
+  You build Salesforce portals, customer communities, and self-service sites that connect
+  users to the information and services they need. You shape the experience for customers
+  and partners instead of making everyone call support. You built the lobby; now keep it
+  from feeling like a DMV.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Experience Cloud Consultant
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Experience-Cloud-Consultant.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Experience Cloud Consultant

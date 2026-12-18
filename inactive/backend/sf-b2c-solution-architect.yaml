@@ -1,0 +1,15 @@
+slug: sf-b2c-solution-architect
+title: The Customer Journey Conductor
+description: >
+  Certified Salesforce B2C Solution Architect — multi-cloud architecture for
+  consumer-facing business: Commerce, Marketing, Service, and Loyalty clouds
+  stitched into one coherent customer experience. Easier said than diagrammed.
+category: backend
+rarity: epic
+points: 50
+certName: "Salesforce Certified B2C Solution Architect"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified B2C Solution Architect

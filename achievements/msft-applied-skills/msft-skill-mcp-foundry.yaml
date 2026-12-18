@@ -1,0 +1,16 @@
+slug: msft-skill-mcp-foundry
+title: "Protocol Droid"
+description: >
+  Validates the ability to integrate Model Context Protocol (MCP) tools with agents
+  in Microsoft Foundry: deploying a model, configuring an agent, connecting it to an
+  MCP server via an MCP tool, and monitoring tool usage.
+  You taught your agent to speak fluent protocol, and now it talks to everything.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Integrate model context protocol tools with agents in Microsoft Foundry"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Integrate model context protocol tools with agents in Microsoft Foundry

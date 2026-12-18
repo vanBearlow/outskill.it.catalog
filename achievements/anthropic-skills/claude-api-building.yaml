@@ -1,0 +1,15 @@
+slug: claude-api-building
+title: "Maximum Tokens, Minimum Drama"
+description: >
+  Messages, tools, streaming, and prompt caching: you build on the API directly and your
+  token budget actually survives the month.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Building with the Claude API
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Building with the Claude API

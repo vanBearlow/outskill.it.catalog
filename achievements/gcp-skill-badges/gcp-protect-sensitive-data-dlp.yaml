@@ -1,0 +1,14 @@
+slug: gcp-protect-sensitive-data-dlp
+title: "PII Patrol"
+description: >
+  Validates the ability to classify, redact, and de-identify sensitive data using Cloud Data Loss Prevention API policies and inspection templates. You've stopped your data from oversharing: a rare and valuable skill.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Protect Sensitive Data with Data Loss Prevention Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Protect Sensitive Data with Data Loss Prevention"

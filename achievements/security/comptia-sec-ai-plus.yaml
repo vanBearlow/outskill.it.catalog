@@ -1,0 +1,20 @@
+slug: comptia-sec-ai-plus
+title: "The Alignment Problem Is Yours Now"
+description: >
+  You assess model risk, protect AI workloads, and account for threats that use or target
+  intelligent systems. Useful safeguards begin with understanding the data, access, and
+  deployment choices behind the application. The attack surface gets attention even when the
+  product team would rather discuss the hype cycle.
+category: security
+rarity: rare
+points: 30
+certName: CompTIA SecAI+ (CY0-001)
+imageUrl: https://images.credly.com/images/7c798dfc-1610-42c6-8729-2b735f88fab0/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: CY0-001
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA SecAI+

@@ -1,0 +1,20 @@
+slug: nutanix-ncp-euc
+title: "Desktop as a Service (No, Really)"
+description: >
+  You support virtual desktops on Nutanix, connecting desktop pools, persistent user
+  environments, and delivery platforms such as Frame and Citrix DaaS to their
+  infrastructure. The user experience depends on several layers behaving together. Users
+  think their desktop is magic; you know it is carefully placed virtual machines.
+category: cloud
+rarity: epic
+points: 60
+certName: Nutanix Certified Professional - End User Computing (NCP-EUC)
+imageUrl: https://images.credly.com/images/4c8ea5ba-ed5e-4419-9427-e000f79e0597/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCP-EUC
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Professional - End User Computing

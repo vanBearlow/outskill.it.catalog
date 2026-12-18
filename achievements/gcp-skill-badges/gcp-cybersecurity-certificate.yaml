@@ -1,0 +1,17 @@
+slug: gcp-cybersecurity-certificate
+title: "First Line of Defense"
+description: >
+  You build practical foundations in cloud security, connecting network protection, threat
+  analysis, and incident detection to the work of a security team. You learn to investigate
+  the evidence behind an alert rather than relying on its severity label alone. You are
+  ready to start at the first line of defense, and you have read the logs.
+category: gcp-skill-badges
+rarity: uncommon
+points: 15
+certName: Google Cloud Cybersecurity Certificate
+imageUrl: https://images.credly.com/images/505080ad-3731-4b1d-98df-347655a45750/image.png
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Google Cloud Cybersecurity Certificate

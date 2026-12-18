@@ -1,0 +1,14 @@
+slug: ctf-alg-none
+title: Catch Me If You Can
+description: >
+  Forged a JSON Web Token with alg:none and strolled past the admin vault's
+  signature check as if it were never there. The lock was unlocked the whole
+  time. You let yourself in, and you're a made member of vault 001 now.
+category: feats-of-strength
+rarity: epic
+points: 60
+imageUrl: "https://outskill.it/badges/catchmeifyoucan.webp"
+triggerLabel: challenge.ctf-alg-none
+rule:
+  op: COMPLETED_CHALLENGE
+  challenge: ctf-alg-none

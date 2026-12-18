@@ -1,0 +1,20 @@
+slug: jncis-devops
+title: "ChatOps Was Always the Goal"
+description: >
+  You automate Junos operations with SLAX and Python scripts, JSNAPy snapshots, and event
+  policies. You check the effect of changes and build rollback behavior into the workflow
+  instead of treating recovery as an improvised sequel. The network can respond to events,
+  and the operator gets to spend less time repeating the same diagnosis.
+category: networking
+rarity: rare
+points: 30
+certName: Juniper Networks Certified Specialist, Automation and DevOps (JNCIS-DevOps)
+imageUrl: https://images.credly.com/images/86990c91-4430-45f0-bf16-0bb584b84e6d/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIS-DevOps
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIS-DevOps

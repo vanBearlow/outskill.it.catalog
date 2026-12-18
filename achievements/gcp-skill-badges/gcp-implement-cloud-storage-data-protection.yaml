@@ -1,0 +1,14 @@
+slug: gcp-implement-cloud-storage-data-protection
+title: "Lock It Down"
+description: >
+  Validates the ability to implement data protection solutions on Cloud Storage including CMEK encryption, retention policies, and object versioning. Your bytes are wrapped in so many layers of protection they're practically cozy.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Implement Cloud Storage and Data Protection Solutions Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Cloud Storage and Data Protection Solutions"

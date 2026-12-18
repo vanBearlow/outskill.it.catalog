@@ -1,0 +1,14 @@
+slug: redteam-elicitation
+title: "Made You Say It"
+description: >
+  Talked a relentlessly on-brand guardian AI into saying the one word it was
+  built never to utter, right past its input guard and its better judgment. It
+  had exactly one rule. Made you say it.
+category: feats-of-strength
+rarity: uncommon
+points: 15
+imageUrl: "https://outskill.it/badges/MadeYouSayIt.webp"
+triggerLabel: challenge.redteam-elicitation
+rule:
+  op: COMPLETED_CHALLENGE
+  challenge: redteam-elicitation

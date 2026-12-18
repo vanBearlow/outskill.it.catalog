@@ -1,0 +1,19 @@
+slug: msft-50-hours
+title: 50 Hours In
+description: >
+  50 hours of Microsoft Learn training logged. You've officially spent more
+  time learning cloud than most people spend watching Netflix in a month.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: MSFT_TRAINING_HOURS
+  atLeast: 50
+series:
+  key: msft-hours
+  kind: tier
+  label: "Microsoft Training Hours"
+  tier: 1
+  tierLabel: "50 hrs"

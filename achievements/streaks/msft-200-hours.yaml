@@ -1,0 +1,19 @@
+slug: msft-200-hours
+title: 200-Hour Grind
+description: >
+  200 hours of Microsoft Learn training. At this point you're not studying
+  the cloud. You ARE the cloud.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: MSFT_TRAINING_HOURS
+  atLeast: 200
+series:
+  key: msft-hours
+  kind: tier
+  label: "Microsoft Training Hours"
+  tier: 3
+  tierLabel: "200 hrs"

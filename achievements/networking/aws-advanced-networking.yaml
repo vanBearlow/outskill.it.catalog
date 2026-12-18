@@ -1,0 +1,27 @@
+slug: aws-advanced-networking
+title: "Peering Into the Abyss"
+description: >
+  You design and implement complex AWS networks, connecting cloud workloads and external
+  environments with deliberate routing and security choices. The architecture needs to
+  remain understandable when traffic takes an unexpected path. The cloud is still somebody
+  else's switches, but you have met them well enough to ask useful questions.
+category: networking
+rarity: epic
+points: 60
+certName: AWS Certified Advanced Networking - Specialty (ANS-C01)
+imageUrl: https://images.credly.com/images/4d08274f-64c1-495e-986b-3143f51b1371/image.png
+triggerLabel: credly.profile
+retiredAt: '2026-12-31'
+exam:
+  code: ANS-C01
+  vendor: aws
+  durationMinutes: 170
+  bookingUrl: https://aws.amazon.com/certification/certified-advanced-networking-specialty/
+  betaFrom: "2022-02-22"
+  betaUntil: "2022-04-11"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified Advanced Networking
+  level: Specialty
+

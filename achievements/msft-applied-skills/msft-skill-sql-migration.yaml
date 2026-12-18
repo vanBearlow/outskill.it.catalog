@@ -1,0 +1,15 @@
+slug: msft-skill-sql-migration
+title: "SQL to the Cloud (And Beyond)"
+description: >
+  Validates the ability to assess and migrate SQL Server workloads to Azure SQL
+  Database, including provisioning, migration, and disaster recovery configuration.
+  Your on-prem SQL Server can finally retire to the server graveyard with dignity.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Migrate SQL Server workloads to Azure SQL Database"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Migrate SQL Server workloads to Azure SQL Database

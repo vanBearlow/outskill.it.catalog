@@ -1,0 +1,20 @@
+slug: jncip-dc
+title: "Rack and Roll"
+description: >
+  You work with multi-pod and multi-fabric EVPN designs, controlling route exchange while
+  keeping underlay and overlay responsibilities distinct. You can explain why traffic
+  crosses a boundary instead of hoping the route leaking is the intentional kind. The data
+  center is a graph, and you understand the edges as well as the boxes.
+category: networking
+rarity: epic
+points: 60
+certName: Juniper Networks Certified Professional, Data Center (JNCIP-DC)
+imageUrl: https://images.credly.com/images/3255ac1a-212c-410b-b4a1-77eab817afea/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIP-DC
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIP-DC

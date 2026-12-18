@@ -1,0 +1,20 @@
+slug: cohesity-netbackup-appliances-pro
+title: "The Hardware Handshake"
+description: >
+  You operate integrated NetBackup software and appliance environments, connecting the
+  hardware platform to enterprise data protection requirements. Configuration and recovery
+  procedures have to work together when the ordinary path fails. The infrastructure is
+  purpose-built rather than repurposed, a distinction that becomes surprisingly important
+  during a late-night restore.
+category: devops
+rarity: epic
+points: 60
+certName: Cohesity Certified Protection Professional - NetBackup and NetBackup Appliances
+imageUrl: https://images.credly.com/images/990256be-acc3-4de2-b7f3-46761ed953b5/blob
+triggerLabel: credly.profile
+exam:
+  vendor: cohesity
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cohesity Certified Protection Professional - NetBackup and NetBackup Appliances

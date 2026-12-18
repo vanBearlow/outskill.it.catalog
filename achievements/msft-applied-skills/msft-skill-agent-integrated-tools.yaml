@@ -1,0 +1,16 @@
+slug: msft-skill-agent-integrated-tools
+title: "Where Does He Get Those Wonderful Tools?"
+description: >
+  Validates the ability to develop an agent with integrated tools using the
+  Microsoft Foundry SDK, including configuring a built-in agent toolset and
+  creating custom tools.
+  Your agent reaches for the right tool every time, and yes, you built the belt.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Develop an agent with integrated tools"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Develop an agent with integrated tools

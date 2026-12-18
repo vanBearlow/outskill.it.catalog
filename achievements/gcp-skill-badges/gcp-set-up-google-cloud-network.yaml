@@ -1,0 +1,14 @@
+slug: gcp-set-up-google-cloud-network
+title: "Network from Scratch"
+description: >
+  Validates the ability to create and configure a complete Google Cloud network from the ground up, including VPCs, subnets, and peering. You built the highway before traffic arrived; now that's infrastructure planning.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Set Up a Google Cloud Network Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Set Up a Google Cloud Network"

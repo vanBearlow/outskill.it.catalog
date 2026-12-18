@@ -1,0 +1,21 @@
+slug: ripe-ipv6-security
+title: "First Hop, Last Stand"
+description: >
+  You plan defenses against rogue Router Advertisements, neighbor-discovery exhaustion,
+  DHCPv6 spoofing, and problematic extension-header handling. The strategy accounts for how
+  IPv6 is actually present in the network, not how somebody remembers configuring it. That
+  includes the awkward investigation where everyone initially insisted IPv6 had been
+  switched off.
+category: networking
+rarity: epic
+points: 60
+certName: IPv6 Security (RIPE NCC Certified Professionals)
+imageUrl: https://images.credly.com/images/48edee34-ea03-4737-ae85-872f15edc4b1/blob
+triggerLabel: credly.profile
+exam:
+  vendor: ripe
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: RIPE NCC
+  value: IPv6 Security

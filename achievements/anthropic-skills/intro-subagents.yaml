@@ -1,0 +1,15 @@
+slug: intro-subagents
+title: "Send in the Clones"
+description: >
+  You delegate work to specialised subagents, keep the orchestrator's context clean, and
+  resist the urge to spawn a subagent to manage your subagents.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Introduction to subagents
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Introduction to subagents

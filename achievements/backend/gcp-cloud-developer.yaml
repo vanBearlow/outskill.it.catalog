@@ -1,0 +1,21 @@
+slug: gcp-cloud-developer
+title: "Cloud Run, Cloud Walk"
+description: >
+  You build scalable, highly available applications on Google Cloud and connect application
+  design to the way those services run in production. You think through deployment and
+  behaviour under load rather than stopping when the code works locally. You have personally
+  apologised to a Cloud Run container.
+category: backend
+rarity: epic
+points: 60
+certName: Professional Cloud Developer
+imageUrl: https://images.credly.com/images/614465c6-1d80-4ae6-a323-753de224422a/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/cloud-developer
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Professional Cloud Developer

@@ -1,0 +1,19 @@
+slug: ccnp-security
+title: "Perimeter Is a State of Mind"
+description: >
+  You apply network security across firewalls, VPNs, identity-aware access, and policy
+  enforcement. You connect the control to the traffic and access requirement it is supposed
+  to protect, rather than blocking things until the dashboard feels secure. Every packet
+  gets a reason to pass, not the benefit of the doubt.
+category: networking
+rarity: epic
+points: 60
+certName: CCNP Security Core (SCOR 350-701)
+imageUrl: https://images.credly.com/images/cd769843-4907-4d1a-9702-0512eb87ae6e/cisco_ccnp_security.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CCNP Security

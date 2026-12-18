@@ -1,0 +1,25 @@
+slug: dp-420-cosmos-db-developer
+title: "Infinitely Scalable, Infinitely Billed"
+description: >
+  You build cloud-native applications on Cosmos DB, connecting data models and access
+  patterns to a globally distributed database. You consider how the application reads and
+  writes rather than assuming distribution makes every design decision disappear. The
+  throughput can be elastic; your tolerance for a surprise bill is not.
+category: data
+rarity: rare
+points: 30
+certName: 'DP-420: Designing and Implementing Cloud-Native Applications Using Microsoft Azure Cosmos DB'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-specialty-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: DP-420
+  certification: "Microsoft Certified: Azure Cosmos DB Developer Specialty"
+  title: "Designing and Implementing Cloud-Native Applications Using Microsoft Azure Cosmos DB"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-420/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cosmos DB

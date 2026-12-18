@@ -1,0 +1,19 @@
+slug: aifpc-ai-foundation-professional
+title: "Foundation: Laid, AI: Understood"
+description: >
+  You understand artificial intelligence concepts, terminology, and practical applications
+  across business and technical contexts. You can distinguish the ideas behind different
+  approaches and explain where they fit without relying entirely on the latest buzzwords.
+  You now know what a neural network is and can explain it without the hand-wavy 'it's like
+  a brain' bit.
+category: ai
+rarity: common
+points: 10
+certName: "Artificial Intelligence Foundation Professional Certification - AIFPC™"
+imageUrl: "https://images.credly.com/size/340x340/images/099fb03b-52db-43bb-8a20-e7df9637934e/blob"
+triggerLabel: credly.profile
+vendor: certiprof
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AI Foundation Professional

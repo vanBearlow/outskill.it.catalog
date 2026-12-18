@@ -1,0 +1,28 @@
+slug: ccna-automation
+title: "The Network Talks Back"
+description: >
+  You use Python, REST APIs, and programmable interfaces to automate network tasks that
+  previously depended on repeated command-line work. You connect application logic to
+  infrastructure behavior and check what the automation actually changes. The network can
+  talk back, and you no longer need to type the same command forty times to start the
+  conversation.
+category: networking
+rarity: rare
+points: 30
+certName: CCNA Automation (200-901)
+imageUrl: https://images.credly.com/images/6226d25d-d002-4de7-92bc-4263b44483b5/blob
+triggerLabel: credly.profile
+# Cisco renamed DevNet Associate to CCNA Automation on 2026-02-03.
+# Keep the legacy name so previously issued badges still match.
+exam:
+  vendor: cisco
+  code: 200-901
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: DevNet Associate
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: CCNA Automation

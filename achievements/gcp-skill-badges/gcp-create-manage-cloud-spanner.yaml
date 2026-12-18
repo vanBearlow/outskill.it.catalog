@@ -1,0 +1,14 @@
+slug: gcp-create-manage-cloud-spanner
+title: "It's a Small World (After All)"
+description: >
+  Validates the ability to provision, configure, and manage Cloud Spanner instances: Google's globally distributed, horizontally scalable relational database. You're running a database that spans continents; SQL has never felt so epic.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Create and Manage Cloud Spanner Instances Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Cloud Spanner Instances"

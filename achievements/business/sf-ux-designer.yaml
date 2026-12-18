@@ -1,0 +1,19 @@
+slug: sf-ux-designer
+title: "The 60-Second Onboarding"
+description: >
+  You apply user research and the Lightning Design System to Salesforce experiences. You
+  translate what people need into interfaces and flows they can understand without leaving
+  on day one. Someone in the Ohana remembered the humans, and you brought the research to
+  prove it.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Platform User Experience Designer
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/UX%20Designer.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Platform User Experience Designer

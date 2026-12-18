@@ -1,0 +1,20 @@
+slug: isc2-csslp
+title: "Shift Left or Go Home"
+description: >
+  You incorporate security into software requirements, design, development, testing, and
+  eventual retirement. Reviews look for weaknesses while the team can still change the
+  implementation instead of merely documenting the damage. A pull request is another chance
+  to prevent a finding from becoming an incident report.
+category: security
+rarity: epic
+points: 60
+certName: Certified Secure Software Lifecycle Professional (CSSLP)
+imageUrl: https://images.credly.com/images/2ca15936-bd13-4db9-86cb-8da72a71d701/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: isc2
+  code: CSSLP
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Certified Secure Software Lifecycle

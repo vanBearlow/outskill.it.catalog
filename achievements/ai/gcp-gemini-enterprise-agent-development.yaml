@@ -1,0 +1,17 @@
+slug: gcp-gemini-enterprise-agent-development
+title: "Some Agency Required"
+description: >
+  You build Gemini Enterprise agents with ADK, connect them to tools and other agents through
+  MCP and A2A, and engineer the sessions, memory, and governance behind their behaviour.
+  Generating an answer is one thing. Knowing what to do next requires some agency.
+category: ai
+rarity: rare
+points: 30
+certName: "Certified Partner Specialist Gemini Enterprise Agent Development"
+imageUrl: "https://outskill.it/badges/GeminiEnterpriseAgentDevelopment.webp"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Certified Partner Specialist Gemini Enterprise Agent Development

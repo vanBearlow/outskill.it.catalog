@@ -1,0 +1,14 @@
+slug: gcp-create-secure-data-lake-storage
+title: "Fortified Waters"
+description: >
+  Validates the ability to configure a secure data lake on Cloud Storage with encryption, IAM policies, audit logging, and VPC controls. Your data lake has a moat, a drawbridge, and a very strict bouncer.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Create a Secure Data Lake on Cloud Storage Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Secure Data Lake on Cloud Storage"

@@ -1,0 +1,14 @@
+slug: claude-amazon-bedrock
+title: "Claude on the Rocks"
+description: >
+  You serve Claude through Bedrock with IAM, VPCs, and all the enterprise garnish.  Shaken by procurement, not stirred.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Claude with Amazon Bedrock
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Claude with Amazon Bedrock

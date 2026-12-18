@@ -1,0 +1,17 @@
+slug: aws-application-networking-demonstrated
+title: "Mesh Ado About Nothing"
+description: >
+  You configure application load balancers, VPC lattice topologies, and cross-account
+  traffic routing under timed lab conditions. Keeping packet flows resilient means knowing
+  how to troubleshoot routing tables before a dropped connection escalates into an incident.
+  Routing tables fear you, and latency is merely a suggestion.
+category: aws-skills
+rarity: common
+points: 10
+certName: "AWS Application Networking Demonstrated"
+imageUrl: "https://images.credly.com/images/ed8cf03b-6269-4265-a65b-68e67e49ce6b/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AWS Application Networking Demonstrated"

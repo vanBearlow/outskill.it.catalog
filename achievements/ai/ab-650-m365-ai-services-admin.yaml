@@ -1,0 +1,27 @@
+slug: ab-650-m365-ai-services-admin
+title: "Clippy With a Clearance"
+description: >
+  You manage tenant-wide AI capabilities, controlling which plugins, Copilot agents, and Graph
+  connectors are allowed to run in Microsoft 365. You treat AI services like privileged
+  identities in Entra ID, enforcing least privilege before an autonomous helper decides to help
+  itself to the executive mailbox. Clippy is back, but this time he needs a badge and an
+  explicit security clearance.
+category: ai
+rarity: rare
+points: 30
+certName: "AB-650: Microsoft 365 and AI Services Administrator Associate"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg"
+triggerLabel: microsoft.learn
+exam:
+  code: AB-650
+  certification: "Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate"
+  title: "Administering Microsoft 365 and AI Services"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-650/
+  betaUntil: "2026-10-21"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Microsoft 365 and AI Services

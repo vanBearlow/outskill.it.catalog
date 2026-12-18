@@ -1,0 +1,14 @@
+slug: heroku-architect
+title: Twelve-Factor Evangelist
+description: >
+  Certifies expert-level knowledge of Heroku's platform architecture, add-ons, pipelines, and enterprise patterns.
+  You have typed `git push heroku main` approximately ten thousand times and it still gives you a little rush.
+category: backend
+rarity: epic
+points: 40
+certName: "Heroku Certified Architect"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Heroku Certified Architect

@@ -1,0 +1,19 @@
+slug: vmware-vcap-operations
+title: "All Quiet on the Virtual Front"
+description: >
+  You operate, monitor, and optimize Cloud Foundation environments at scale, connecting
+  performance signals to the infrastructure decisions behind them. You look for capacity and
+  configuration issues before they become somebody else's outage ticket. The dashboards are
+  green, and you have a plan that goes beyond hoping they stay that way.
+category: cloud
+rarity: epic
+points: 60
+certName: 'VCAP-VCF Operations: VMware Cloud Foundation 9.0 Operations'
+imageUrl: https://images.credly.com/images/7c3bc8e9-5417-40f3-8272-80aaafcb0758/blob
+triggerLabel: credly.profile
+exam:
+  vendor: vmware
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cloud Foundation Operations

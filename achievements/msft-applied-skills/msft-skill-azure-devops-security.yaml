@@ -1,0 +1,15 @@
+slug: msft-skill-azure-devops-security
+title: "Ship It Safely or Don't Ship It"
+description: >
+  Validates the ability to implement security practices throughout a pipeline
+  using Azure DevOps, including scanning, policy gates, and secrets management.
+  Your pipeline now rejects insecure code before your CISO does.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Implement security through a pipeline using Azure DevOps"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Implement security through a pipeline using Azure DevOps

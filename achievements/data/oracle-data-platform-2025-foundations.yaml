@@ -1,0 +1,20 @@
+slug: oracle-data-platform-2025-foundations
+title: "Data of the Titans"
+description: >
+  You understand how databases, analytics, and integration fit together in Oracle's data
+  platform. You can follow a business requirement through the services that store, move, and
+  analyze the information it depends on. The pipes are foundational, but at least you now
+  know what is supposed to flow through them.
+category: data
+rarity: uncommon
+points: 15
+certName: Oracle Data Platform 2025 Certified Foundations Associate
+imageUrl: https://brm-workforce.oracle.com/pdf/certview/images/OCI25DCFA.png
+triggerLabel: oracle.certs
+retiredAt: '2026-05-29'
+exam:
+  vendor: oracle
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: Data Platform 2025 Certified Foundations Associate

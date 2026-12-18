@@ -1,0 +1,29 @@
+slug: ccnp-automation
+title: "Automatic for the People"
+description: >
+  You build network automation around APIs, model-driven interfaces, and delivery pipelines,
+  turning configuration changes into repeatable work. You connect the software process to
+  the infrastructure it controls rather than simply generating a larger block of CLI
+  commands. The change window still exists, but it no longer needs to be a typing contest.
+category: networking
+rarity: epic
+points: 60
+certName: CCNP Automation Core (AUTOCOR 350-901)
+imageUrl: https://images.credly.com/images/940bf34c-d766-4799-a23f-784b2d47fb25/blob
+triggerLabel: credly.profile
+# Cisco renamed DevNet Professional to CCNP Automation on 2026-02-03.
+# Preserve the original matcher and recognize the official legacy badge name.
+exam:
+  vendor: cisco
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: CCNP DevNet
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: DevNet Professional
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: CCNP Automation

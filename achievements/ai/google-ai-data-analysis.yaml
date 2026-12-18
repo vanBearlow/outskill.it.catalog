@@ -1,0 +1,18 @@
+slug: google-ai-data-analysis
+title: "Formula Translator"
+description: >
+  You transform unstructured exports into tidy schemas and generate intricate spreadsheet
+  formulas simply by explaining what you want to compute. You partner with models to isolate
+  anomalies, calculate key business metrics, and plot visualizations that turn raw tables
+  into clear strategy.
+category: ai
+rarity: common
+points: 10
+certName: "AI for Data Analysis"
+imageUrl: "https://images.credly.com/images/ea5fa5b5-aba1-463d-b5e7-4dbefa1442c0/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AI for Data Analysis"

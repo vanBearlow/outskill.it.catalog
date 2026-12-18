@@ -1,0 +1,17 @@
+slug: google-it-support
+title: "Reboot First, Ask Questions Later"
+description: >
+  You troubleshoot hardware, manage users across Linux and Windows, and walk people through
+  plugging cables back in with saintly patience. When the entire office subnet drops off the
+  network, you are the calm person standing in front of the rack with a console cable.
+category: devops
+rarity: common
+points: 10
+certName: "Google IT Support Certificate"
+imageUrl: "https://images.credly.com/images/7faec861-5101-4ff1-a7aa-ba169bc447cf/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google IT Support Certificate"

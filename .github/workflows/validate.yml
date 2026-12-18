@@ -1,0 +1,50 @@
+name: Validate catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# This repo is public and takes pull requests from forks, and a pull_request
+# workflow runs the file as it is on the pull request's branch. So: a
+# GitHub-hosted runner only (never self-hosted), a read-only token and no
+# secrets. Nothing here needs to write to the repo or reach another service.
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # The change-impact step diffs against the pull request base commit.
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Schema + filename + folder
+        run: npm run validate
+
+      - name: Title lint (duplicates + formula wear)
+        run: npm run lint:titles
+
+      - name: Series lint (kind/label/edition/tier invariants)
+        run: npm run lint:series
+
+      - name: Category-derived combos in sync
+        run: npm run combos:check
+
+      # Advisory, never fails the build: surfaces edits to achievements people
+      # already hold (slug renames, retiredAt, rule changes) in the job summary
+      # so a reviewer cannot miss them. See scripts/review-impact.mjs.
+      - name: Change impact on existing holders
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: npm run impact

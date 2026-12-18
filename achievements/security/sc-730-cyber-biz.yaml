@@ -1,0 +1,23 @@
+slug: sc-730-cyber-biz
+title: "Cancelled Before Season Two"
+description: >
+  You explain phishing, security risks, and protective habits in terms business stakeholders
+  can use. Translating technical concerns into everyday decisions matters more than filling
+  a presentation with acronyms. The program may have been cancelled, but the ability to
+  brief a CFO without losing the room remains useful.
+category: security
+rarity: common
+points: 15
+certName: 'SC-730: Cybersecurity Business Professional'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2026-06-29'
+exam:
+  code: SC-730
+  vendor: microsoft
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-730/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cybersecurity Business

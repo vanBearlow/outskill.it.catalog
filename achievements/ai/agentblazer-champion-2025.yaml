@@ -1,0 +1,20 @@
+slug: agentblazer-champion-2025
+title: "Agent of Change (2025)"
+description: >
+  You took your first strides into autonomous agent workflows, wiring Agentforce into daily
+  business automations. The journey from curious admin to agent builder has officially begun.
+category: ai
+rarity: uncommon
+points: 15
+certName: "Agentblazer Champion 2025"
+imageUrl: "https://trailhead.salesforce.com/assets/agentblazer/agentblazer-level-1-a564a869686f7b888fabd8c82dafaf25928fa006be2388ab57e6f232876c2bf0.png"
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_AGENTBLAZER
+  level: 1
+  edition: "2025"
+series:
+  key: agentblazer-champion
+  kind: edition
+  label: "Agent of Change"
+  edition: "2025"

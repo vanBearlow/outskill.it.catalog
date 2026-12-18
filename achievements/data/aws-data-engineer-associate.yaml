@@ -1,0 +1,24 @@
+slug: aws-data-engineer-associate
+title: "Glue Is in the Details"
+description: >
+  You ingest, transform, and orchestrate data across AWS with Glue, Kinesis, S3,
+  and the rest of the pipeline. The data arrives, the jobs run, and the dashboard
+  says everything is fine, which is when you check the logs.
+category: data
+rarity: rare
+points: 30
+certName: AWS Certified Data Engineer - Associate (DEA-C01)
+imageUrl: https://images.credly.com/images/e5c85d7f-4e50-431e-b5af-fa9d9b0596e7/image.png
+triggerLabel: credly.profile
+exam:
+  code: DEA-C01
+  vendor: aws
+  durationMinutes: 130
+  bookingUrl: https://aws.amazon.com/certification/certified-data-engineer-associate/
+  betaUntil: "2024-01-12"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified Data Engineer
+  level: Associate
+

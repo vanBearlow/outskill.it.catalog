@@ -1,0 +1,20 @@
+slug: sf-education-cloud-consultant
+title: "Professor Ohana"
+description: >
+  You implement Salesforce for higher-education relationships, connecting recruitment
+  pipelines, student success plans, and alumni engagement. You translate institutional needs
+  into processes that support people throughout their relationship with the university. The
+  relationships are now managed better than the parking.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Education Cloud Consultant
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Education-Cloud-Consultant.png
+triggerLabel: salesforce.trailhead
+retiredAt: '2027-02-01'
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Education Cloud Consultant

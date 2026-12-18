@@ -1,0 +1,14 @@
+slug: gcp-discover-protect-sensitive-data
+title: "Data Detective"
+description: >
+  Validates the ability to scan, discover, and protect sensitive data across heterogeneous cloud environments using DLP and related Google Cloud security tooling. You found the SSNs hiding in the object storage, before anyone else did.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Discover and Protect Sensitive Data Across Your Ecosystem Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Discover and Protect Sensitive Data"

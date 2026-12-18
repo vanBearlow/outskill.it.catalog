@@ -1,0 +1,14 @@
+slug: gcp-google-sheets-functions-formulas-charts
+title: "SUM of All Fears"
+description: >
+  Validates proficiency with advanced Google Sheets functions, nested formulas, and chart creation for data analysis and visualization. VLOOKUP is beneath you now. You speak ARRAYFORMULA and QUERY fluently.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Use Functions, Formulas, and Charts in Google Sheets Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Functions, Formulas, and Charts in Google Sheets"

@@ -1,0 +1,20 @@
+slug: splunk-soar-developer
+title: If This Then Ransomware
+description: >
+  You design automated response playbooks, custom action blocks, and bi-directional API
+  connectors to investigate and contain threats in seconds. Tying telemetry directly to automated
+  remediation takes repetitive triage off analysts' plates. Incidents arrive; your playbooks
+  handle them before you finish your coffee.
+category: devops
+rarity: epic
+points: 60
+certName: "Splunk SOAR Certified Automation Developer (SPLK-2003)"
+imageUrl: "https://images.credly.com/images/6b2af3f6-1db7-4ed4-8560-fa7b26e2ec01/Splunk-SOAR-Certified-Automation-Developer.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-2003
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk SOAR Certified Automation Developer

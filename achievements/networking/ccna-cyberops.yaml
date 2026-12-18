@@ -1,0 +1,30 @@
+slug: ccna-cyberops
+title: "Knock Your SOCs Off"
+description: >
+  You monitor security events, investigate suspicious activity, and connect the evidence to
+  an appropriate response. Network and endpoint signals become part of an explanation rather
+  than another alert to dismiss. You are the analyst who actually reads the SIEM findings
+  before declaring that everything is probably fine.
+category: networking
+rarity: rare
+points: 30
+certName: CCNA Cybersecurity (200-201)
+imageUrl: https://images.credly.com/images/99c33c3f-ab7e-46dc-9490-01837434c649/blob
+triggerLabel: credly.profile
+# Recognize Cisco's legacy, intermediate, and current certification names.
+# The current CCNA Cybersecurity name took effect on 2026-02-03.
+exam:
+  vendor: cisco
+  code: 200-201
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: CyberOps Associate
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Cisco Certified Cybersecurity Associate
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: CCNA Cybersecurity

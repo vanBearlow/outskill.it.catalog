@@ -1,0 +1,17 @@
+slug: gcp-data-analytics-certificate
+title: "Insights, Delivered"
+description: >
+  You clean, query, analyze, and visualize cloud data, using SQL and business intelligence
+  methods to connect raw information to useful decisions. You can explain how the
+  recommendation follows from the evidence instead of pointing to a colorful dashboard. The
+  stakeholders receive an answer they can use, not just another export.
+category: gcp-skill-badges
+rarity: uncommon
+points: 15
+certName: Google Cloud Data Analytics Certificate
+imageUrl: https://images.credly.com/images/f53c1eb6-d93d-4b9e-ae34-922046f6b15c/image.png
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Google Cloud Data Analytics Certificate

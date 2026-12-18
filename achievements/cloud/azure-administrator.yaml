@@ -1,0 +1,25 @@
+slug: azure-administrator
+title: "Azure Thing"
+description: >
+  You manage Azure virtual machines, networks, storage, and access controls, keeping
+  everyday cloud operations orderly as requirements change. Provisioning resources is only
+  the start; you also keep track of how they connect and who can use them. You are the
+  landlord who actually fixes things.
+category: cloud
+rarity: rare
+points: 30
+certName: 'AZ-104: Microsoft Azure Administrator'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AZ-104
+  certification: "Microsoft Certified: Azure Administrator Associate"
+  title: "Microsoft Azure Administrator"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/az-104/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Administrator Associate

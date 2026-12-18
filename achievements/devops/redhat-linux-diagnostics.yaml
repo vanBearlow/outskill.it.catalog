@@ -1,0 +1,28 @@
+slug: redhat-linux-diagnostics
+title: "Doctor, It Hurts When I strace"
+description: >
+  You investigate Linux performance and reliability problems using system evidence,
+  profiling tools, and careful diagnosis. Kernel tuning and postmortems follow the findings
+  rather than replace them. You read /proc like other people read the news, and a useful
+  flamegraph can still improve your entire afternoon.
+category: devops
+rarity: rare
+points: 30
+certName: Red Hat Certified Specialist in Linux Diagnostics and Troubleshooting (EX342)
+imageUrl: https://images.credly.com/images/0acfb2e9-89c9-464c-9406-858fd9867bef/blob
+triggerLabel: credly.profile
+# EX342 was rebranded to "Red Hat Certified Advanced System Administrator in
+# Enterprise Linux"; older badges still carry the "Specialist in Linux
+# Diagnostics" name, so match either.
+exam:
+  vendor: red-hat
+  code: EX342
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Red Hat Certified Specialist in Linux Diagnostics
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Advanced System Administrator in Enterprise Linux

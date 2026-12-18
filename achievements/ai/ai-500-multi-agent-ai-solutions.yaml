@@ -1,0 +1,24 @@
+slug: ai-500-multi-agent-ai-solutions
+title: "The Good, the Bad, and the Agentic"
+description: >
+  You design and optimise multi-agent workflows on Microsoft Foundry, coordinating
+  specialised agents and the handoffs between them. You make the whole system work as a
+  coherent solution rather than a collection of independent prompts. There are two kinds of
+  agents in this world, friend: those that hand off clean, and those that dig. Yours dig
+  straight to production.
+category: ai
+rarity: epic
+points: 60
+certName: "AI-500: Multi-Agent AI Solutions Expert"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg"
+triggerLabel: microsoft.learn
+exam:
+  code: AI-500
+  vendor: microsoft
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-500/
+  betaUntil: "2026-09-30"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Multi-Agent AI Solutions

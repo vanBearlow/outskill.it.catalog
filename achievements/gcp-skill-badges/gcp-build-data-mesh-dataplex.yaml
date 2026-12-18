@@ -1,0 +1,14 @@
+slug: gcp-build-data-mesh-dataplex
+title: "Domain Data Dealer"
+description: >
+  Validates the ability to design and implement a data mesh architecture using Google Cloud Dataplex for distributed data ownership. Centralized governance, decentralized chaos: you've achieved the balance.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Build a Data Mesh with Dataplex Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Data Mesh with Dataplex"

@@ -1,0 +1,20 @@
+slug: hashi-vault-associate
+title: "The Master of Unsealing"
+description: >
+  You manage secrets, dynamic credentials, and encryption services with Vault, connecting
+  access to policy instead of embedding keys in application configuration. You understand
+  how applications obtain what they need without inheriting permanent unrestricted
+  credentials. The hardcoded API key belongs to an earlier chapter, one you would rather not
+  discuss.
+category: devops
+rarity: rare
+points: 30
+certName: 'HashiCorp Certified: Vault Associate'
+imageUrl: https://images.credly.com/images/b84d57ba-ca59-432e-a5e5-d4cafc63c25b/blob
+triggerLabel: credly.profile
+exam:
+  vendor: hashicorp
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: 'HashiCorp Certified: Vault Associate'

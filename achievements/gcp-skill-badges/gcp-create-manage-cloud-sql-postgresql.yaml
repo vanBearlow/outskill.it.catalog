@@ -1,0 +1,14 @@
+slug: gcp-create-manage-cloud-sql-postgresql
+title: "Managed Postgres, Unmeasured Relief"
+description: >
+  Validates the ability to create and manage Cloud SQL for PostgreSQL instances, including replicas, backups, and maintenance configuration. All the relational power, none of the 3am patching nightmares.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Create and Manage Cloud SQL for PostgreSQL Instances Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Cloud SQL for PostgreSQL Instances"

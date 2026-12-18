@@ -1,0 +1,20 @@
+slug: nutanix-ncp-db
+title: "Tablespace Cowboy"
+description: >
+  You deploy and automate database services with Nutanix Era and NDB, using repeatable
+  processes to manage databases on hyperconverged infrastructure. Provisioning is part of a
+  lifecycle rather than an isolated request in a queue. What used to require a manual
+  checklist now starts with a policy and a coffee break.
+category: cloud
+rarity: epic
+points: 60
+certName: Nutanix Certified Professional - Database Automation (NCP-DB)
+imageUrl: https://images.credly.com/images/5b6c72c5-f089-4305-91a6-d04256d407b0/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCP-DB
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Professional - Database Automation

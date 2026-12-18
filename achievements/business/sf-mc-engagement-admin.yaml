@@ -1,0 +1,19 @@
+slug: sf-mc-engagement-admin
+title: "Master of the Send Button"
+description: >
+  You administer data extensions, sender authentication, Automation Studio, and email
+  delivery settings in Salesforce. You keep the underlying data and configuration aligned
+  with the campaigns that depend on them. You are the last line of defence between the
+  database and a million opt-outs.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Marketing Cloud Engagement Administrator
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Marketing-Cloud-Administrator.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Marketing Cloud Engagement Administrator

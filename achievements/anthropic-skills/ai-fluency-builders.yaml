@@ -1,0 +1,15 @@
+slug: ai-fluency-builders
+title: "Move Fast, Break Nothing"
+description: >
+  You ship with AI in the loop, delegate the grunt work, and still keep enough judgment
+  on the wheel that nothing lands in prod that you did not mean to send.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: AI Fluency for Builders
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: AI Fluency for Builders

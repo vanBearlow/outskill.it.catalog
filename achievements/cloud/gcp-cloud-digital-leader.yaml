@@ -1,0 +1,21 @@
+slug: gcp-cloud-digital-leader
+title: "Business Value, Allegedly"
+description: >
+  You connect cloud capabilities to business outcomes, explaining how data, infrastructure,
+  and managed services can support an organization's goals. You can discuss adoption choices
+  without assuming that every problem needs the same platform feature. The business value is
+  clear, at least until someone opens the pricing calculator.
+category: cloud
+rarity: uncommon
+points: 15
+certName: Cloud Digital Leader
+imageUrl: https://images.credly.com/images/44994cda-b5b0-44cb-9a6d-d29b57163073/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 90
+  bookingUrl: https://cloud.google.com/learn/certification/cloud-digital-leader
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cloud Digital Leader

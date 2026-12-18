@@ -1,0 +1,16 @@
+slug: aws-databases-for-agentic-ai-demonstrated
+title: "What's Our Vector, Victor?"
+description: >
+  You build agentic data layers across Aurora PostgreSQL, DynamoDB, pgvector, and Bedrock
+  Knowledge Bases. Indexing, retrieval, and query tuning keep the right context flowing when
+  the agent needs it. The vector is clear. Victor can relax.
+category: aws-skills
+rarity: common
+points: 10
+certName: "AWS Databases for Agentic AI Demonstrated"
+imageUrl: "https://images.credly.com/images/0376ad65-85fc-48a3-ac47-f4f74a19c929/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AWS Databases for Agentic AI Demonstrated"

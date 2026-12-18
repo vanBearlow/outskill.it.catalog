@@ -1,0 +1,19 @@
+slug: cissp-issap
+title: "Castles and Moats"
+description: >
+  You translate security requirements and risk into an architecture that holds together
+  across identities, networks, applications, and data. Design decisions must remain
+  defensible when the system grows or its assumptions change. The result is built like a
+  cathedral: planned carefully, difficult to rush, and expected to last.
+category: security
+rarity: epic
+points: 75
+certName: 'CISSP-ISSAP: Information Systems Security Architecture Professional'
+imageUrl: https://images.credly.com/images/2cce140a-fcd6-4c3b-8bc5-bd8cf3d6d89e/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: isc2
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CISSP-ISSAP

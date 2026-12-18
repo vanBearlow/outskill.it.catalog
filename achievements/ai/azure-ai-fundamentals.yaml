@@ -1,0 +1,23 @@
+slug: azure-ai-fundamentals
+title: AI Initiate
+description: >
+  You understand core AI and machine learning concepts and how Azure services support common
+  AI workloads. You can explain the role of neural networks, recognise practical
+  applications, and discuss responsible use without treating the model's confidence as
+  evidence. You can now say 'responsible AI' in a meeting without flinching.
+category: ai
+rarity: uncommon
+points: 15
+certName: "AI-900: Microsoft Azure AI Fundamentals"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg"
+triggerLabel: microsoft.learn
+retiredAt: "2026-06-30"
+exam:
+  code: AI-900
+  certification: "Microsoft Certified: Azure AI Fundamentals"
+  title: "Microsoft Azure AI Fundamentals"
+  vendor: microsoft
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure AI Fundamentals

@@ -1,0 +1,20 @@
+slug: dp-750-databricks
+title: "Sparks Will Fly"
+description: >
+  You build data engineering workflows with Azure Databricks and Apache Spark, connecting
+  processing logic to the clusters that run it. You design jobs that can be managed after
+  the first successful execution, not just admired in a notebook. When the cluster scales at
+  night, it is following your plan.
+category: data
+rarity: rare
+points: 30
+certName: 'DP-750: Azure Databricks Data Engineer Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: DP-750
+  vendor: microsoft
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Databricks Data Engineer Associate

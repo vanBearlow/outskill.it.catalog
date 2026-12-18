@@ -1,0 +1,16 @@
+slug: mulesoft-integration-architect
+title: The Seam Engineer
+description: >
+  Certified MuleSoft Platform Integration Architect — enterprise integration
+  patterns, API-led connectivity at scale, hybrid deployment topologies, and
+  the systems-of-record design that makes legacy coexist with modern.
+  Every enterprise has seams. You design them on purpose.
+category: backend
+rarity: epic
+points: 45
+certName: "MuleSoft Certified Platform Integration Architect"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: MuleSoft Certified Platform Integration Architect

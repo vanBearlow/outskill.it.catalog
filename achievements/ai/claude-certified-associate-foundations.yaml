@@ -1,0 +1,17 @@
+slug: claude-certified-associate-foundations
+title: "Claude and Effect"
+description: >
+  You turn everyday business problems into reliable Claude workflows, choose the right
+  model, manage context and knowledge, and evaluate the output before trusting it. The
+  answer looked confident, so naturally you checked it.
+category: ai
+rarity: uncommon
+points: 15
+certName: "Claude Certified Associate - Foundations"
+imageUrl: "https://images.credly.com/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Anthropic
+  value: "Claude Certified Associate - Foundations"

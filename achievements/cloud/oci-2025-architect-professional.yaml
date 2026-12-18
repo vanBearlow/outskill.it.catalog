@@ -1,0 +1,21 @@
+slug: oci-2025-architect-professional
+title: "Larry's Favourite Architect"
+description: >
+  You design complex Oracle Cloud environments across regions, balancing resilience,
+  disaster recovery, and cost at enterprise scale. You can defend the tradeoffs between the
+  ideal diagram and the environment an organization can actually operate. The architecture
+  is ready; Larry still has opinions about your font choices.
+category: cloud
+rarity: epic
+points: 60
+certName: Oracle Cloud Infrastructure 2025 Certified Architect Professional (1Z0-997-25)
+imageUrl: https://brm-workforce.oracle.com/pdf/certview/images/OCICAP2025OPN.png
+triggerLabel: oracle.certs
+retiredAt: '2026-05-29'
+exam:
+  vendor: oracle
+  code: 1Z0-997-25
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: Cloud Infrastructure 2025 Certified Architect Professional

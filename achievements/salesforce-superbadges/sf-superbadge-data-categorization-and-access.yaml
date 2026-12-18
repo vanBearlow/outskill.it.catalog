@@ -1,0 +1,16 @@
+slug: sf-superbadge-data-categorization-and-access
+title: "Sorted, in Every Sense"
+description: >
+  You classify records and configure access around their purpose, sensitivity, and intended
+  audience. A useful data structure explains both where information belongs and who may use
+  it. Everything gets a place, while the permission model politely declines to give everyone
+  a master key.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Data Categorization and Access'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_data_categorization_sbu/a52e9b6f547df98587768364de2083d9_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Data Categorization and Access

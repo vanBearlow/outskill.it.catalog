@@ -1,0 +1,12 @@
+slug: kcna-kcsa
+title: Podawan With Attitude
+description: >
+  Young in the ways of the cluster, already questioning everyone's permissions.
+category: cloud
+rarity: rare
+points: 35
+imageUrl: "https://outskill.it/badges/PodawanWithAttitude.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [kcna, kcsa]

@@ -1,0 +1,19 @@
+slug: cohesity-netbackup-pro
+title: "NetBackup Never Forgets"
+description: >
+  You configure NetBackup policies, manage deduplication, and support recovery operations
+  across enterprise workloads. A backup job is one part of the story; retrieving the right
+  data when it matters is the part that earns trust. The protection plan has to survive an
+  incident, not just a successful nightly status report.
+category: devops
+rarity: epic
+points: 60
+certName: Cohesity Certified Protection Professional - NetBackup
+imageUrl: https://images.credly.com/images/b2f974b3-e6b2-4eea-8ab6-ca627b344e95/blob
+triggerLabel: credly.profile
+exam:
+  vendor: cohesity
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cohesity Certified Protection Professional - NetBackup

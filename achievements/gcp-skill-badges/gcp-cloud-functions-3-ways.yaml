@@ -1,0 +1,14 @@
+slug: gcp-cloud-functions-3-ways
+title: "Function Fashionista"
+description: >
+  Validates the ability to deploy Cloud Functions using HTTP triggers, Pub/Sub events, and Cloud Storage events across multiple integration patterns. Event-driven three ways: your serverless wardrobe is complete.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Cloud Functions: 3 Ways Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Cloud Functions: 3 Ways"

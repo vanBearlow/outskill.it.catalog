@@ -1,0 +1,15 @@
+slug: sf-technical-architect
+title: The Senate Has Been Disbanded
+description: >
+  The hardest certification in the Salesforce ecosystem. A multi-day review
+  board, an oral defence before a panel of CTAs, and fewer than 200 people
+  pass globally each year. You are not just certified. You are the standard.
+category: backend
+rarity: legendary
+points: 100
+certName: "Salesforce Certified Technical Architect"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Technical Architect

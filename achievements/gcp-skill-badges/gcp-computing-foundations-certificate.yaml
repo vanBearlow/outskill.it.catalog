@@ -1,0 +1,17 @@
+slug: gcp-computing-foundations-certificate
+title: "Ground Floor"
+description: >
+  You build a technical foundation in cloud computing, connecting infrastructure concepts to
+  the way cloud services are provisioned and used. The skills support further work in
+  engineering and cloud-native development without assuming every problem has the same
+  solution. Everyone starts somewhere; you started with a view of the whole cloud.
+category: gcp-skill-badges
+rarity: uncommon
+points: 15
+certName: Google Cloud Computing Foundations Certificate
+imageUrl: https://images.credly.com/images/4dda8ae4-99ee-476c-bca3-6f0adbab42fe/image.png
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Google Cloud Computing Foundations Certificate

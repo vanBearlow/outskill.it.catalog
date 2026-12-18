@@ -1,0 +1,20 @@
+slug: comptia-security-plus
+title: "Vulnerability Pronouncer"
+description: >
+  You connect threats, vulnerabilities, identity controls, and incident-response practices
+  to the basic work of securing systems. Confidentiality, integrity, and availability become
+  a way to reason about decisions rather than three words to memorize. The terminology is
+  under control; now the configuration has to catch up.
+category: security
+rarity: rare
+points: 30
+certName: CompTIA Security+ (SY0-701)
+imageUrl: https://images.credly.com/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: SY0-701
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA Security+

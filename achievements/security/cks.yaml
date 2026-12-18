@@ -1,0 +1,25 @@
+slug: cks
+title: "These Aren't the Pods You're Looking For"
+description: >
+  You harden Kubernetes environments, reduce unnecessary privileges, and protect workloads
+  from build time through runtime. Cluster configuration, software supply chains, and
+  monitoring all contribute to the same defensive picture. The old permissions are gone, and
+  the safer cluster did not arrive by wishing at the dashboard.
+category: security
+rarity: epic
+points: 60
+certName: Certified Kubernetes Security Specialist (CKS)
+imageUrl: https://outskill.it/badges/cks.webp
+triggerLabel: credly.profile
+exam:
+  code: CKS
+  vendor: linux-foundation
+  durationMinutes: 120
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/
+  requiresAnyOf:
+    - cka
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Certified Kubernetes Security Specialist

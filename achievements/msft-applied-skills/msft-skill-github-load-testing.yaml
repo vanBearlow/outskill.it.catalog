@@ -1,0 +1,15 @@
+slug: msft-skill-github-load-testing
+title: "To Infinity and Load Test"
+description: >
+  Validates the ability to automate Azure Load Testing using GitHub Actions,
+  including deployment slots, pull request workflows, and load test configuration.
+  Your app can now be stress-tested on every pull request, whether it wants to be or not.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Automate Azure Load Testing by using GitHub Actions"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Automate Azure Load Testing by using GitHub Actions

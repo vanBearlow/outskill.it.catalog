@@ -1,0 +1,15 @@
+slug: the-full-octocat
+title: The Full Octocat
+description: >
+  GH-900, GH-100, GH-200, GH-300, GH-500, GH-600, GH-700. Every GitHub certification
+  there is, all {requiredCount}. Read that list twice and you will notice there
+  is no GH-400. Nobody talks about GH-400. Nobody knows what happened to GH-400.
+  You would have passed that one too.
+category: feats-of-strength
+rarity: epic
+points: 60
+imageUrl: "https://outskill.it/badges/FullOctocat.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [action-figure, agentic-ai-developer, branch-manager, co-pilot-in-command, the-dependabot-whisperer, the-org-herder, gh-700]

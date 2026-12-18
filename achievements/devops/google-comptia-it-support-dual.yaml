@@ -1,0 +1,16 @@
+slug: google-comptia-it-support-dual
+title: "Double Duty on the Desk"
+description: >
+  You earned both Google's IT Support Certificate and CompTIA's A+ credential in a single
+  credential, proving your technical foundations meet independent industry standards. Whether
+  a recruiter trusts Google or CompTIA, you have both stamps on the same badge.
+category: devops
+rarity: common
+points: 10
+certName: "Google/CompTIA dual credential"
+imageUrl: "https://images.credly.com/images/dfcdc098-970d-4663-a4e3-a8880ae38573/Copy_of_Google_CompTIA_Badge_NEW-02_copy.png"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google/CompTIA dual credential"

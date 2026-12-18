@@ -1,0 +1,25 @@
+slug: sc-200-security-ops
+title: "Press F to Investigate"
+description: >
+  You investigate threats, hunt suspicious behavior, and coordinate response with Microsoft
+  Sentinel and Defender. Correlating evidence across sources turns an alert into a
+  defensible account of what happened. The notification may arrive at three in the morning;
+  the investigation does not have to begin from zero.
+category: security
+rarity: rare
+points: 30
+certName: 'SC-200: Microsoft Security Operations Analyst'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: SC-200
+  certification: "Microsoft Certified: Security Operations Analyst Associate"
+  title: "Microsoft Security Operations Analyst"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-200/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Security Operations Analyst

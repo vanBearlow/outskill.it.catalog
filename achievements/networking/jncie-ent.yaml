@@ -1,0 +1,20 @@
+slug: jncie-ent
+title: "Enterprise, Engaged"
+description: >
+  You integrate and troubleshoot enterprise routing and switching under a demanding set of
+  requirements, tracking how one configuration choice can affect the entire network. You
+  work from evidence when a change produces an unexpected result. The clock may be
+  unhelpful, but the routing table is at least willing to explain itself.
+category: networking
+rarity: epic
+points: 100
+certName: Juniper Networks Certified Expert, Enterprise Routing and Switching (JNCIE-ENT)
+imageUrl: https://images.credly.com/images/5da42eb3-af2b-44d6-90c7-3de135db7b8b/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIE-ENT
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIE-ENT

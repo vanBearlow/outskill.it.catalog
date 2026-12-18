@@ -1,0 +1,22 @@
+slug: comptia-linux-plus
+title: "I Use Arch BTW"
+description: >
+  You administer and troubleshoot Linux systems, combining configuration, security
+  hardening, and scripting to keep them manageable. The terminal gives you a direct view of
+  what is happening and a responsibility to understand each change. You know your way around
+  it, and you will absolutely tell people about it.
+category: devops
+rarity: rare
+points: 30
+certName: CompTIA Linux+ (XK0-006)
+imageUrl: https://images.credly.com/images/c8ba8fa6-ab8b-4df7-879f-4ae7b98b2765/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: XK0-006
+  betaUntil: "2025-01-30"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA Linux+
+

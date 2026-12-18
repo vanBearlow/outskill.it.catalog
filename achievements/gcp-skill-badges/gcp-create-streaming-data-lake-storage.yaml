@@ -1,0 +1,14 @@
+slug: gcp-create-streaming-data-lake-storage
+title: "Rivers to Lakes"
+description: >
+  Validates the ability to build a streaming data lake on Cloud Storage by ingesting real-time event streams via Pub/Sub and Dataflow. You've turned a firehose of events into a structured, queryable body of data.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Create a Streaming Data Lake on Cloud Storage Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Streaming Data Lake on Cloud Storage"

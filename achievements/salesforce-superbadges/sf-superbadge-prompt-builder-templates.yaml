@@ -1,0 +1,16 @@
+slug: sf-superbadge-prompt-builder-templates
+title: "Prompt Builder Templates"
+description: >
+  You create reusable prompts that bring CRM context into generated responses and configure
+  them for the Salesforce workflows that need them. Grounding and testing make the output
+  more useful than a generic answer. The model gets relevant records instead of another
+  request to "make this sound professional."
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: "Superbadge: Prompt Builder Templates"
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_prompt_builder_templates_sbu/32581be298e7d845c165a8831e821afc_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Prompt Builder Templates

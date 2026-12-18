@@ -1,0 +1,25 @@
+slug: sc-300-identity-access
+title: "Do You Even RBAC, Bro?"
+description: >
+  You manage identities, conditional access, and privileged roles so people and service
+  principals receive the permissions their work actually requires. Authentication and
+  authorization become deliberate parts of the operating model. Least privilege is no longer
+  a suggestion buried beneath an emergency request for global administrator.
+category: security
+rarity: rare
+points: 30
+certName: 'SC-300: Microsoft Identity and Access Administrator'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: SC-300
+  certification: "Microsoft Certified: Identity and Access Administrator Associate"
+  title: "Microsoft Identity and Access Administrator"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-300/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Identity and Access Administrator

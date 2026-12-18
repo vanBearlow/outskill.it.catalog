@@ -1,0 +1,19 @@
+slug: tableau-server-admin
+title: "Serve and Protect"
+description: >
+  You deploy, secure, and maintain Tableau Server, keeping access and operations consistent
+  as more teams depend on it. The dashboards need an environment that works after the launch
+  presentation has ended. You are still the person everyone emails when a workbook
+  disappears, but now you know where to start looking.
+category: data
+rarity: rare
+points: 30
+certName: Salesforce Certified Tableau Server Administrator
+imageUrl: https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MADSM&oid=00DF0000000gZsu&lastMod=1746778874000
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Tableau Server Administrator

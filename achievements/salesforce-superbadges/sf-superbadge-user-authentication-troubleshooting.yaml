@@ -1,0 +1,16 @@
+slug: sf-superbadge-user-authentication-troubleshooting
+title: "It Says My Password Is Wrong"
+description: >
+  You trace login loops, locked accounts, and single sign-on failures through the settings
+  and evidence behind each attempt. Restoring access means fixing the broken authentication
+  path without discarding its protections. The user gets back in, and "try resetting your
+  password again" retires from this ticket.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: User Authentication Troubleshooting'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-user-authentication-troubleshooting/676ffc028b808f5bb4770c59f7f32817_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: User Authentication Troubleshooting

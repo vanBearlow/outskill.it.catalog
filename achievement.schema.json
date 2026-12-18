@@ -1,0 +1,811 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AchievementYaml",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "slug",
+    "title",
+    "description",
+    "category",
+    "rarity",
+    "points",
+    "rule"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]{2,64}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "category": {
+      "enum": [
+        "cloud",
+        "security",
+        "networking",
+        "data",
+        "ai",
+        "business",
+        "backend",
+        "devops",
+        "aws-skills",
+        "msft-applied-skills",
+        "gcp-skill-badges",
+        "salesforce-superbadges",
+        "anthropic-skills",
+        "github-certs",
+        "streaks",
+        "feats-of-strength",
+        "legacy"
+      ]
+    },
+    "rarity": {
+      "enum": [
+        "common",
+        "uncommon",
+        "rare",
+        "epic",
+        "legendary"
+      ]
+    },
+    "points": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "certName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "imageUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "reward": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "triggerLabel": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "retiredAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "supersedes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slug"
+      ],
+      "properties": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]{2,64}$"
+        },
+        "from": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "resources": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "label",
+          "url"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "official",
+              "guide",
+              "course",
+              "practice-exam",
+              "video",
+              "renewal"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          }
+        }
+      }
+    },
+    "series": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "kind",
+        "label"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "minLength": 2,
+          "maxLength": 64
+        },
+        "kind": {
+          "enum": [
+            "edition",
+            "tier"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "edition": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16
+        },
+        "tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 99
+        },
+        "tierLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        }
+      }
+    },
+    "exam": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vendor"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "vendor": {
+          "enum": [
+            "microsoft",
+            "aws",
+            "google",
+            "linux-foundation",
+            "salesforce",
+            "github",
+            "oracle",
+            "cisco",
+            "juniper",
+            "red-hat",
+            "vmware",
+            "hashicorp",
+            "comptia",
+            "isc2",
+            "splunk",
+            "nutanix",
+            "cohesity",
+            "ripe",
+            "redis",
+            "nebius",
+            "anthropic",
+            "canonical",
+            "nokia",
+            "databricks",
+            "snowflake",
+            "chainguard",
+            "proofpoint",
+            "certiprof",
+            "nvidia",
+            "other"
+          ]
+        },
+        "certification": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 600
+        },
+        "betaFrom": {
+          "type": "string",
+          "format": "date"
+        },
+        "betaUntil": {
+          "type": "string",
+          "format": "date"
+        },
+        "deliveredBy": {
+          "enum": [
+            "pearson-vue",
+            "psi",
+            "certiport",
+            "kryterion",
+            "examity",
+            "linux-foundation",
+            "vendor"
+          ]
+        },
+        "bookingUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "requiresAnyOf": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 10,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]{2,64}$"
+          }
+        }
+      }
+    },
+    "vendor": {
+      "enum": [
+        "microsoft",
+        "aws",
+        "google",
+        "linux-foundation",
+        "salesforce",
+        "github",
+        "oracle",
+        "cisco",
+        "juniper",
+        "red-hat",
+        "vmware",
+        "hashicorp",
+        "comptia",
+        "isc2",
+        "splunk",
+        "nutanix",
+        "cohesity",
+        "ripe",
+        "redis",
+        "nebius",
+        "anthropic",
+        "canonical",
+        "nokia",
+        "databricks",
+        "snowflake",
+        "chainguard",
+        "proofpoint",
+        "certiprof",
+        "nvidia",
+        "other"
+      ]
+    },
+    "rule": {
+      "$ref": "#/$defs/rule"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "exam"
+        ]
+      },
+      "then": {
+        "properties": {
+          "category": {
+            "enum": [
+              "cloud",
+              "security",
+              "networking",
+              "data",
+              "ai",
+              "backend",
+              "devops",
+              "business",
+              "github-certs"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "rule": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "matchBy",
+            "value"
+          ],
+          "properties": {
+            "op": {
+              "const": "HAS_BADGE"
+            },
+            "matchBy": {
+              "const": "credly_id"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "matchBy",
+            "value"
+          ],
+          "properties": {
+            "op": {
+              "const": "HAS_BADGE"
+            },
+            "matchBy": {
+              "const": "name_contains"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "level": {
+              "type": "string",
+              "minLength": 1
+            },
+            "notContains": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "matchBy",
+            "issuer",
+            "value"
+          ],
+          "properties": {
+            "op": {
+              "const": "HAS_BADGE"
+            },
+            "matchBy": {
+              "const": "issuer_and_name"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "issuer": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "matchBy",
+            "value"
+          ],
+          "properties": {
+            "op": {
+              "const": "HAS_BADGE"
+            },
+            "matchBy": {
+              "const": "oracle_name_contains"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "level": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "matchBy",
+            "value"
+          ],
+          "properties": {
+            "op": {
+              "const": "HAS_BADGE"
+            },
+            "matchBy": {
+              "const": "skilljar_name_contains"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "slugs"
+          ],
+          "properties": {
+            "op": {
+              "const": "HAS_ALL_OF_BADGES"
+            },
+            "slugs": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]{2,64}$"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "slugs"
+          ],
+          "properties": {
+            "op": {
+              "const": "HAS_ANY_OF_BADGES"
+            },
+            "slugs": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]{2,64}$"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "category",
+            "atLeast"
+          ],
+          "properties": {
+            "op": {
+              "const": "COUNT_IN_CATEGORY"
+            },
+            "category": {
+              "enum": [
+                "cloud",
+                "security",
+                "networking",
+                "data",
+                "ai",
+                "business",
+                "backend",
+                "devops",
+                "aws-skills",
+                "msft-applied-skills",
+                "gcp-skill-badges",
+                "salesforce-superbadges",
+                "anthropic-skills",
+                "github-certs",
+                "streaks",
+                "feats-of-strength",
+                "legacy"
+              ]
+            },
+            "atLeast": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "challenge"
+          ],
+          "properties": {
+            "op": {
+              "const": "COMPLETED_CHALLENGE"
+            },
+            "challenge": {
+              "enum": [
+                "secret-handshake",
+                "ctf-alg-none",
+                "dns-email-auth",
+                "redteam-extraction",
+                "forensics-deaddrop",
+                "redteam-elicitation",
+                "redteam-blacksite",
+                "idp-federation"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "event"
+          ],
+          "properties": {
+            "op": {
+              "const": "PLATFORM_MILESTONE"
+            },
+            "event": {
+              "enum": [
+                "first-login",
+                "vault-member",
+                "integration-connected",
+                "app-installed"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "value"
+          ],
+          "properties": {
+            "op": {
+              "const": "HAS_MSFT_APPLIED_SKILL"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "value"
+          ],
+          "properties": {
+            "op": {
+              "const": "HAS_TRAILHEAD_SUPERBADGE"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "level",
+            "edition"
+          ],
+          "properties": {
+            "op": {
+              "const": "HAS_AGENTBLAZER"
+            },
+            "level": {
+              "enum": [
+                1,
+                2,
+                3
+              ]
+            },
+            "edition": {
+              "type": "string",
+              "pattern": "^\\d{4}$"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "atLeast"
+          ],
+          "properties": {
+            "op": {
+              "const": "MSFT_TRAINING_HOURS"
+            },
+            "atLeast": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "atLeast"
+          ],
+          "properties": {
+            "op": {
+              "const": "MSFT_LEARNING_PATHS"
+            },
+            "atLeast": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "atLeast"
+          ],
+          "properties": {
+            "op": {
+              "const": "MSFT_MODULES"
+            },
+            "atLeast": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "atLeast"
+          ],
+          "properties": {
+            "op": {
+              "const": "TRAILHEAD_BADGES"
+            },
+            "atLeast": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "atLeast"
+          ],
+          "properties": {
+            "op": {
+              "const": "TRAILHEAD_TRAILS"
+            },
+            "atLeast": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "atLeast"
+          ],
+          "properties": {
+            "op": {
+              "const": "TRAILHEAD_RANK"
+            },
+            "atLeast": {
+              "enum": [
+                "Scout",
+                "Hiker",
+                "Explorer",
+                "Adventurer",
+                "Mountaineer",
+                "Expeditioner",
+                "Ranger",
+                "Double Star Ranger",
+                "Triple Star Ranger",
+                "Four Star Ranger",
+                "Five Star Ranger",
+                "All Star Ranger"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "children"
+          ],
+          "properties": {
+            "op": {
+              "const": "AND"
+            },
+            "children": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/rule"
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "op",
+            "children"
+          ],
+          "properties": {
+            "op": {
+              "const": "OR"
+            },
+            "children": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/rule"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

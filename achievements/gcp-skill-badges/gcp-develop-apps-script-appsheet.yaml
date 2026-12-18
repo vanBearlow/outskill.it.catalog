@@ -1,0 +1,14 @@
+slug: gcp-develop-apps-script-appsheet
+title: "Script Kiddie"
+description: >
+  Validates the ability to automate Google Workspace workflows and extend AppSheet applications using Apps Script for custom logic and integrations. You've taught spreadsheets and apps to talk to each other: chaos, organized.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Develop with Apps Script and AppSheet Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Apps Script and AppSheet"

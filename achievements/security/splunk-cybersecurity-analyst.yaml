@@ -1,0 +1,22 @@
+slug: splunk-cybersecurity-analyst
+title: "Alert Level: Midnight"
+description: >
+  You hunt for indicators of compromise, reconstruct attacker timelines across endpoint and
+  network logs, and coordinate incident triage. Rapidly correlating disparate log sources is the
+  difference between catching a breach early and reading about it in the news. You sort true
+  positives from false positives faster than the SIEM can generate them.
+category: security
+rarity: rare
+points: 30
+certName: "Splunk Certified Cybersecurity Defense Analyst (SPLK-5001)"
+imageUrl: "https://images.credly.com/images/facb40b2-23dc-43c5-a7a1-33087a40b614/image.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-5001
+  betaUntil: "2023-09-30"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Certified Cybersecurity Defense Analyst
+

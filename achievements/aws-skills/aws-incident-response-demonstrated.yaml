@@ -1,0 +1,17 @@
+slug: aws-incident-response-demonstrated
+title: "The Calm Before the Postmortem"
+description: >
+  You detect, isolate, and remediate security incidents inside live AWS infrastructure under
+  timed pressure. Tracing adversary movements through CloudTrail and rotating compromised keys
+  demands muscle memory over theory. You have practiced being the person everyone desperately
+  calls at two in the morning.
+category: aws-skills
+rarity: common
+points: 10
+certName: "AWS Incident Response Demonstrated"
+imageUrl: "https://images.credly.com/images/8dd6f516-0dd3-4b5e-aacf-8e86e737a95d/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AWS Incident Response Demonstrated"

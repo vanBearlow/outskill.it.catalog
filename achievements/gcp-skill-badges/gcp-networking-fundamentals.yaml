@@ -1,0 +1,14 @@
+slug: gcp-networking-fundamentals
+title: "Subnets and Sanity"
+description: >
+  Validates foundational Google Cloud networking knowledge including VPCs, subnets, routing, firewall rules, and network topologies. You understand why the packets go where they go, and that's more than most.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Networking Fundamentals on Google Cloud Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Networking Fundamentals on Google Cloud"

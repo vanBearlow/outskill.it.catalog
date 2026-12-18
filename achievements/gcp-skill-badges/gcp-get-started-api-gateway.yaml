@@ -1,0 +1,14 @@
+slug: gcp-get-started-api-gateway
+title: "Gateway Drug for APIs"
+description: >
+  Validates foundational skills in deploying and managing APIs through Google Cloud API Gateway, including authentication, rate limiting, and backend routing. One gateway to rule them all, and in the cloud, bind them.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Get Started with API Gateway Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Get Started with API Gateway"

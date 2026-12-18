@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Create your own achievement
+    url: https://outskill.it/docs/validator
+    about: The web editor. Inspects your real credential, previews the card, and hands you a ready-to-commit file. Faster than filing an issue and asking someone else to do it.
+  - name: Browse the catalog
+    url: https://outskill.it/docs/achievements
+    about: Check whether the achievement you want already exists before opening anything.
+  - name: Report a security issue
+    url: https://github.com/vanBearlow/outskill.it.catalog/security/advisories/new
+    about: Privately. Not as a public issue.

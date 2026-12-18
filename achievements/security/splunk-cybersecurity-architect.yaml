@@ -1,0 +1,19 @@
+slug: splunk-cybersecurity-architect
+title: "Defense Against the Dark Arts"
+description: >
+  You design enterprise security logging architectures, MITRE ATT&CK detection matrices, and
+  resilient SOC operational frameworks. Building defensive coverage that scales requires assuming
+  the perimeter is already porous. You design security programs the way generals design
+  campaigns: with layers, fallbacks, and a healthy distrust of the network boundary.
+category: security
+rarity: epic
+points: 60
+certName: "Splunk Certified Cybersecurity Defense Architect"
+imageUrl: "https://images.credly.com/images/5d937859-0c5c-44f5-b250-0aff86d93a2a/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Certified Cybersecurity Defense Architect

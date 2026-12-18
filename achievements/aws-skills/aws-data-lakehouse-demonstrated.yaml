@@ -1,0 +1,17 @@
+slug: aws-data-lakehouse-demonstrated
+title: "Iceberg Right Ahead"
+description: >
+  You diagnose query failures and stitch together Athena, Glue, Apache Iceberg, and Lake
+  Formation into a functioning analytical tier. Partitioning data and managing table formats
+  against a live clock separates real practitioners from slide decks. You steered the whole
+  lake around it.
+category: aws-skills
+rarity: common
+points: 10
+certName: "AWS Data Lakehouse Demonstrated"
+imageUrl: "https://images.credly.com/images/505b2a51-5e9c-4587-a632-cfa238fc0db3/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AWS Data Lakehouse Demonstrated"

@@ -1,0 +1,13 @@
+slug: msft-50-paths
+title: Path Collector
+description: >
+  50 Microsoft Learn learning paths completed. You don't just read the docs,
+  you walk the guided tour every single time.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: MSFT_LEARNING_PATHS
+  atLeast: 50

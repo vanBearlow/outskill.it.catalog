@@ -1,0 +1,20 @@
+slug: nutanix-ncp-ci-aws
+title: "Cloud Atlas"
+description: >
+  You connect on-premises Nutanix environments with AWS services to support workload
+  mobility and hybrid operations. You reason about how the two environments interact instead
+  of assuming that a network connection completes the integration. You speak fluent Nutanix
+  and fluent AWS, which means the invoices arrive with different vocabularies.
+category: cloud
+rarity: epic
+points: 60
+certName: Nutanix Certified Professional - Cloud Integration - AWS (NCP-CI-AWS)
+imageUrl: https://images.credly.com/images/5cc8ee7c-3c0f-43aa-bc94-2795a50004f9/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCP-CI-AWS
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Professional - Cloud Integration - AWS

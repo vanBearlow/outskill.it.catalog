@@ -1,0 +1,14 @@
+slug: gcp-monitor-managed-service-prometheus
+title: "Prometheus Unleashed"
+description: >
+  Validates the ability to collect, store, and query Prometheus metrics from GKE workloads using Google Cloud Managed Service for Prometheus. Open-source observability, enterprise reliability. You've bridged both worlds.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Monitor Environments with Google Cloud Managed Service for Prometheus Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Managed Service for Prometheus"

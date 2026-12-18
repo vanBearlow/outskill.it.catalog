@@ -1,0 +1,17 @@
+slug: nvidia-ncp-ain
+title: "Congestion Is a Team Sport"
+description: >
+  You configure and troubleshoot the high-performance networking that keeps distributed AI workloads moving. Ethernet, InfiniBand, and collective communication all have their roles. One slow link can make a thousand GPUs wait politely.
+category: networking
+rarity: rare
+points: 30
+certName: "NVIDIA-Certified Professional AI Networking"
+imageUrl: "https://images.credly.com/images/a8bbb29f-fa14-4243-a7c0-0c620c525124/twitter_thumb_201604_blob"
+triggerLabel: credly.profile
+exam:
+  vendor: nvidia
+  code: NCP-AIN
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Professional AI Networking"

@@ -1,0 +1,18 @@
+slug: google-ai-professional
+title: "The Eight-Course Inference"
+description: >
+  You completed all eight courses across Google's applied AI suite, building a portfolio of
+  over twenty working artifacts across research, analysis, communication, and custom tooling.
+  You know when to delegate work to an agent, when to vibe code a rapid prototype, and when
+  to step in with human judgment.
+category: ai
+rarity: common
+points: 10
+certName: "Google AI Professional Certificate"
+imageUrl: "https://images.credly.com/images/ef9bf9be-70c1-4aea-922d-d1cc964c1090/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google AI Professional Certificate"

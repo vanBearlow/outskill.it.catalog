@@ -1,0 +1,14 @@
+slug: gcp-develop-serverless-apps-cloud-run
+title: "No Servers, No Worries"
+description: >
+  Validates the ability to build, containerize, and deploy serverless applications on Cloud Run with auto-scaling and traffic splitting. You've shipped a production app without managing a single server. Welcome to the future.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Develop Serverless Applications on Cloud Run Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Serverless Applications on Cloud Run"

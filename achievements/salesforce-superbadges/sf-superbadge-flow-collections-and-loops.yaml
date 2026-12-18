@@ -1,0 +1,16 @@
+slug: sf-superbadge-flow-collections-and-loops
+title: "For Each Their Own"
+description: >
+  You build collections, iterate over records, and structure updates so repeated work stays
+  within platform limits. The loop has a purpose, an exit, and a sensible place to persist
+  its results. Processing another batch should not turn the governor limits into the main
+  character.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Flow Collections and Loops'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_collections_loops_sbu/3afd9341ef014ad090e13d1e9c470837_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Flow Collections and Loops

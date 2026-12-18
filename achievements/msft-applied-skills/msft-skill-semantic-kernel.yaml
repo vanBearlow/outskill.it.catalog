@@ -1,0 +1,16 @@
+slug: msft-skill-semantic-kernel
+title: "Colonel of Truth"
+description: >
+  Validates the ability to build generative AI applications with Azure OpenAI and
+  Semantic Kernel, including prompt orchestration, plugins, memory, and grounding
+  answers in your own data. Every response now carries at least a kernel of truth, sir.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Develop generative AI apps with Azure OpenAI and Semantic Kernel"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+retiredAt: "2026-04-15"
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Develop generative AI apps with Azure OpenAI and Semantic Kernel

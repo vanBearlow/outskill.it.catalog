@@ -1,0 +1,20 @@
+slug: nutanix-ncp-ai
+title: "GPUs on Your Own Hardware"
+description: >
+  You support AI infrastructure on Nutanix, connecting GPU resources, model-serving
+  requirements, and operational workflows to the underlying hyperconverged platform. The
+  model needs a dependable environment as well as useful training data. You do not just
+  discuss where the compute lives; you manage the hardware that has to deliver it.
+category: cloud
+rarity: epic
+points: 60
+certName: Nutanix Certified Professional - Artificial Intelligence (NCP-AI)
+imageUrl: https://images.credly.com/images/092f3bbb-baf4-46cc-868c-d8ad5b2b7854/blob
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCP-AI
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Professional - Artificial Intelligence

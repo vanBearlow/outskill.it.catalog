@@ -1,0 +1,17 @@
+slug: nvidia-nca-aiio
+title: "Before the First Tensor"
+description: >
+  You understand the compute, networking, storage, and operational foundations behind enterprise AI. Before anyone trains a model, someone must explain where it runs, how it connects, and why the equipment needs its own electrical planning meeting.
+category: ai
+rarity: uncommon
+points: 15
+certName: "NVIDIA-Certified Associate AI Infrastructure and Operations"
+imageUrl: "https://images.credly.com/images/3d924691-436a-4fb6-b19b-1005ccbb6135/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: nvidia
+  code: NCA-AIIO
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Associate AI Infrastructure and Operations"

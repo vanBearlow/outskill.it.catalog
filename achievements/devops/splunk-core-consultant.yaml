@@ -1,0 +1,20 @@
+slug: splunk-core-consultant
+title: For A Few Forwarders More
+description: >
+  You translate ambiguous stakeholder requests into working architectures, from initial
+  forwarder deployments to executive dashboards. Getting the data in cleanly is only half the
+  battle; the other half is explaining why a query across five years of raw logs won't return
+  in three seconds. You speak fluent SPL, stakeholder, and "can we have that by Friday?"
+category: devops
+rarity: epic
+points: 60
+certName: "Splunk Core Certified Consultant (SPLK-3003)"
+imageUrl: "https://images.credly.com/images/197af53f-43fb-4497-b223-69d8506cad7f/20-14376-SPLK-Certification-Badge-Youracclaim.com-101_Splunk-Core-Certified-Consultant.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-3003
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk Core Certified Consultant

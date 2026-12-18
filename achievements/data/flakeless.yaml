@@ -1,0 +1,18 @@
+slug: flakeless
+title: "Flakeless"
+description: >
+  You work with Snowflake's cloud data warehouse, using SQL and the platform's storage and
+  compute model to turn data into useful results. You understand that a correct query and an
+  efficient workload are related but different achievements. The queries finish, and the
+  warehouse does not need a motivational speech.
+category: data
+rarity: rare
+points: 30
+certName: SnowPro Core Certification
+imageUrl: https://images.credly.com/images/7a2ed5ab-2bed-4b5c-84e9-fc7c71275da4/SnowProCoreTM600.png
+triggerLabel: credly.profile
+vendor: snowflake
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: SnowPro Core

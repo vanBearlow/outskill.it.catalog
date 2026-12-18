@@ -1,0 +1,16 @@
+slug: msft-skill-ai-agent
+title: "I, Agent"
+description: >
+  Validates the ability to create and configure AI agents using Microsoft Foundry,
+  including knowledge sources, tools, and multi-agent orchestration.
+  Your agent can now add knowledge, call tools, and still somehow blame you for its failures.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Create an AI agent"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+retiredAt: "2026-05-28"
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Create an AI agent

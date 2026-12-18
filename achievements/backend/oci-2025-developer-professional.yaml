@@ -1,0 +1,21 @@
+slug: oci-2025-developer-professional
+title: "Cloud Code Conjurer"
+description: >
+  You build cloud-native applications with OCI SDKs, serverless functions, and API Gateway.
+  You connect application patterns to Oracle Cloud services and turn those components into a
+  working solution rather than a collection of isolated examples. It still runs on Java
+  somewhere deep inside.
+category: backend
+rarity: epic
+points: 60
+certName: Oracle Cloud Infrastructure 2025 Certified Developer Professional (1Z0-1084-25)
+imageUrl: https://brm-workforce.oracle.com/pdf/certview/images/OCID25CP.png
+triggerLabel: oracle.certs
+retiredAt: '2026-05-29'
+exam:
+  vendor: oracle
+  code: 1Z0-1084-25
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: Cloud Infrastructure 2025 Certified Developer Professional

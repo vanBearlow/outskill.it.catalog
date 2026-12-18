@@ -1,0 +1,19 @@
+slug: oci-foundations
+title: "Welcome to the Larry-verse"
+description: >
+  You understand Oracle Cloud services, compartments, pricing, and the difference between a
+  tenancy and a region. You can explain how the pieces are organized before anyone
+  provisions resources into the wrong place. The foundations are in place, the vocabulary is
+  under control, and Larry is pleased.
+category: cloud
+rarity: uncommon
+points: 15
+certName: Oracle Cloud Infrastructure Certified Foundations Associate
+imageUrl: https://brm-workforce.oracle.com/pdf/certview/images/OCI26FNDCFA.png
+triggerLabel: oracle.certs
+exam:
+  vendor: oracle
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: Cloud Infrastructure Certified Foundations Associate

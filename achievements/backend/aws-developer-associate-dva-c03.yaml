@@ -1,0 +1,26 @@
+slug: aws-developer-associate-dva-c03
+title: Rollback Mountain
+description: >
+  You wire up Lambda, API Gateway, and DynamoDB before lunch, remember your
+  timeouts without being asked, and have watched a stack roll itself all the
+  way back at 4:59 on a Friday.
+category: backend
+rarity: rare
+points: 30
+certName: AWS Certified Developer - Associate (DVA-C03)
+imageUrl: https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png
+triggerLabel: credly.profile
+supersedes:
+  slug: aws-developer-associate
+  from: "2026-12-01"
+exam:
+  code: DVA-C03
+  vendor: aws
+  durationMinutes: 130
+  bookingUrl: https://aws.amazon.com/certification/certified-developer-associate/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified Developer
+  level: Associate
+

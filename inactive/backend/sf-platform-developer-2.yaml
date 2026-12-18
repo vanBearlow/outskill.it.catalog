@@ -1,0 +1,15 @@
+slug: sf-platform-developer-2
+title: Governor Limit Survivor
+description: >
+  Advanced Salesforce development mastery — asynchronous processing, design
+  patterns, test coverage discipline, and performance optimization under the
+  platform's strict governor limits. You've fought the heap size limit and won.
+category: backend
+rarity: epic
+points: 40
+certName: "Salesforce Certified Platform Developer II"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Platform Developer II

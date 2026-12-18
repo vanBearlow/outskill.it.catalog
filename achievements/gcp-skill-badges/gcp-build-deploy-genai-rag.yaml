@@ -1,0 +1,14 @@
+slug: gcp-build-deploy-genai-rag
+title: "Retrieval Is Not Cheating"
+description: >
+  Validates the ability to architect and deploy a generative AI solution using a Retrieval-Augmented Generation framework on Google Cloud. Grounding a language model in facts: the hero move of our era.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Build and Deploy a Generative AI Solution Using a RAG Framework Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Generative AI Solution Using a RAG Framework"

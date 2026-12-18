@@ -1,0 +1,17 @@
+slug: aws-securing-agent-identities-demonstrated
+title: "Scope and Dagger"
+description: >
+  You secure autonomous agents with scoped identities, temporary credentials, and signed
+  requests across AWS services. IAM roles, token claims, and policy conditions keep machine
+  access deliberate and traceable under live lab pressure. The cloak is optional. The scope
+  is not.
+category: aws-skills
+rarity: common
+points: 10
+certName: "AWS Securing Agent Identities Demonstrated"
+imageUrl: "https://images.credly.com/images/d5137ca1-d9a1-4afb-b0da-82711fcb16e9/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AWS Securing Agent Identities Demonstrated"

@@ -1,0 +1,12 @@
+slug: multi-cloud-adept
+title: The Multi-Cloud Adept
+description: >
+  AWS Pro, Azure Expert, and GCP Professional: you've beaten all three
+  cloud vendors and emerged with a healthy suspicion of vendor lock-in.
+category: cloud
+rarity: epic
+points: 100
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [aws-solutions-architect-professional, azurely-certified, gcp-professional-whisperer]

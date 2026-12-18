@@ -1,0 +1,25 @@
+slug: azure-security-fundamentals
+title: "Security Acolyte"
+description: >
+  You connect identity, compliance, and security concepts to the controls that protect cloud
+  services and business information. Least privilege and verification become practical
+  design choices rather than presentation slogans. Your own Git commits are slowly learning
+  that trust is something to justify, not inherit.
+category: security
+rarity: uncommon
+points: 15
+certName: 'SC-900: Microsoft Security, Compliance, and Identity Fundamentals'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: SC-900
+  certification: "Microsoft Certified: Security, Compliance, and Identity Fundamentals"
+  title: "Microsoft Security, Compliance, and Identity Fundamentals"
+  vendor: microsoft
+  durationMinutes: 45
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-900/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Security, Compliance, and Identity Fundamentals

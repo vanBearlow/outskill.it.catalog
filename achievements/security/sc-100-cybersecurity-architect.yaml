@@ -1,0 +1,24 @@
+slug: sc-100-cybersecurity-architect
+title: "The Art of War"
+description: >
+  You design security strategies that connect identity, data, applications, and
+  infrastructure across an organization. Zero-trust principles become architecture
+  decisions, operational priorities, and measurable controls rather than another slogan. The
+  security committee still meets, but your diagram gives it something more useful to debate.
+category: security
+rarity: epic
+points: 60
+certName: 'SC-100: Microsoft Cybersecurity Architect'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: SC-100
+  certification: "Microsoft Certified: Cybersecurity Architect Expert"
+  title: "Microsoft Cybersecurity Architect"
+  vendor: microsoft
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-100/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cybersecurity Architect

@@ -1,0 +1,25 @@
+slug: mb-920-dynamics-365-erp-fundamentals
+title: "ERP Curious"
+description: >
+  You understand how Dynamics 365 supports finance, supply chain, commerce, human resources,
+  and project operations. You can connect those applications to the business processes
+  behind an ERP system without pretending an implementation is just another software
+  installation. You have peered into the abyss and developed a healthy respect for
+  timelines.
+category: business
+rarity: uncommon
+points: 15
+certName: 'MB-920: Microsoft Dynamics 365 Fundamentals (ERP)'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: "2025-12-31"
+exam:
+  code: MB-920
+  certification: "Microsoft Certified: Dynamics 365 Fundamentals (ERP)"
+  title: "Microsoft Dynamics 365 Fundamentals (ERP)"
+  vendor: microsoft
+  durationMinutes: 45
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Fundamentals (ERP)

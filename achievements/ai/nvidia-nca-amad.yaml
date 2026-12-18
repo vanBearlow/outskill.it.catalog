@@ -1,0 +1,16 @@
+slug: nvidia-nca-amad
+title: "The Canary Gets a GPU"
+description: >
+  You understand how to build, customize, deploy, and evaluate AI applications on NVIDIA platforms. A model rollout now includes inference behavior, monitoring, and staged exposure. The canary is accelerated; the rollback plan remains mandatory.
+category: ai
+rarity: uncommon
+points: 15
+certName: "NVIDIA-Certified Associate AI Model and Application Development"
+triggerLabel: credly.profile
+exam:
+  vendor: nvidia
+  code: NCA-AMAD
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Associate AI Model and Application Development"

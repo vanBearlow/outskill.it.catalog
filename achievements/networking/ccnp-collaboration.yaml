@@ -1,0 +1,19 @@
+slug: ccnp-collaboration
+title: "Did You Try Turning Off the Codec?"
+description: >
+  You configure and troubleshoot unified communications systems so calling, signaling, and
+  media work together across the deployment. A meeting that connects reliably depends on
+  more than a calendar invitation and optimism. You trace the conversation through the
+  infrastructure, then let everyone else debate whether it needed to be a meeting.
+category: networking
+rarity: epic
+points: 60
+certName: CCNP Collaboration Core (CLCOR 350-801)
+imageUrl: https://images.credly.com/images/97f6414d-25a3-41fb-8f7d-741ac1ad4386/cisco_ccnp_collaboration.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CCNP Collaboration

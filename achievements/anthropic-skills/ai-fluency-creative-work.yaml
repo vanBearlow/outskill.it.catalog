@@ -1,0 +1,15 @@
+slug: ai-fluency-creative-work
+title: "The Muse Has a Context Window"
+description: >
+  You can decide where AI belongs in your creative process and where your
+  own judgment should take the lead. Inspiration now comes with a conversation history.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: "AI Fluency for Creative Work"
+imageUrl: "https://outskill.it/badges/claude.webp"
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: "AI Fluency for Creative Work"

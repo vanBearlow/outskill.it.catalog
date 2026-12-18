@@ -1,0 +1,20 @@
+slug: branch-manager
+title: "Branch Manager"
+description: >
+  You use repositories, branches, issues, and pull requests to collaborate on a project with
+  a reviewable history. You understand where a change belongs and how it reaches the shared
+  codebase. The merge conflict is no longer a personal affront, and you are officially on
+  record as someone who commits.
+category: github-certs
+rarity: uncommon
+points: 15
+certName: 'GH-900: GitHub Foundations'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/github-foundations.svg
+triggerLabel: microsoft.learn
+exam:
+  vendor: github
+  code: GH-900
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: GitHub Foundations

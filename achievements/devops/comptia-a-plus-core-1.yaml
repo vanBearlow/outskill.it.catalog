@@ -1,0 +1,20 @@
+slug: comptia-a-plus-core-1
+title: "Press F to Pay Respects"
+description: >
+  You work through hardware, mobile devices, networking, and virtualization fundamentals to
+  diagnose practical support problems. You can connect the symptoms a user reports to the
+  components that might explain them. The troubleshooting method is systematic, even when
+  the final answer involves replacing thermal paste and pretending to enjoy it.
+category: devops
+rarity: uncommon
+points: 15
+certName: CompTIA A+ Core 1 (220-1201)
+imageUrl: https://images.credly.com/images/f6d62c5d-1e1d-4de6-92ee-8dc8c80b1c7b/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: 220-1201
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA A+ Core 1

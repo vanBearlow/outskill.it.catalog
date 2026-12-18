@@ -1,0 +1,20 @@
+slug: jncie-sp
+title: "Instant Transmission"
+description: >
+  You build and troubleshoot service provider networks, integrating routing, transport, and
+  customer-facing services into a coherent deployment. The requirements demand both
+  configuration skill and an understanding of how the pieces interact. The proctor may be
+  silent, but the network provides a running commentary through every route and label.
+category: networking
+rarity: epic
+points: 100
+certName: Juniper Networks Certified Expert, Service Provider Routing and Switching (JNCIE-SP)
+imageUrl: https://images.credly.com/images/b29061d1-d1d1-4f59-bf36-f84058f623a3/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIE-SP
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIE-SP

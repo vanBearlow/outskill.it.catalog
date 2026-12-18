@@ -1,0 +1,20 @@
+slug: ripe-lir-fundamentals
+title: "Address Space Landlord"
+description: >
+  You understand how Internet number resources are requested, assigned, sponsored, and
+  transferred, and how the policy process governs those decisions. You can connect registry
+  responsibilities to the records and procedures an organization needs to maintain. IPv4
+  scarcity is no longer an abstract warning; it is part of the resource plan.
+category: networking
+rarity: uncommon
+points: 15
+certName: Local Internet Registry (LIR) Fundamentals (RIPE NCC Certified Professionals)
+imageUrl: https://images.credly.com/images/ef7f53b8-4ed8-4a90-bf1b-57cb3d355575/blob
+triggerLabel: credly.profile
+exam:
+  vendor: ripe
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: RIPE NCC
+  value: Local Internet Registry

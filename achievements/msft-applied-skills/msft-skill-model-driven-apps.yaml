@@ -1,0 +1,16 @@
+slug: msft-skill-model-driven-apps
+title: "Dataverse Is My Homeworld"
+description: >
+  Validates the ability to create and manage model-driven apps with Power Apps and
+  Dataverse, including tables, forms, views, and app configuration.
+  You built the app; Dataverse quietly absorbed your entire business into its tables.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Create and manage model-driven apps with Power Apps and Dataverse"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+retiredAt: "2026-06-30"
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Create and manage model-driven apps with Power Apps and Dataverse

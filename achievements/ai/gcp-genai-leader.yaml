@@ -1,0 +1,21 @@
+slug: gcp-genai-leader
+title: "Vibes-Based Architecture"
+description: >
+  You connect generative AI capabilities to practical business use cases and understand
+  where Vertex AI and large language models fit in Google Cloud. You can discuss the value
+  and limitations of an approach without mistaking a fluent demonstration for a finished
+  solution. You've charted a course through the models and emerged with opinions.
+category: ai
+rarity: uncommon
+points: 15
+certName: "Generative AI Leader"
+imageUrl: "https://images.credly.com/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 90
+  bookingUrl: https://cloud.google.com/learn/certification/generative-ai-leader
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Generative AI Leader

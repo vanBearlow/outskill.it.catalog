@@ -1,0 +1,19 @@
+slug: sf-strategy-designer
+title: "The Empathy Map Dragon"
+description: >
+  You connect business analysis, stakeholder alignment, and design thinking to a practical
+  Salesforce roadmap. You turn competing requests into a direction that can actually be
+  delivered instead of promising every feature to everyone. Design thinking is still therapy
+  with Post-its and a deadline.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Platform Strategy Designer
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Strategy%20Designer.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Platform Strategy Designer

@@ -1,0 +1,15 @@
+slug: msft-skill-active-directory
+title: "Domain of Chaos"
+description: >
+  Validates the ability to administer Active Directory Domain Services, including
+  domain controllers, topology, objects, Group Policy, and AD security.
+  With great OU comes great responsibility.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Administer Active Directory Domain Services"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Administer Active Directory Domain Services

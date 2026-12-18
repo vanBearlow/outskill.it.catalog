@@ -1,0 +1,20 @@
+slug: jncip-ent
+title: "Big Man on Campus"
+description: >
+  You configure advanced enterprise routing with multi-area OSPF, IS-IS, BGP route
+  reflection, and deliberate routing policy. The network's path choices should follow the
+  design rather than surprise it. You know which policy changed the traffic engineering, and
+  the campus no longer needs to communicate its displeasure through intermittent outages.
+category: networking
+rarity: epic
+points: 60
+certName: Juniper Networks Certified Professional, Enterprise Routing and Switching (JNCIP-ENT)
+imageUrl: https://images.credly.com/images/305e0665-8e70-46d3-8398-ecb3726d9c6c/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIP-ENT
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIP-ENT

@@ -1,0 +1,24 @@
+slug: sf-sales-cloud-consultant
+title: "Pipeline Prophet"
+description: >
+  You implement Salesforce opportunity management, forecasting, and territory design around
+  a client's sales process. You connect the way a team sells to the data and workflows it
+  needs to maintain. Explaining why Sales still has to log its calls remains part of the
+  implementation.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Agentforce Sales Consultant
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/Sales-Cloud-Consultant.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Salesforce Certified Sales Cloud Consultant
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: Salesforce Certified Agentforce Sales Consultant

@@ -1,0 +1,15 @@
+slug: sf-superbadge-access-governance
+title: "Red Tape, Now Automated"
+description: >
+  You document why users need access, review permissions, and keep approvals connected to
+  the people and data they affect. When an auditor asks who authorized a change, the answer
+  is a record rather than a shrug. Bureaucracy finally has a useful automation story.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Access Governance'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_governing_access_sbu/476d05ca5f8e4373526963bf410cc2e0_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Access Governance

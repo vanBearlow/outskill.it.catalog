@@ -1,0 +1,15 @@
+slug: claude-code-in-action
+title: "Ship Happens"
+description: >
+  Real workflows, real repos, real pull requests: you pair with an agent that commits,
+  and you review like it is still on probation.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Claude Code in Action
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Claude Code in Action

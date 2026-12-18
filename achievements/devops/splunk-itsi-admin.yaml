@@ -1,0 +1,21 @@
+slug: splunk-itsi-admin
+title: "Keeping Up with the KPIs"
+description: >
+  You model critical business services, define predictive KPI thresholds, and configure
+  episode review workflows inside IT Service Intelligence. Linking underlying infrastructure
+  health to business impact helps teams focus on outages that actually affect customers.
+  Your glass table shows the whole business at a glance, which is impressive until the whole
+  business is red.
+category: devops
+rarity: epic
+points: 60
+certName: "Splunk IT Service Intelligence Certified Admin (SPLK-3002)"
+imageUrl: "https://images.credly.com/images/ba811958-05f3-4cda-8787-411fb09e99c1/20-14376-SPLK-Certification-Badge-Youracclaim.com-101_Splunk-IT-Service-Intelligence-Certified-Admin.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-3002
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk IT Service Intelligence Certified Admin

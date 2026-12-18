@@ -1,0 +1,26 @@
+slug: hashi-vault-pro
+title: "Crank. Medallion. Token."
+description: >
+  You deploy, harden, and operate Vault in production, planning for auto-unseal, credential
+  rotation, and disaster recovery as part of the service. Security needs to remain workable
+  when infrastructure fails or access changes. The quiet confidence comes from knowing the
+  recovery procedure before root credentials need attention at three in the morning.
+category: devops
+rarity: epic
+points: 60
+certName: 'HashiCorp Certified: Vault Operations Advanced'
+imageUrl: https://images.credly.com/images/fbf99890-162d-49fc-8e3b-4bfe27e2ec5b/blob
+triggerLabel: credly.profile
+# Renamed by HashiCorp from Professional to Advanced (exam HCVOA-002). Same
+# reasoning as the Terraform one: the OR keeps already-synced evidence matching.
+exam:
+  vendor: hashicorp
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: 'HashiCorp Certified: Vault Operations Advanced'
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: 'HashiCorp Certified: Vault Operations Professional'

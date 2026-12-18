@@ -1,0 +1,26 @@
+slug: azurely-certified
+title: "ARMageddon Averted"
+description: >
+  You design resilient Azure infrastructure with ARM templates, Bicep, networking,
+  security, governance, and disaster recovery. You understand the architecture
+  diagram, the failure modes, and which Azure Portal blade will make you question
+  every decision that led you there.
+category: cloud
+rarity: epic
+points: 60
+certName: 'AZ-305: Designing Microsoft Azure Infrastructure Solutions'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AZ-305
+  certification: "Microsoft Certified: Azure Solutions Architect Expert"
+  title: "Designing Microsoft Azure Infrastructure Solutions"
+  vendor: microsoft
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/az-305/
+  requiresAnyOf:
+    - azure-administrator
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Solutions Architect Expert

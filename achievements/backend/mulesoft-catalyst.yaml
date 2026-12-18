@@ -1,0 +1,20 @@
+slug: mulesoft-catalyst
+title: "Herding Mules"
+description: >
+  You shape enterprise integration programs around a platform operating model, measurable
+  success criteria, and a plan for change. You connect technical delivery to the way an
+  organisation will adopt and operate the result, rather than treating integration as a
+  one-off project. You sell the vision. You also deliver it.
+category: backend
+rarity: rare
+points: 30
+certName: Salesforce Certified MuleSoft Catalyst Consultant
+imageUrl: https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MAFNh&oid=00DF0000000gZsu&lastMod=1746779398000
+triggerLabel: salesforce.trailhead
+retiredAt: '2027-02-01'
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified MuleSoft Catalyst Consultant

@@ -1,0 +1,16 @@
+slug: sf-superbadge-flow-optimization
+title: "Premature Optimization, Justified"
+description: >
+  You examine queries, loops, and decision paths to remove unnecessary work from an
+  automation without changing its intended outcome. Performance improvements come from
+  understanding the process rather than rearranging boxes. This time the optimization has a
+  reason, and the runtime has fewer complaints.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Flow Optimization'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_flow_optimization_sbu/2e33ad8ae666c7065e786b116fbec7e7_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Flow Optimization

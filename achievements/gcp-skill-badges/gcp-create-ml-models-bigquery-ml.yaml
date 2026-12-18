@@ -1,0 +1,14 @@
+slug: gcp-create-ml-models-bigquery-ml
+title: "SQL Meets Machine Learning"
+description: >
+  Validates the ability to create, train, and evaluate machine learning models directly in BigQuery using SQL-based BigQuery ML syntax. Who needs Python when your data warehouse does the thinking?
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Create ML Models with BigQuery ML Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "ML Models with BigQuery ML"

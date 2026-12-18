@@ -1,0 +1,15 @@
+slug: msft-skill-defender-cloud
+title: "Compliant or Consequences"
+description: >
+  Validates the ability to implement Microsoft Defender for Cloud regulatory
+  compliance controls for Azure IaaS and PaaS workloads.
+  Your cloud posture is now tighter than a SOC 2 audit week.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Secure Azure services and workloads with Microsoft Defender for Cloud regulatory compliance controls

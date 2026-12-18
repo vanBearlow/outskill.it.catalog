@@ -1,0 +1,21 @@
+slug: nokia-4a0-f14
+title: "Cloud Over the Mesh"
+description: >
+  You passed the Nokia Wi-Fi Operations with Corteca Cloud exam, demonstrating deployment
+  and management of carrier Wi-Fi services through cloud controllers.
+category: networking
+rarity: common
+points: 0
+certName: Nokia Wi-Fi Operations with Corteca Cloud Exam (4A0-F14)
+imageUrl: https://images.credly.com/images/896260b0-c2b7-4542-9a55-50769b0a7bda/blob
+triggerLabel: credly.profile
+exam:
+  code: 4A0-F14
+  vendor: nokia
+  title: Nokia Wi-Fi Operations with Corteca Cloud Exam
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/wifi-operations-corteca-cloud/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Wi-Fi Operations with Corteca Cloud Exam

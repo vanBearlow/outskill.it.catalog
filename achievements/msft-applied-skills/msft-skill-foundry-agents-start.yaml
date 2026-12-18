@@ -1,0 +1,16 @@
+slug: msft-skill-foundry-agents-start
+title: "Baby's First Agent"
+description: >
+  Validates the ability to get started developing agents in Microsoft Foundry,
+  from deploying a model to creating and testing your very first agent in the
+  new Foundry portal.
+  Everyone starts somewhere; yours just happens to be able to think.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Get started developing agents in Microsoft Foundry"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Get started developing agents in Microsoft Foundry

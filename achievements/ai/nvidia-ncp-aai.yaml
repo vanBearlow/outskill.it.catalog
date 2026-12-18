@@ -1,0 +1,17 @@
+slug: nvidia-ncp-aai
+title: "Delegation Without a Payroll"
+description: >
+  You design and govern agentic systems that plan, use tools, and coordinate across multiple agents. Tasks can be delegated automatically, but accountability cannot. Someone still needs to know which agent approved the other agent's plan.
+category: ai
+rarity: rare
+points: 30
+certName: "NVIDIA-Certified Professional Agentic AI"
+imageUrl: "https://images.credly.com/size/340x340/images/9c5ac530-3a82-4970-ad25-d50fbe755ccb/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: nvidia
+  code: NCP-AAI
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Professional Agentic AI"

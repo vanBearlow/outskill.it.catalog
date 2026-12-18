@@ -1,0 +1,23 @@
+slug: comptia-secot-plus
+title: "Air Gaps and Other Fairy Tales"
+description: >
+  You assess and mitigate risk across industrial networks, accounting for untrusted maintenance
+  laptops, rogue wireless bridges, and third-party remote access. You design defensive controls
+  for environments that everyone insists are disconnected from the outside world right until an
+  operator plugs in a phone to charge. The air gap was comforting while it lasted; the
+  telemetry tells a different story.
+category: security
+rarity: rare
+points: 30
+certName: CompTIA SecOT+ (SOT-001)
+imageUrl: https://images.credly.com/images/c8f32eee-4e20-486b-8da5-239f6d657a44/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: SOT-001
+  betaUntil: "2026-08-07"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA SecOT+
+

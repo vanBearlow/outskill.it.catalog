@@ -1,0 +1,16 @@
+slug: sf-superbadge-extended-user-access-and-restriction
+title: "You Can Look but You Can't Edit"
+description: >
+  You combine record-level sharing and field restrictions to give users the access their
+  work requires without exposing everything else. Viewing, editing, and ownership stop being
+  interchangeable assumptions. "View only" becomes an enforced boundary rather than a polite
+  suggestion in the onboarding document.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Extended User Access and Restriction'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_record_field_access_sbu/8f34634f5670878b0d5202b567a56254_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Extended User Access and Restriction

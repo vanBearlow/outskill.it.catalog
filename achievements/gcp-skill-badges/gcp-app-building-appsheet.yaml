@@ -1,0 +1,14 @@
+slug: gcp-app-building-appsheet
+title: "No-Code, All Kudos"
+description: >
+  Validates the ability to build data-connected mobile and web applications using AppSheet without writing traditional code. You've shipped a working app without a single import statement, and it actually works.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "App Building with AppSheet Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "App Building with AppSheet"

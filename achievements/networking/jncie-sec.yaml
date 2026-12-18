@@ -1,0 +1,21 @@
+slug: jncie-sec
+title: "Defender of the Realm"
+description: >
+  You build and troubleshoot complex security environments, translating requirements into
+  controls that still work when the infrastructure misbehaves. You connect policy, traffic
+  flow, and recovery rather than treating each firewall as an isolated island. The
+  configuration has to stand on its own, and the ACLs finally have something coherent to
+  sing about.
+category: networking
+rarity: epic
+points: 100
+certName: Juniper Networks Certified Expert, Security (JNCIE-SEC)
+imageUrl: https://images.credly.com/images/8aa63985-96ce-4ad9-a4ef-0e7c4bcfbb9c/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIE-SEC
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIE-SEC

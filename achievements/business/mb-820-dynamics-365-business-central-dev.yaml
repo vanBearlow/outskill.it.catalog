@@ -1,0 +1,25 @@
+slug: mb-820-dynamics-365-business-central-dev
+title: "AL or Nothing"
+description: >
+  You build extensions and customisations for Dynamics 365 Business Central in AL. You
+  connect new functionality to the existing application without treating the base app as an
+  invitation to edit everything in sight. The language makes you appreciate the others; the
+  extension still ships gracefully.
+category: business
+rarity: rare
+points: 30
+certName: 'MB-820: Microsoft Certified: Dynamics 365 Business Central Developer Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: MB-820
+  certification: "Microsoft Certified: Dynamics 365 Business Central Developer Associate"
+  title: "Microsoft Dynamics 365 Business Central Developer"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-820/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Business Central Developer

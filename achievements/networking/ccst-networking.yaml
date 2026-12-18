@@ -1,0 +1,20 @@
+slug: ccst-networking
+title: "Newbie.exe Has Loaded"
+description: >
+  You understand network devices, addressing, and basic connectivity well enough to
+  investigate everyday support issues. You can follow a packet's path and use the evidence
+  to narrow down what failed. Wireshark is no longer an intimidating wall of colored lines;
+  it is a tool you can ask a specific question.
+category: networking
+rarity: uncommon
+points: 15
+certName: CCST Networking (100-150)
+imageUrl: https://images.credly.com/images/c60f9007-64bb-42ed-869b-e1f05d6d77f2/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+  code: 100-150
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CCST Networking

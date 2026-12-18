@@ -1,0 +1,23 @@
+slug: cncf-backstage
+title: "Backstage Pass"
+description: >
+  You organize software catalogs, templates, and documentation into a developer portal
+  people can actually navigate. Backstage helps teams find the service, its owner, and the
+  path to creating the next one. The goal is fewer messages asking where things live, not
+  another homepage everyone immediately bookmarks around.
+category: devops
+rarity: rare
+points: 30
+certName: Certified Backstage Associate (CBA)
+imageUrl: https://images.credly.com/images/d84e4fb0-dc7f-4d79-b1eb-a8a973da4965/image.png
+triggerLabel: credly.profile
+exam:
+  code: CBA
+  vendor: linux-foundation
+  durationMinutes: 90
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/certified-backstage-associate-cba/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Backstage Associate

@@ -1,0 +1,20 @@
+slug: splunk-o11y-metrics
+title: The Signal from the Noise
+description: >
+  You ingest real-time metric streams, configure dynamic alert conditions, and build high-density
+  dashboards across distributed cloud services. Separating true service degradation from ephemeral
+  spikes keeps the operations team from drowning in page fatigue. Observability is just monitoring
+  with better branding and a lot more cardinality.
+category: devops
+rarity: rare
+points: 30
+certName: "Splunk O11y Cloud Certified Metrics User (SPLK-4001)"
+imageUrl: "https://images.credly.com/images/ee1c3418-05e1-48b7-84e1-aa26076a2f41/image.png"
+triggerLabel: credly.profile
+exam:
+  vendor: splunk
+  code: SPLK-4001
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Splunk O11y Cloud Certified Metrics User

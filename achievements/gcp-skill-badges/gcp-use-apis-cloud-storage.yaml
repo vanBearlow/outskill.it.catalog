@@ -1,0 +1,14 @@
+slug: gcp-use-apis-cloud-storage
+title: "Storage, Programmatically"
+description: >
+  Validates the ability to interact with Cloud Storage using REST and client library APIs for upload, download, metadata, and lifecycle management. You've graduated from drag-and-drop to fully automated storage ops.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Use APIs to Work with Cloud Storage Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Use APIs to Work with Cloud Storage"

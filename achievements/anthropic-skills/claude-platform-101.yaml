@@ -1,0 +1,15 @@
+slug: claude-platform-101
+title: "Base Camp"
+description: >
+  Console, workbench, models, and keys: you have pitched your tent at the platform's
+  base camp and can find your way around without opening six tabs of docs.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Claude Platform 101
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Claude Platform 101

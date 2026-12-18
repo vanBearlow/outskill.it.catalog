@@ -1,0 +1,25 @@
+slug: pl-300-power-bi
+title: "Charts and Recreation"
+description: >
+  You clean and model data in Power BI, then turn it into reports and dashboards that answer
+  useful business questions. The measures need a consistent meaning before the visuals get
+  their finishing touches. The stakeholders will still request another pie chart, but this
+  time the numbers behind it are defensible.
+category: data
+rarity: rare
+points: 30
+certName: 'PL-300: Microsoft Power BI Data Analyst'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: PL-300
+  certification: "Microsoft Certified: Power BI Data Analyst Associate"
+  title: "Microsoft Power BI Data Analyst"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-300/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Power BI Data Analyst

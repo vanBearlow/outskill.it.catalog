@@ -1,0 +1,25 @@
+slug: ms-102-m365-admin
+title: "Administrator of the Whole Thing"
+description: >
+  You manage a Microsoft 365 tenant across identity, security, compliance, and services,
+  keeping enterprise-wide decisions consistent rather than treating each admin center as a
+  separate kingdom. Changes to access and policy have consequences well beyond one mailbox.
+  Someone has to hold the global admin keys.
+category: cloud
+rarity: epic
+points: 60
+certName: 'MS-102: Microsoft 365 Administrator'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2026-11-30'
+exam:
+  code: MS-102
+  certification: "Microsoft 365 Certified: Administrator Expert"
+  title: "Microsoft 365 Administrator"
+  vendor: microsoft
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Microsoft 365 Administrator

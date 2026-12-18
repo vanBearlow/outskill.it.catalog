@@ -1,0 +1,16 @@
+slug: msft-skill-purview-copilot
+title: "Every Query You Take"
+description: >
+  Validates the ability to protect information in Microsoft 365 Copilot using
+  Microsoft Purview, including audit logs, sensitivity labels, sensitive info
+  types, and DLP policies that restrict Copilot.
+  Every prompt it makes, every file it takes, it is logging you.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Protect information in Microsoft 365 Copilot by using Microsoft Purview"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Protect information in Microsoft 365 Copilot by using Microsoft Purview

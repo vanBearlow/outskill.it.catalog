@@ -1,0 +1,18 @@
+slug: google-it-automation-python
+title: "Automate the Boring Tickets"
+description: >
+  You write Python scripts to parse system logs, automate routine user provisioning,
+  interface with cloud APIs, and manage server configurations through Git. You follow the
+  cardinal rule of operations by refusing to perform the same manual task twice when a
+  well-tested script can do it faster and with less risk of human error.
+category: devops
+rarity: common
+points: 10
+certName: "Google IT Automation with Python Certificate"
+imageUrl: "https://images.credly.com/images/d4ea2102-4264-4c3c-8c9c-789a2a0a4716/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google IT Automation with Python Certificate"

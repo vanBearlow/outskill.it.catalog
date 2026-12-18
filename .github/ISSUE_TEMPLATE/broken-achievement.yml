@@ -1,0 +1,58 @@
+name: Something is wrong with an achievement
+description: It will not unlock, the badge art is broken, the exam retired, or a detail is wrong.
+title: "fix: <slug>"
+labels: ["bug"]
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: Slug
+      description: The filename without `.yaml`, which is also the last part of the catalog URL.
+      placeholder: hashi-vault-associate
+    validations:
+      required: true
+
+  - type: dropdown
+    id: what
+    attributes:
+      label: What is wrong
+      options:
+        - I hold the credential but the achievement will not unlock
+        - It unlocked for something I did not earn
+        - The badge image is broken or wrong
+        - The title or description has an error
+        - The exam has been retired by the vendor
+        - Wrong category, rarity, or points
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: Details
+      description: >
+        For a rule that will not match, the useful thing is the credential name
+        **as the source stores it**, which is often not what the badge displays.
+        Microsoft Learn stores `Power Platform Solution Architect Expert`, not
+        `Microsoft Certified: Power Platform Solution Architect Expert`. The
+        [web editor](https://outskill.it/docs/validator) shows you the stored
+        value; pasting that here usually is the whole bug report.
+    validations:
+      required: true
+
+  - type: input
+    id: evidence
+    attributes:
+      label: Public link to the credential
+      description: Only if it is relevant and you are comfortable sharing it. Optional.
+      placeholder: https://www.credly.com/badges/...
+    validations:
+      required: false
+
+  - type: markdown
+    attributes:
+      value: |
+        If a vendor has retired the exam, say so and include the retirement date.
+        Retired exams get a `retiredAt` date rather than being deleted, so everyone
+        who earned it keeps it instead of watching it vanish.

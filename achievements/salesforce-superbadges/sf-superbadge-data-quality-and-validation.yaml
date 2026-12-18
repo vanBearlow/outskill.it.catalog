@@ -1,0 +1,16 @@
+slug: sf-superbadge-data-quality-and-validation
+title: "Garbage In, Politely Declined"
+description: >
+  You configure validation and data-quality controls that reject inconsistent entries before
+  they become reports, automations, or someone else's cleanup project. Reliable records
+  start at the point of entry. Bad data still knocks, but your org now has a more convincing
+  answer than "we will fix it later."
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Data Quality and Validation'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-data-quality-and-validation/89faa0633de468d048911be66d4c305f_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Data Quality and Validation

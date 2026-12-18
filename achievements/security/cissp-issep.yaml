@@ -1,0 +1,19 @@
+slug: cissp-issep
+title: "We Can Rebuild It"
+description: >
+  You apply systems engineering to security requirements, design decisions, implementation,
+  and verification throughout a system's lifecycle. Controls need a reason to exist and
+  evidence that they meet their purpose. You have seen the schematics, questioned the
+  assumptions, and made the safeguards part of the design.
+category: security
+rarity: epic
+points: 75
+certName: 'CISSP-ISSEP: Information Systems Security Engineering Professional'
+imageUrl: https://images.credly.com/images/428a65bd-4e77-4162-8b0c-1c4dd158d5e4/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: isc2
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CISSP-ISSEP

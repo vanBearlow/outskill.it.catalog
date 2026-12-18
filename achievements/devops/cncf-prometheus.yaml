@@ -1,0 +1,23 @@
+slug: cncf-prometheus
+title: "I Gave Fire to the Cluster"
+description: >
+  You instrument services, collect metrics, and build queries and alerts that make system
+  behavior visible through Prometheus. You connect the signal to an operational question
+  instead of simply collecting more time series. The cluster now has observability, and the
+  on-call engineer has something more useful than a red dashboard.
+category: devops
+rarity: rare
+points: 30
+certName: Prometheus Certified Associate (PCA)
+imageUrl: https://images.credly.com/images/c34436dc-1cfd-4125-a862-35f9c86ca17f/image.png
+triggerLabel: credly.profile
+exam:
+  code: PCA
+  vendor: linux-foundation
+  durationMinutes: 90
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/prometheus-certified-associate/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Prometheus Certified Associate

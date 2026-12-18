@@ -1,0 +1,16 @@
+slug: sf-superbadge-flow-error-handling
+title: "Try, Catch, Pray"
+description: >
+  You add fault paths and useful diagnostics so an automation can respond predictably when
+  an action fails. Users receive a clear outcome, while administrators get the context
+  needed to investigate. The flow can still have a bad day without making everyone else
+  guess what happened.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Flow Error Handling'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_flow_error_handling_sbu/ff21f5bd056081954604219d8ed985f5_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Flow Error Handling

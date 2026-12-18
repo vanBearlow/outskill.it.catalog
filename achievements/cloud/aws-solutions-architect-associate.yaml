@@ -1,0 +1,23 @@
+slug: aws-solutions-architect-associate
+title: "Grand Designs"
+description: >
+  You design multi-tier AWS architectures that connect compute, storage, and networking with
+  appropriate security and resilience. You weigh performance and cost instead of reaching
+  for the largest instance and hoping. The subnet belongs in the design for a reason, not
+  because the diagram looked empty without it.
+category: cloud
+rarity: rare
+points: 30
+certName: AWS Certified Solutions Architect - Associate (SAA-C03)
+imageUrl: https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png
+triggerLabel: credly.profile
+exam:
+  code: SAA-C03
+  vendor: aws
+  durationMinutes: 130
+  bookingUrl: https://aws.amazon.com/certification/certified-solutions-architect-associate/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified Solutions Architect
+  level: Associate

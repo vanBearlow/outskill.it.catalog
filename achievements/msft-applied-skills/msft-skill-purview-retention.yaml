@@ -1,0 +1,15 @@
+slug: msft-skill-purview-retention
+title: "Nothing is Ever Truly Deleted"
+description: >
+  Validates the ability to implement retention policies, eDiscovery cases, and
+  Communication Compliance in Microsoft Purview.
+  Your messages live forever, but now that's a compliance feature, not a threat.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Implement retention, eDiscovery, and Communication Compliance in Microsoft Purview"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Implement retention, eDiscovery, and Communication Compliance in Microsoft Purview

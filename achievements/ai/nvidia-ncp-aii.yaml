@@ -1,0 +1,16 @@
+slug: nvidia-ncp-aii
+title: "The Bill of Materials Has Feelings"
+description: >
+  You deploy, configure, and validate NVIDIA AI infrastructure, from compute and storage to the fabric connecting it all. Every component has a specification, every specification has a dependency, and the bill of materials has become a novel with a very expensive ending.
+category: ai
+rarity: rare
+points: 30
+certName: "NVIDIA-Certified Professional AI Infrastructure"
+triggerLabel: credly.profile
+exam:
+  vendor: nvidia
+  code: NCP-AII
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Professional AI Infrastructure"

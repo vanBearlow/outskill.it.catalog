@@ -1,0 +1,19 @@
+slug: sf-mulesoft-integration-foundations
+title: "API of My Eye"
+description: >
+  You design with API-led connectivity, navigate Anypoint Platform, and wire up clean
+  integration flows before anyone attempts point-to-point chaos. Connecting modern endpoints
+  to legacy systems requires a consistent architecture rather than a pile of custom scripts.
+  The foundation is set, and your systems actually talk to each other.
+category: backend
+rarity: uncommon
+points: 15
+certName: "Salesforce Certified MuleSoft Integration Foundations"
+imageUrl: "https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MAJBC&oid=00DF0000000gZsu&lastMod=1746782446000"
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "MuleSoft Integration Foundations"

@@ -1,0 +1,22 @@
+slug: azure-developer
+title: "Azure, We Have Liftoff"
+description: >
+  You build and deploy cloud-native applications on Azure and keep the delivery
+  pipeline moving from commit to release. Your pipelines are green often enough
+  to make the release manager suspicious.
+category: backend
+rarity: rare
+points: 30
+certName: 'AZ-204: Developing Solutions for Microsoft Azure'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2026-07-31'
+exam:
+  code: AZ-204
+  certification: "Microsoft Certified: Azure Developer Associate"
+  title: "Developing Solutions for Microsoft Azure"
+  vendor: microsoft
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure Developer Associate

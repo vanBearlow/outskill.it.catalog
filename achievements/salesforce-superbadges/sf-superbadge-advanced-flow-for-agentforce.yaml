@@ -1,0 +1,16 @@
+slug: sf-superbadge-advanced-flow-for-agentforce
+title: "Advanced Flow for Agentforce"
+description: >
+  You connect complex branches, reusable subflows, and agent topic triggers into working
+  Salesforce automations. Business scenarios become explicit decisions and controlled
+  actions rather than another diagram nobody implements. The agent does the talking; your
+  flow makes sure something useful happens afterward.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: "Superbadge: Advanced Flow for Agentforce"
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-flow-for-agentforce/ffd6d2c8518d1ded0eaa68149f9141e5_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Advanced Flow for Agentforce

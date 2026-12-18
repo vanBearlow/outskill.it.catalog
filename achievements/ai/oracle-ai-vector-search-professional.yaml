@@ -1,0 +1,19 @@
+slug: oracle-ai-vector-search-professional
+title: Needle, Meet Haystack
+description: >
+  You store, index, and similarity-search vector embeddings inside Oracle Database 23ai. You
+  connect those operations into retrieval workflows so an application can find related
+  information rather than relying only on exact text matches. RAG pipelines fear you; cosine
+  distance is your love language.
+category: ai
+rarity: rare
+points: 30
+certName: "Oracle AI Vector Search Certified Professional"
+imageUrl: "https://brm-workforce.oracle.com/pdf/certview/images/DB23AIOCP.png"
+triggerLabel: oracle.certs
+exam:
+  vendor: oracle
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: "AI Vector Search Certified Professional"

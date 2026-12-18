@@ -1,0 +1,21 @@
+slug: nokia-4a0-f10
+title: "First Light on the Fiber"
+description: >
+  You passed the Nokia Fixed Networks Fundamentals exam, verifying core competence
+  in software-defined access networks, fiber architectures, and basic Lightspan device operations.
+category: networking
+rarity: common
+points: 0
+certName: Nokia Fixed Networks Fundamentals Exam (4A0-F10)
+imageUrl: https://images.credly.com/images/ce6fa7e1-2dc0-4b62-af32-05e7ee074f15/blob
+triggerLabel: credly.profile
+exam:
+  code: 4A0-F10
+  vendor: nokia
+  title: Nokia Fixed Networks Fundamentals Exam
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/fixed-networks-fundamentals/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Fixed Networks Fundamentals Exam

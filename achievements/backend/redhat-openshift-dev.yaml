@@ -1,0 +1,20 @@
+slug: redhat-openshift-dev
+title: "Use the Source, Luke"
+description: >
+  You build, deploy, and manage containerised applications on OpenShift using delivery
+  pipelines, source-to-image builds, and health checks. You connect the application
+  lifecycle to the platform that runs it instead of treating deployment as a final
+  afterthought. Your Deployment is ready before standup ends.
+category: backend
+rarity: rare
+points: 30
+certName: Red Hat Certified Specialist in OpenShift Application Development (EX288)
+imageUrl: https://images.credly.com/images/4d150849-15a4-4b82-91a4-c65f20a3e745/blob
+triggerLabel: credly.profile
+exam:
+  vendor: red-hat
+  code: EX288
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Red Hat Certified Specialist in OpenShift Application Development

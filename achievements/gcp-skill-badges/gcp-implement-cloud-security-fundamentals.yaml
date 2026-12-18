@@ -1,0 +1,14 @@
+slug: gcp-implement-cloud-security-fundamentals
+title: "Zero Trust, Maximum Confidence"
+description: >
+  Validates foundational Google Cloud security skills including IAM, VPC firewalls, audit logs, and encryption at rest and in transit. You've locked the doors, checked the logs, and rotated the keys: good start.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Implement Cloud Security Fundamentals on Google Cloud Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Cloud Security Fundamentals on Google Cloud"

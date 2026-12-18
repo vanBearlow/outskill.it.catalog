@@ -1,0 +1,16 @@
+slug: sf-superbadge-apex-web-services
+title: "Apex Goes Public"
+description: >
+  You expose Apex functionality through web-service interfaces so external systems can
+  exchange data with Salesforce. Request handling, response design, and access controls turn
+  internal logic into a dependable integration. Your org now answers calls from the outside
+  world without treating every caller like an administrator.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Apex Web Services'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-custom-api-sbu/4ffd7ac67434f88baf72b3a7f2ca0d31_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Apex Web Services

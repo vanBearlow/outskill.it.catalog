@@ -1,0 +1,16 @@
+slug: nvidia-nca-ads
+title: "The Dataset Has Right of Way"
+description: >
+  You understand GPU-accelerated data preparation, analysis, and model development. The compute lanes are ready, but the dataset must reach them first. Data movement now has right of way.
+category: data
+rarity: uncommon
+points: 15
+certName: "NVIDIA-Certified Associate Accelerated Data Science"
+triggerLabel: credly.profile
+exam:
+  vendor: nvidia
+  code: NCA-ADS
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Associate Accelerated Data Science"

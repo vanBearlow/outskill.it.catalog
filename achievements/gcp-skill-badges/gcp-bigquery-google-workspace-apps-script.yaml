@@ -1,0 +1,14 @@
+slug: gcp-bigquery-google-workspace-apps-script
+title: "Docs Meet Data"
+description: >
+  Validates the ability to connect BigQuery datasets to Google Workspace applications using Apps Script for automated reporting and data workflows. Your Google Docs just grew a petabyte-scale brain.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Integrate BigQuery Data and Google Workspace using Apps Script Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "BigQuery Data and Google Workspace using Apps Script"

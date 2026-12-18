@@ -1,0 +1,14 @@
+slug: gcp-build-infrastructure-terraform
+title: "Infrastructure as Code Cowboy"
+description: >
+  Validates the ability to define, provision, and manage Google Cloud infrastructure using Terraform HCL configurations and state management. You've written cloud architecture like it's code, because it is.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Build Infrastructure with Terraform on Google Cloud Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Terraform on Google Cloud"

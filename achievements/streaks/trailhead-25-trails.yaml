@@ -1,0 +1,20 @@
+slug: trailhead-25-trails
+title: "Trailhead: 25 Trails"
+description: >
+  Awarded for completing 25 trails on Salesforce Trailhead, demonstrating broad and
+  structured learning across many areas of the Salesforce platform. Reaching this
+  milestone earns Mountaineer-equivalent recognition for trail depth.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://res.cloudinary.com/trailhead/image/upload/public-trailhead/assets/images/ranks/mountaineer.png"
+triggerLabel: salesforce.trailhead
+rule:
+  op: TRAILHEAD_TRAILS
+  atLeast: 25
+series:
+  key: trailhead-trails
+  kind: tier
+  label: "Trailhead Trails"
+  tier: 2
+  tierLabel: "25 trails"

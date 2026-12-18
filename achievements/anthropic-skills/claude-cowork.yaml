@@ -1,0 +1,15 @@
+slug: claude-cowork
+title: "Coworker of the Month"
+description: >
+  You put Claude to work alongside you like a colleague who never books meetings, never
+  eats your lunch from the fridge, and actually reads the docs.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Introduction to Claude Cowork
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Introduction to Claude Cowork

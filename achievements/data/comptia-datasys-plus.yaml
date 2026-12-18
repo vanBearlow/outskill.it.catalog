@@ -1,0 +1,23 @@
+slug: comptia-datasys-plus
+title: "Normal Form, Abnormal Hours"
+description: >
+  You deploy, maintain, and secure databases, from schema changes and query tuning to backups
+  that have actually been restored at least once. You keep access tight and recovery plans
+  current, so an outage becomes a procedure instead of a mystery. The midnight page still
+  arrives; it just comes with a runbook now.
+category: data
+rarity: rare
+points: 30
+certName: CompTIA DataSys+ (DS0-002)
+imageUrl: https://images.credly.com/images/71839d60-b1ba-43d4-a392-98da0e1b7d29/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: DS0-002
+  durationMinutes: 90
+  betaUntil: "2026-05-28"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA DataSys+
+

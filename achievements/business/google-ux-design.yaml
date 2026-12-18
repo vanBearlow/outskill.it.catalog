@@ -1,0 +1,18 @@
+slug: google-ux-design
+title: "Affordance by Design"
+description: >
+  You conduct empathetic user interviews, synthesize personas, draft low-fidelity wireframes
+  on paper, and iterate interactive Figma prototypes through rigorous usability testing. You
+  design digital flows so intuitive that users accomplish their goals without ever needing
+  to consult documentation.
+category: business
+rarity: common
+points: 10
+certName: "Google UX Design Certificate"
+imageUrl: "https://images.credly.com/images/c5866d05-73f1-4dbf-b2b4-d8c740bb67cf/image.png"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google UX Design Certificate"

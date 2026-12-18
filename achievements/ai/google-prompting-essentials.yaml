@@ -1,0 +1,18 @@
+slug: google-prompting-essentials
+title: "Chain of Prompting"
+description: >
+  You construct reliable prompt chains, configure custom autonomous agents, and steer
+  multimodal models through complex workflows without watching them lose the plot. You treat
+  prompt design as an engineering practice where constraints, iteration, and few-shot
+  examples beat intuition every single time.
+category: ai
+rarity: common
+points: 10
+certName: "Google Prompting Essentials Certificate"
+imageUrl: "https://images.credly.com/images/192e1b0b-886c-4afa-9943-b6723c4d1e26/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Prompting Essentials"

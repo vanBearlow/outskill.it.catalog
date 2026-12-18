@@ -1,0 +1,18 @@
+slug: google-ai-essentials
+title: "Essentially Prompted"
+description: >
+  You collaborate with generative AI on everyday tasks, write prompts that make the intended
+  outcome clear, and evaluate the result before using it. You can spot when a model is
+  confidently making things up instead of assuming that polished prose means correct
+  information. Foundations laid, hallucinations noted.
+category: ai
+rarity: common
+points: 10
+certName: "Google AI Essentials V1"
+imageUrl: "https://images.credly.com/images/ea3eec65-ddad-4242-9c59-1defac0fa2d9/image.png"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google AI Essentials"

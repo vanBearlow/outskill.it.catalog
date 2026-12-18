@@ -1,0 +1,15 @@
+slug: teaching-ai-fluency
+title: "Those Who Can, Teach"
+description: >
+  You help students use AI to actually learn instead of outsourcing the homework, and
+  you model the responsible-use behaviour you preach. Mostly.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Teaching AI Fluency
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Teaching AI Fluency

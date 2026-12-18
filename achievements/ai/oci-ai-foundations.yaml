@@ -1,0 +1,19 @@
+slug: oci-ai-foundations
+title: Attention Is All You Larry
+description: >
+  You understand supervised and unsupervised learning, CNNs, RNNs, transformers, and where
+  these approaches fit in Oracle's AI service catalog. You can connect the underlying
+  concepts to the tasks a service is designed to handle. You can now explain what an
+  embedding is without hedging, which already puts you ahead of most of the meeting.
+category: ai
+rarity: uncommon
+points: 15
+certName: "Oracle Cloud Infrastructure Certified AI Foundations Associate"
+imageUrl: "https://brm-workforce.oracle.com/pdf/certview/images/OCI26AICFA.png"
+triggerLabel: oracle.certs
+exam:
+  vendor: oracle
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: "Cloud Infrastructure Certified AI Foundations Associate"

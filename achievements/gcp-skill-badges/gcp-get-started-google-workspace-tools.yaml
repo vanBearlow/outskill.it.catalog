@@ -1,0 +1,14 @@
+slug: gcp-get-started-google-workspace-tools
+title: "Workspace Initiated"
+description: >
+  Validates foundational skills across the Google Workspace suite including Docs, Sheets, Slides, Drive, and Meet for collaborative productivity. You've unlocked the full Google productivity stack. Your coworkers will thank you.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Get Started with Google Workspace Tools Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Get Started with Google Workspace Tools"

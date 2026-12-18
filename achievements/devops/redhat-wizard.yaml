@@ -1,0 +1,20 @@
+slug: redhat-wizard
+title: "Red Hat Wizard"
+description: >
+  You administer RHEL systems from the shell, managing services, storage, users, and
+  security configuration with attention to how they interact. SELinux is something you
+  investigate rather than immediately disable when an application complains. The system
+  works, the policy still applies, and your bashrc remains a small work of art.
+category: devops
+rarity: rare
+points: 30
+certName: Red Hat Certified System Administrator - RHCSA (EX200)
+imageUrl: https://images.credly.com/images/572de0ba-2c59-4816-a59d-b0e1687e45ee/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: red-hat
+  code: EX200
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Red Hat Certified System Administrator

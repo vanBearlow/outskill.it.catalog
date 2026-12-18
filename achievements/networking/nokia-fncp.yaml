@@ -1,0 +1,22 @@
+slug: nokia-fncp
+title: "Glass Ceiling Shattered"
+description: >
+  You have mastered the architecture of fiber and fixed access networks, from FTTH and
+  FTTX deployments to WiFi and Fixed Wireless Access. With Nokia Altiplano and Lightspan
+  hardware in hand, provisioning high-speed internet and IPTV services is second nature.
+category: networking
+rarity: uncommon
+points: 15
+certName: Nokia Certified Fixed Networks Professional (FNCP)
+imageUrl: https://images.credly.com/images/a17db99a-7a62-47d4-bae5-883f500986bd/blob
+triggerLabel: credly.profile
+exam:
+  code: 4A0-F10
+  vendor: nokia
+  title: Nokia Fixed Networks Fundamentals
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/fixed-networks-fundamentals/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Certified Fixed Networks Professional

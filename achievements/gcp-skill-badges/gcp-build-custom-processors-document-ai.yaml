@@ -1,0 +1,14 @@
+slug: gcp-build-custom-processors-document-ai
+title: "Your Document, Your Rules"
+description: >
+  Validates the ability to train and deploy custom Document AI processors tailored to specific document types and extraction schemas. Off-the-shelf wasn't enough. You built the exact parser you needed.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Build Custom Processors with Document AI Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Custom Processors with Document AI"

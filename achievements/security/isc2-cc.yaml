@@ -1,0 +1,20 @@
+slug: isc2-cc
+title: "The First Seal"
+description: >
+  You understand the basic roles of access controls, network defenses, security operations,
+  and response planning in protecting an organization. Recognizing a threat also means
+  knowing when and how to escalate it. The journey starts with useful habits, not with
+  declaring the firewall somebody else's problem.
+category: security
+rarity: uncommon
+points: 15
+certName: Certified in Cybersecurity (CC)
+imageUrl: https://images.credly.com/images/2030e43f-8003-4d4b-9630-847add403c87/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: isc2
+  code: CC
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Certified in Cybersecurity

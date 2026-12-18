@@ -1,0 +1,20 @@
+slug: jncis-mistai-wired
+title: "Still Believe in Cables"
+description: >
+  You configure Wired Assurance, port profiles, and dynamic port behavior across new and
+  existing campus networks. You connect fabric design and EVPN-VXLAN configuration to the
+  telemetry that shows whether the service is healthy. The switch can tell you it is unhappy
+  before a user turns the same information into an urgent ticket.
+category: networking
+rarity: rare
+points: 30
+certName: Juniper Networks Certified Specialist, Mist AI Wired (JNCIS-MistAI-Wired)
+imageUrl: https://images.credly.com/images/3fc2f755-c6e9-442a-9fac-8fbc93a18f5c/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIS-MistAI-Wired
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIS-MistAI-Wired

@@ -1,0 +1,19 @@
+slug: ccnp-service-provider
+title: "Backbone of the Internet"
+description: >
+  You work with MPLS, BGP, and segment routing to support the networks that carry other
+  organizations' services. Routing policy has to remain coherent as customers, paths, and
+  requirements grow. Everyone else can call it the cloud; you know there is a backbone
+  underneath it and that the backbone needs a plan.
+category: networking
+rarity: epic
+points: 60
+certName: CCNP Service Provider Core (SPCOR 350-501)
+imageUrl: https://images.credly.com/images/e3ca7cd2-3de6-402d-9f66-fe4f7f0b9c34/cisco_ccnp_serviceprovider.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CCNP Service Provider

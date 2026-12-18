@@ -1,0 +1,25 @@
+slug: mb-310-dynamics-365-finance
+title: "Ledger of Legends"
+description: >
+  You configure general ledger, accounts payable, accounts receivable, budgeting, and tax
+  processes in Dynamics 365. You translate financial requirements into a working system and
+  connect the pieces that need to reconcile. You make things balance that have never
+  balanced before and call it Tuesday.
+category: business
+rarity: rare
+points: 30
+certName: 'MB-310: Microsoft Certified: Dynamics 365 Finance Functional Consultant Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: MB-310
+  certification: "Microsoft Certified: Dynamics 365 Finance Functional Consultant Associate"
+  title: "Microsoft Dynamics 365 Finance Functional Consultant"
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-310/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Finance Functional Consultant

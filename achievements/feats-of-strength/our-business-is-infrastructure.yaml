@@ -1,0 +1,15 @@
+slug: our-business-is-infrastructure
+title: Our Business Is Infrastructure Itself
+description: >
+  All {requiredCount} active HashiCorp certifications. Umbrella's slogan was
+  "Our Business Is Life Itself," and yours is keeping it deployed. Associate
+  through Advanced, zero containment breaches: every secret sealed in Vault,
+  every outbreak rolled back with terraform destroy.
+category: feats-of-strength
+rarity: epic
+points: 60
+imageUrl: "https://outskill.it/badges/OurBusinessisInfrastructureItself.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [hashi-terraform-associate, hashi-vault-associate, hashi-terraform-pro, hashi-vault-pro]

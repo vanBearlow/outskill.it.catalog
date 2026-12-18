@@ -1,0 +1,15 @@
+slug: deploying-claude-enterprise
+title: "Rollout, Not Roulette"
+description: >
+  You have worked through the five decisions that shape an enterprise
+  rollout. Your deployment plan has more substance than "give everyone a login."
+category: anthropic-skills
+rarity: common
+points: 10
+certName: "Deploying Claude Enterprise with Confidence: The five decisions that shape your rollout"
+imageUrl: "https://outskill.it/badges/claude.webp"
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: "Deploying Claude Enterprise with Confidence"

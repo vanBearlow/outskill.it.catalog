@@ -1,0 +1,15 @@
+slug: msft-skill-postgresql-ai
+title: "The Elephant Learns to Think"
+description: >
+  Validates the ability to build AI-powered solutions using Microsoft Azure
+  Database for PostgreSQL, including vector search and intelligent data apps.
+  Your Postgres database now has opinions, and they are statistically sound.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Build AI-powered solutions by using Microsoft Azure Database for PostgreSQL"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Build AI-powered solutions by using Microsoft Azure Database for PostgreSQL

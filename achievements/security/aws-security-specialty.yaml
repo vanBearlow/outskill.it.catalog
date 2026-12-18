@@ -1,0 +1,23 @@
+slug: aws-security-specialty
+title: "The One Who Knocks"
+description: >
+  You design identity controls, encryption, detection, and incident response across AWS
+  workloads. Protecting the environment means connecting technical safeguards with a plan
+  for what happens when an alert is real. The firewall is only one layer; you are
+  responsible for the rest of the conversation.
+category: security
+rarity: epic
+points: 60
+certName: AWS Certified Security - Specialty (SCS-C03)
+imageUrl: https://images.credly.com/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png
+triggerLabel: credly.profile
+exam:
+  code: SCS-C03
+  vendor: aws
+  durationMinutes: 170
+  bookingUrl: https://aws.amazon.com/certification/certified-security-specialty/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified Security
+  level: Specialty

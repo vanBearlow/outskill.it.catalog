@@ -1,0 +1,16 @@
+slug: msft-skill-nlp-azure-ai
+title: "I Can Has Language Model"
+description: >
+  Validates the ability to build natural language processing solutions with Azure
+  AI Language, including entity extraction, sentiment analysis, and classification.
+  Your app now understands sarcasm, but still cannot use it effectively.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Build a natural language processing solution with Azure AI Language"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+retiredAt: "2026-06-30"
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Build a natural language processing solution with Azure AI Language

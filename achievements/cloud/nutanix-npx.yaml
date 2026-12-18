@@ -1,0 +1,18 @@
+slug: nutanix-npx
+title: "No One Is Ready for NPX"
+description: >
+  You demonstrate broad architectural judgment across the Nutanix platform, explaining how
+  the entire stack supports a real solution under panel review. The decisions need to
+  survive questions about tradeoffs, not just questions about features. There is no single
+  diagram that does the work for you; there is the design and its defense.
+category: cloud
+rarity: epic
+points: 100
+certName: Nutanix Platform Expert (NPX)
+imageUrl: https://images.credly.com/images/eb0f3986-60d8-4231-8177-1d10aed7dacc/image.png
+triggerLabel: credly.profile
+vendor: nutanix
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Platform Expert

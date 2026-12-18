@@ -1,0 +1,19 @@
+slug: sf-data-cloud-consultant
+title: "Know Thy Customer"
+description: >
+  You ingest and unify customer data, resolve identities, and build segments that make a
+  shared customer view possible. The difficult part is getting source systems to agree on
+  who the customer actually is. The promised 360-degree understanding still depends on those
+  six data cleanup tickets in the backlog.
+category: data
+rarity: rare
+points: 30
+certName: Salesforce Certified Data 360 Consultant
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/2026-01_Badge_SF-Certified_D360-Con_High-Res.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Data 360 Consultant

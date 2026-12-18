@@ -1,0 +1,18 @@
+slug: google-people-management-essentials
+title: "Coaching Over Directing"
+description: >
+  You lead productive one-on-ones, deliver constructive feedback that actually motivates
+  change, establish clear goals, and guide team members through career roadblocks. You treat
+  leadership as coaching rather than monitoring, proving that high performance starts with
+  genuine psychological safety and clear expectations.
+category: business
+rarity: common
+points: 10
+certName: "Google People Management Essentials Certificate"
+imageUrl: "https://images.credly.com/images/3dfe015f-2045-430a-baf9-f28a7399ddb2/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google People Management Essentials"

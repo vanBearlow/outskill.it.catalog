@@ -1,0 +1,14 @@
+slug: gcp-build-deploy-ml-vertex-ai
+title: "From Notebook to Production"
+description: >
+  Validates the ability to build, train, and deploy end-to-end machine learning solutions using Vertex AI's managed infrastructure and MLOps tooling. Your model survived the journey from Jupyter to the real world.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Build and Deploy Machine Learning Solutions on Vertex AI Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Machine Learning Solutions on Vertex AI"

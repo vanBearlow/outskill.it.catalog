@@ -1,0 +1,25 @@
+slug: pl-900-power-platform
+title: "Low Code, High Courage"
+description: >
+  You understand how Power Apps, Power Automate, Power BI, and conversational tools support
+  common business needs. You can connect low-code applications, automated workflows, and
+  reporting to practical use cases without treating them as interchangeable products. The
+  platform is low code; learning how the pieces fit still took work.
+category: business
+rarity: uncommon
+points: 15
+certName: 'PL-900: Microsoft Power Platform Fundamentals'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: PL-900
+  certification: "Microsoft Certified: Power Platform Fundamentals"
+  title: "Microsoft Power Platform Fundamentals"
+  vendor: microsoft
+  durationMinutes: 45
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-900/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Power Platform Fundamentals

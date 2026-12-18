@@ -1,0 +1,20 @@
+slug: comptia-server-plus
+title: "The Iron Rack"
+description: >
+  You work with server hardware, storage, virtualization, and recovery planning to keep
+  physical infrastructure useful and dependable. You can follow a fault from the application
+  symptoms down to the equipment in the rack. The cloud may be somebody else's computer;
+  this particular computer still needs you to check the cables.
+category: devops
+rarity: rare
+points: 30
+certName: CompTIA Server+ (SK0-005)
+imageUrl: https://images.credly.com/images/3a331417-6c16-4e68-a89c-4ba939d78b83/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: SK0-005
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA Server+

@@ -1,0 +1,15 @@
+slug: msft-skill-secure-ai-cloud
+title: "Guardrails for the Terminators"
+description: >
+  Validates the ability to secure AI solutions in the cloud using Microsoft Defender
+  for Cloud and Microsoft Foundry, including model guardrails and AI service security.
+  Teaching the model right from wrong, one policy at a time.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Secure AI Solutions in the Cloud"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Secure AI Solutions in the Cloud

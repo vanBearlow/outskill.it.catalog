@@ -1,0 +1,18 @@
+slug: google-ai-research-insights
+title: "Deep Research, Sharp Citations"
+description: >
+  You ingest multimodal inputs like video transcripts, whitepapers, and complex spreadsheets
+  to extract core findings without losing critical nuance. You build custom Gems to critique
+  hypotheses from every perspective and leverage deep research tools to gather verified
+  evidence in minutes.
+category: ai
+rarity: common
+points: 10
+certName: "AI for Research and Insights"
+imageUrl: "https://images.credly.com/images/043391c8-533e-4be7-ab29-a34741ffae67/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AI for Research and Insights"

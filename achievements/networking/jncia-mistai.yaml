@@ -1,0 +1,20 @@
+slug: jncia-mistai
+title: "Marvis, Take the Wheel"
+description: >
+  You use Mist's AI-driven operations and Marvis to investigate Wi-Fi behavior and interpret
+  service dashboards. You connect the telemetry to what users experience rather than
+  assuming a green access point means a healthy connection. The system helps triage the
+  problem, and you provide the part where the evidence becomes a decision.
+category: networking
+rarity: uncommon
+points: 15
+certName: Juniper Networks Certified Associate, Mist AI (JNCIA-MistAI)
+imageUrl: https://images.credly.com/images/6c272440-355a-435e-ad0c-c909e9d3c278/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIA-MistAI
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIA-MistAI

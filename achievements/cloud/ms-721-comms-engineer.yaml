@@ -1,0 +1,23 @@
+slug: ms-721-comms-engineer
+title: "Reach Out and Teams Someone"
+description: >
+  You plan and operate Teams Phone, calling, and meeting-room systems, connecting PSTN
+  services and direct routing to the people who need them. You troubleshoot the whole
+  conversation, including the conference-room speaker nobody can pair. The line is open;
+  whether anyone unmutes is between them and their conscience.
+category: cloud
+rarity: rare
+points: 30
+certName: 'MS-721: Collaboration Communications Systems Engineer'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: MS-721
+  vendor: microsoft
+  durationMinutes: 100
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-721/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Collaboration Communications Systems Engineer

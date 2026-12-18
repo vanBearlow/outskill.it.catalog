@@ -1,0 +1,18 @@
+slug: gcp-gemini-enterprise-deployment
+title: "Some Assembly Required"
+description: >
+  You deploy Gemini Enterprise by connecting identity providers, enterprise data sources,
+  existing agents, no-code capabilities, and application security into a production-ready
+  environment. Enterprise AI may come in the box; identity, permissions, and integrations
+  are still some assembly required.
+category: ai
+rarity: rare
+points: 30
+certName: "Certified Partner Specialist Gemini Enterprise Deployment"
+imageUrl: "https://outskill.it/badges/GeminiEnterpriseDeployment.webp"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Certified Partner Specialist Gemini Enterprise Deployment

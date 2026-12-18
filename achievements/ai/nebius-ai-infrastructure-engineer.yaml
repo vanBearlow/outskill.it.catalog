@@ -1,0 +1,20 @@
+slug: nebius-ai-infrastructure-engineer
+title: "The GPU Farm Has Unionized"
+description: >
+  You implement AI infrastructure designs on Nebius Cloud, configure GPU clusters
+  and networking, validate performance, and troubleshoot complex failures across
+  the stack. You keep cluster health and workload efficiency in view together.
+  The GPUs have collectively decided that 100% utilization constitutes unacceptable
+  working conditions.
+category: ai
+rarity: epic
+points: 60
+certName: "Nebius AI Infrastructure Engineer Certification"
+triggerLabel: credly.profile
+exam:
+  vendor: nebius
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nebius Academy
+  value: "AI Infrastructure Engineer"

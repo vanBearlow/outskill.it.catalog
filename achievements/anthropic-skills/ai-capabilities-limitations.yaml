@@ -1,0 +1,14 @@
+slug: ai-capabilities-limitations
+title: "Knows Where the Edges Are"
+description: >
+  You know what models genuinely do well, where they quietly fall over, and you have  stopped asking the chatbot to count the letters in strawberry.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: AI Capabilities and Limitations
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: AI Capabilities and Limitations

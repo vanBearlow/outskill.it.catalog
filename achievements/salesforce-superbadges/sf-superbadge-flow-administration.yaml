@@ -1,0 +1,16 @@
+slug: sf-superbadge-flow-administration
+title: "Mayor of Flow Town"
+description: >
+  You keep an org's automations organized by managing active versions, ownership, and the
+  configuration that determines how each flow runs. Maintenance becomes deliberate instead
+  of archaeological. The automation estate has a local government now, and its first policy
+  is knowing which version is actually live.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Flow Administration'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_flow_administration_sbu/f431bdfa4a597ad43269fe4f2e61dad1_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Flow Administration

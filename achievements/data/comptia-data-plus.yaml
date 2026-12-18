@@ -1,0 +1,20 @@
+slug: comptia-data-plus
+title: "This Sparks Joy"
+description: >
+  You prepare, explore, analyze, and visualize data while keeping quality and governance in
+  view. You can turn a dataset into an explanation rather than a chart with an optimistic
+  title. The CSV now tells a story, and the missing rows have an explanation instead of a
+  quiet disappearance.
+category: data
+rarity: rare
+points: 30
+certName: CompTIA Data+ (DA0-002)
+imageUrl: https://images.credly.com/images/eef81318-aaa6-4e40-83bd-d40a6ee27b28/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: DA0-002
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA Data+

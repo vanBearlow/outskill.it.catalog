@@ -1,0 +1,23 @@
+slug: cncf-opentelemetry
+title: "I Can See You"
+description: >
+  You instrument applications and infrastructure with traces, metrics, and logs that can be
+  followed across service boundaries. OpenTelemetry helps make the signals consistent, but
+  you still decide what is useful to observe. When a request goes somewhere unexpected, it
+  leaves more behind than a user saying 'it was slow.'
+category: devops
+rarity: rare
+points: 30
+certName: OpenTelemetry Certified Associate (OTCA)
+imageUrl: https://images.credly.com/images/3d3f7131-83a4-4427-8a68-150ca90bcc23/blob
+triggerLabel: credly.profile
+exam:
+  code: OTCA
+  vendor: linux-foundation
+  durationMinutes: 90
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/opentelemetry-certified-associate-otca/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: OpenTelemetry Certified Associate

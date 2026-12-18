@@ -1,0 +1,15 @@
+slug: sf-system-architect
+title: The Infrastructure Overlord
+description: >
+  Certified Salesforce System Architect — combines IAM, Integration, Platform
+  Development Lifecycle, and Platform App Builder into enterprise-scale
+  system design expertise. The org topology makes sense. You drew it.
+category: backend
+rarity: epic
+points: 50
+certName: "Salesforce Certified System Architect"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified System Architect

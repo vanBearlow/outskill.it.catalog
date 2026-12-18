@@ -1,0 +1,19 @@
+slug: sf-mc-engagement-foundations
+title: "Your Inbox, Summoned"
+description: >
+  You understand how subscriber data, email sends, and customer journeys fit together in
+  Salesforce marketing workflows. You can connect the basic components before pressing the
+  send button and explain why audience choices matter. One misfire is still enough to email
+  a million people twice.
+category: business
+rarity: uncommon
+points: 15
+certName: Salesforce Certified Marketing Cloud Engagement Foundations
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/MarketingAssociate.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Marketing Cloud Engagement Foundations

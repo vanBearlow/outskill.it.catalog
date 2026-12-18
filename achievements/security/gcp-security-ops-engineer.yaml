@@ -1,0 +1,23 @@
+slug: gcp-security-ops-engineer
+title: "The Chronicle Watcher"
+description: >
+  You build detection pipelines, investigate alerts, and coordinate response using Google
+  Cloud security operations tooling. Log evidence becomes a timeline, a decision, and an
+  action rather than another permanently open dashboard. The data keeps arriving; your
+  incident process gives it somewhere useful to go.
+category: security
+rarity: epic
+points: 60
+certName: Professional Security Operations Engineer
+imageUrl: https://images.credly.com/images/59ad6615-4b4c-4508-88f5-0c397597f437/blob
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/security-operations-engineer
+  betaUntil: "2025-08-08"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Professional Security Operations Engineer
+

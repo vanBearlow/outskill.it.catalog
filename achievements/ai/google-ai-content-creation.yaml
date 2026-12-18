@@ -1,0 +1,18 @@
+slug: google-ai-content-creation
+title: "Pixels on Demand"
+description: >
+  You prompt generative image and video models to draft marketing visuals, polish
+  presentation graphics, and storyboard campaigns without booking an expensive studio.
+  You evaluate every generated asset against strict brand standards so only clean,
+  on-message creative reaches production.
+category: ai
+rarity: common
+points: 10
+certName: "AI for Content Creation"
+imageUrl: "https://images.credly.com/images/e22b0521-6c86-4ce8-9299-4e1721b783e2/blob"
+triggerLabel: credly.profile
+vendor: google
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AI for Content Creation"

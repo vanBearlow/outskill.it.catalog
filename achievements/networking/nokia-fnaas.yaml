@@ -1,0 +1,22 @@
+slug: nokia-fnaas
+title: "Controller of the High Plains"
+description: >
+  You administer and safeguard the Nokia Altiplano Access Controller across distributed
+  fixed access networks. From Keycloak authentication and high availability clusters to
+  consolidated backups and health diagnostics, your management domain remains resilient.
+category: networking
+rarity: rare
+points: 30
+certName: Nokia Certified Fixed Networks Altiplano Administration Specialist (FNAAS)
+imageUrl: https://images.credly.com/images/28360308-9316-4499-8275-caf75c3adb1f/blob
+triggerLabel: credly.profile
+exam:
+  code: 4A0-F11
+  vendor: nokia
+  title: Nokia Altiplano Access Controller Administration
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/altiplano-access-controller-administration/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Certified Fixed Networks Altiplano Administration Specialist

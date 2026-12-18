@@ -1,0 +1,15 @@
+slug: msft-skill-csharp-classes
+title: "Inherit the Wind, Override the Method"
+description: >
+  Validates foundational C# skills covering classes, properties, and methods,
+  building a foundation for .NET application development.
+  You now have the power to instantiate things and the responsibility to dispose of them properly.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Get started with classes, properties, and methods in C#"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Get started with classes, properties, and methods in C#

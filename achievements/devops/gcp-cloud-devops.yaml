@@ -1,0 +1,21 @@
+slug: gcp-cloud-devops
+title: "Error Budget Approved"
+description: >
+  You reduce operational toil on Google Cloud by automating releases, defining reliability
+  targets, and turning monitoring signals into actionable responses. You balance delivery
+  speed with service health and use error budgets to guide the tradeoffs. Site reliability
+  is something you build into the system, not just discuss in the postmortem.
+category: devops
+rarity: epic
+points: 60
+certName: Professional Cloud DevOps Engineer
+imageUrl: https://images.credly.com/images/33f08b7e-fa6a-41cd-810a-21cc1c336f6d/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/cloud-devops-engineer
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Professional Cloud DevOps Engineer

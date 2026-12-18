@@ -1,0 +1,20 @@
+slug: jncip-mistai
+title: "I, Router"
+description: >
+  You work across wired, wireless, and WAN operations with telemetry and AI-assisted
+  investigation, connecting service behavior to a full-stack view of the network. Marvis can
+  help identify patterns, but the operational decisions still need context. The network is
+  observed, and this time somebody is actually using what it reports.
+category: networking
+rarity: epic
+points: 60
+certName: Juniper Networks Certified Professional, Mist AI (JNCIP-MistAI)
+imageUrl: https://images.credly.com/images/be5739c5-a4a6-4e02-a2f7-39cb91e4a9ab/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIP-MistAI
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIP-MistAI

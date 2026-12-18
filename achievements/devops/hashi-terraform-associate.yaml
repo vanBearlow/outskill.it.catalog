@@ -1,0 +1,19 @@
+slug: hashi-terraform-associate
+title: "Complete Global Saturation"
+description: >
+  You declare infrastructure in Terraform, inspect the plan, and apply changes with an
+  understanding of the resources and state involved. Reusable configuration makes the work
+  repeatable, but review still matters before anything is created or removed. The state file
+  is sacred, and you guard it accordingly.
+category: devops
+rarity: rare
+points: 30
+certName: 'HashiCorp Certified: Terraform Associate'
+imageUrl: https://images.credly.com/images/72960b6b-e9b7-4055-a89a-947b9fbf958f/blob
+triggerLabel: credly.profile
+exam:
+  vendor: hashicorp
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: 'HashiCorp Certified: Terraform Associate'

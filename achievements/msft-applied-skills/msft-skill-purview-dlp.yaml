@@ -1,0 +1,15 @@
+slug: msft-skill-purview-dlp
+title: "The Label That Knows Too Much"
+description: >
+  Validates the ability to implement Microsoft Purview Information Protection and
+  Data Loss Prevention, including sensitivity labels and DLP policies.
+  Your data is now classified, labeled, and watched more closely than Area 51.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Implement information protection and data loss prevention by using Microsoft Purview"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Implement information protection and data loss prevention by using Microsoft Purview

@@ -1,0 +1,20 @@
+slug: nutanix-ncp-ci-azure
+title: "But Can It Run Azure?"
+description: >
+  You integrate on-premises Nutanix infrastructure with Azure, planning how workloads and
+  operational responsibilities move across the boundary. A hybrid environment needs more
+  than two consoles and an optimistic diagram. Your workloads travel between the data center
+  and the cloud because you designed the route, not because they wandered off.
+category: cloud
+rarity: epic
+points: 60
+certName: Nutanix Certified Professional - Cloud Integration - Azure (NCP-CI-Azure)
+imageUrl: https://images.credly.com/images/5cc8ee7c-3c0f-43aa-bc94-2795a50004f9/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCP-CI-Azure
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Professional - Cloud Integration - Azure

@@ -1,0 +1,19 @@
+slug: cissp-issmp
+title: "The Board Understands Now"
+description: >
+  You connect security strategy, governance, and organizational risk to a program people can
+  operate and leadership can fund. Policies, priorities, and responsibilities need to
+  survive contact with the business. The budget got approved because the risk finally made
+  sense, which means delivery is now your next meeting.
+category: security
+rarity: epic
+points: 75
+certName: 'CISSP-ISSMP: Information Systems Security Management Professional'
+imageUrl: https://images.credly.com/images/f90ab00d-6ddc-4a99-9a4d-672167d09032/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: isc2
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CISSP-ISSMP

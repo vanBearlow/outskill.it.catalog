@@ -1,0 +1,21 @@
+slug: ccst-cybersecurity
+title: "Baby Steps Into the Dark"
+description: >
+  You understand basic security threats, vulnerabilities, and protective measures, and can
+  connect an observed problem to the next sensible investigation step. The vocabulary helps
+  you ask better questions rather than simply sound more concerned. A threat and a
+  vulnerability are different things, even when the incident report uses them
+  interchangeably.
+category: networking
+rarity: uncommon
+points: 15
+certName: CCST Cybersecurity (100-160)
+imageUrl: https://images.credly.com/images/daf36702-99d0-4ebb-9788-ba7ac797cc8e/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: cisco
+  code: 100-160
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CCST Cybersecurity

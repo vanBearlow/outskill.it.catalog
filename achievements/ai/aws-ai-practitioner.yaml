@@ -1,0 +1,22 @@
+slug: aws-ai-practitioner
+title: "More Than Meets the AI"
+description: >
+  You understand the foundations of artificial intelligence, machine learning, and
+  generative AI in the AWS ecosystem. You can connect those concepts to practical use cases
+  and explain what the different approaches are meant to achieve. You know the difference
+  between ML and AI, and you only have to think about it for a second before answering.
+category: ai
+rarity: uncommon
+points: 15
+certName: "AWS Certified AI Practitioner (AIF-C01)"
+imageUrl: "https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png"
+triggerLabel: credly.profile
+exam:
+  code: AIF-C01
+  vendor: aws
+  durationMinutes: 90
+  bookingUrl: https://aws.amazon.com/certification/certified-ai-practitioner/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified AI Practitioner

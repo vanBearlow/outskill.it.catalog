@@ -1,0 +1,14 @@
+slug: gcp-build-infrastructure-for-aws-professionals
+title: "Cross-Cloud Translator"
+description: >
+  Validates the ability for AWS practitioners to map their knowledge to Google Cloud equivalents and build comparable infrastructure on GCP. Your cloud passport now has two stamps, and you noticed the differences.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Build Google Cloud Infrastructure for AWS Professionals Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Cloud Infrastructure for AWS Professionals"

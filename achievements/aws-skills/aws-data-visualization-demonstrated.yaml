@@ -1,0 +1,17 @@
+slug: aws-data-visualization-demonstrated
+title: "A Dashboard With a View"
+description: >
+  You build, secure, and troubleshoot analytics dashboards across Athena, Redshift Serverless,
+  and QuickSight. Connecting calculated fields to performant underlying datasets ensures
+  stakeholders get answers without crashing the cluster. You made the numbers legible to
+  people who only look at the big one.
+category: aws-skills
+rarity: common
+points: 10
+certName: "AWS Data Visualization Demonstrated"
+imageUrl: "https://images.credly.com/images/3e0dcc2b-b0d3-4f20-959a-5c16373d8ac3/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AWS Data Visualization Demonstrated"

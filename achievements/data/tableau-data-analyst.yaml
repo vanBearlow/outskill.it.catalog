@@ -1,0 +1,19 @@
+slug: tableau-data-analyst
+title: "The Joy of Charting"
+description: >
+  You prepare data, build calculations, and design Tableau dashboards that turn detailed
+  analysis into a clear view of the business. You make the filters and measures support the
+  question rather than compete with it. Stakeholders may think you can see the future; you
+  simply know what the data actually says.
+category: data
+rarity: rare
+points: 30
+certName: Salesforce Certified Tableau Data Analyst
+imageUrl: https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MAEbJ&oid=00DF0000000gZsu&lastMod=1746778793000
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Tableau Data Analyst

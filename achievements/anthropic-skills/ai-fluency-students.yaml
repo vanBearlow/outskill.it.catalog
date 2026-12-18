@@ -1,0 +1,15 @@
+slug: ai-fluency-students
+title: "Show Your Work"
+description: >
+  You use AI to actually learn the material instead of outsourcing it, and you can still
+  explain how you got the answer when someone asks.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: AI Fluency for Students
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: AI Fluency for Students

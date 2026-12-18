@@ -1,0 +1,20 @@
+slug: trailhead-50-trails
+title: "Trailhead: 50 Trails"
+description: >
+  Awarded for completing 50 trails on Salesforce Trailhead, a rare feat that signals
+  comprehensive, guided mastery across the full Salesforce ecosystem. Earning Ranger-level
+  trail depth puts you among the most dedicated Trailblazers.
+category: streaks
+rarity: common
+points: 0
+imageUrl: "https://res.cloudinary.com/trailhead/image/upload/public-trailhead/assets/images/ranks/ranger.png"
+triggerLabel: salesforce.trailhead
+rule:
+  op: TRAILHEAD_TRAILS
+  atLeast: 50
+series:
+  key: trailhead-trails
+  kind: tier
+  label: "Trailhead Trails"
+  tier: 3
+  tierLabel: "50 trails"

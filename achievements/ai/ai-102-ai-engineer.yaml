@@ -1,0 +1,24 @@
+slug: ai-102-ai-engineer
+title: I Am Putting Neurons In It
+description: >
+  You integrate Azure AI services for vision, language, and search into real applications.
+  You connect model capabilities to working software, turning separate service calls into an
+  experience people can actually use. Skynet had no cert; you do, which makes you the
+  responsible one.
+category: ai
+rarity: rare
+points: 30
+certName: "AI-102: Designing and Implementing a Microsoft Azure AI Solution"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg"
+triggerLabel: microsoft.learn
+retiredAt: "2026-06-30"
+exam:
+  code: AI-102
+  certification: "Microsoft Certified: Azure AI Engineer Associate"
+  title: "Designing and Implementing a Microsoft Azure AI Solution"
+  vendor: microsoft
+  durationMinutes: 100
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure AI Engineer

@@ -1,0 +1,22 @@
+slug: aws-cloudops-associate
+title: "On Call of Duty"
+description: >
+  You monitor and maintain AWS workloads, investigate alarms, and connect routine operations
+  to availability and security requirements. Patching, configuration, and recovery need a
+  plan before the inconvenient hour arrives. The cloud keeps running because somebody
+  understands the alerts, and this time that somebody is you.
+category: devops
+rarity: rare
+points: 30
+certName: AWS Certified CloudOps Engineer - Associate (SOA-C03)
+imageUrl: https://images.credly.com/images/88a6405e-0f26-442a-95ed-f9b9db4c857e/blob
+triggerLabel: credly.profile
+exam:
+  code: SOA-C03
+  vendor: aws
+  durationMinutes: 130
+  bookingUrl: https://aws.amazon.com/certification/certified-cloudops-engineer-associate/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified CloudOps Engineer

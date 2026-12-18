@@ -1,0 +1,21 @@
+slug: nokia-fanos-le
+title: "Practical Examination Under Fire"
+description: >
+  You completed the Nokia Fiber Access Networks Operation Specialist Lab Exam, proving
+  hands-on troubleshooting and live recovery capability on physical hardware.
+category: networking
+rarity: common
+points: 0
+certName: Nokia Fiber Access Networks Operation Specialist Lab Exam (FANOS-LE)
+imageUrl: https://images.credly.com/images/e4eaa6ec-6a36-48cb-9166-6231c63b1aae/blob
+triggerLabel: credly.profile
+exam:
+  code: FANOS-LE
+  vendor: nokia
+  title: Nokia Fiber Access Networks Operation Specialist Lab Exam
+  bookingUrl: https://www.nokia.com/networks/training/fnc/exams/fanos-lab-exam/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nokia
+  value: Nokia Fiber Access Networks Operation Specialist Lab Exam

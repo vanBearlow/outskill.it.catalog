@@ -1,0 +1,16 @@
+slug: sf-superbadge-screen-flow-distribution
+title: "Flows Everywhere All at Once"
+description: >
+  You place interactive automations in the buttons, pages, and utility areas where users
+  need them. Launch context and access matter just as much as the screens themselves. A
+  useful process is now within reach instead of hiding behind the one bookmark only its
+  creator remembers.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Screen Flow Distribution'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge_screen_distribution_sbu/22d6654c9dbd5715344a4466a2a2b116_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Screen Flow Distribution

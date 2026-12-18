@@ -1,0 +1,19 @@
+slug: sf-mc-account-engagement-specialist
+title: "Lead, Follow, or Get Out of the Funnel"
+description: >
+  You configure form handlers, dynamic lists, engagement programs, and Salesforce
+  synchronisation for B2B marketing workflows. You connect prospect activity to the data and
+  automation that guide follow-up. Lead scoring remains the art of assigning numbers to
+  human intent and calling it science.
+category: business
+rarity: rare
+points: 30
+certName: Salesforce Certified Marketing Cloud Account Engagement Specialist
+imageUrl: https://developer.salesforce.com/resources2/certification-site/images/Certifications-logo/marketing-cloud-account-engagement-specialist.png
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified Marketing Cloud Account Engagement Specialist

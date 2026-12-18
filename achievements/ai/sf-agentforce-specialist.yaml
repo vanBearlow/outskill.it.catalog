@@ -1,0 +1,19 @@
+slug: sf-agentforce-specialist
+title: "May the Agentforce Be With You"
+description: >
+  You design, build, and deploy Agentforce agents within Salesforce, configuring the topics,
+  actions, and guardrails that shape their behaviour. You connect what an agent can do to
+  the business process it is meant to support. The agent can take action; you made sure it
+  has boundaries first.
+category: ai
+rarity: epic
+points: 60
+certName: "Salesforce Certified Agentforce Specialist"
+imageUrl: "https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MA14b&oid=00DF0000000gZsu&lastMod=1746774124000"
+triggerLabel: salesforce.trailhead
+exam:
+  vendor: salesforce
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Agentforce Specialist"

@@ -1,0 +1,27 @@
+slug: azure-ai-fundamentals-ai-901
+title: AI Initiate
+description: >
+  You understand how generative and agentic AI work and how Microsoft Foundry turns them into
+  something you can deploy. You can pick a model for the job, write a prompt that behaves, and
+  wire a small app to text, speech, vision, or document extraction. You can now say
+  'responsible AI' in a meeting without flinching.
+category: ai
+rarity: uncommon
+points: 15
+certName: "AI-901: Microsoft Azure AI Fundamentals"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg"
+triggerLabel: microsoft.learn
+supersedes:
+  slug: azure-ai-fundamentals
+  from: "2026-07-01"
+exam:
+  code: AI-901
+  certification: "Microsoft Certified: Azure AI Fundamentals"
+  title: "Microsoft Azure AI Fundamentals"
+  vendor: microsoft
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-901/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Azure AI Fundamentals
+

@@ -1,0 +1,19 @@
+slug: cohesity-protection-pro
+title: "Your Snapshots Will Outlive You"
+description: >
+  You manage data protection policies, service commitments, and recovery operations at
+  enterprise scale. You connect recovery objectives to the procedures and resources needed
+  to meet them, rather than treating an ambitious number as a guarantee. The snapshot has a
+  purpose, the restore has been considered, and the SLA has a defensible explanation.
+category: devops
+rarity: epic
+points: 60
+certName: Cohesity Certified Protection Professional - DataProtect
+imageUrl: https://images.credly.com/images/3c6495ef-bbf5-4db9-a439-359780a52f07/blob
+triggerLabel: credly.profile
+exam:
+  vendor: cohesity
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cohesity Certified Protection Professional - DataProtect

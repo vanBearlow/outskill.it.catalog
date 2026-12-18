@@ -1,0 +1,23 @@
+slug: mb-210-dynamics-365-sales
+title: "Leads, Camera, Action"
+description: >
+  You configure leads, opportunities, quotes, and the wider sales lifecycle in Dynamics 365.
+  You translate the way a sales team works into a system that can follow a deal from first
+  contact through the pipeline. You turned a spreadsheet graveyard into a living, breathing
+  sales process and only cried twice.
+category: business
+rarity: rare
+points: 30
+certName: 'MB-210: Microsoft Dynamics 365 Sales Functional Consultant Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2024-11-30'
+exam:
+  code: MB-210
+  certification: "Microsoft Certified: Dynamics 365 Sales Functional Consultant Associate"
+  title: "Microsoft Dynamics 365 Sales Functional Consultant"
+  vendor: microsoft
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Sales Functional Consultant

@@ -1,0 +1,11 @@
+# Every merge here pushes straight to the live app, so everything needs a
+# maintainer's eyes. Pair this with a branch protection rule on `main` that
+# requires review from code owners, or the file is decorative.
+
+*                               @vanBearlow
+
+# Extra-sharp review: these decide what CI accepts and how combos are built,
+# so a change here quietly changes the rules for every achievement.
+/achievement.schema.json        @vanBearlow
+/scripts/                       @vanBearlow
+/.github/                       @vanBearlow

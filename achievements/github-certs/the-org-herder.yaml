@@ -1,0 +1,20 @@
+slug: the-org-herder
+title: "The Org Herder"
+description: >
+  You manage repositories, teams, access, and enterprise policies so collaboration remains
+  predictable as an organization grows. You understand how a small permission change can
+  affect a much larger set of users and projects. The toggles still look harmless, but you
+  now know which ones deserve a second look before clicking.
+category: github-certs
+rarity: rare
+points: 30
+certName: 'GH-100: GitHub Administration'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/github-administration.svg
+triggerLabel: microsoft.learn
+exam:
+  vendor: github
+  code: GH-100
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: GitHub Administration

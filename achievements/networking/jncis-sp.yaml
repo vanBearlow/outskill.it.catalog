@@ -1,0 +1,20 @@
+slug: jncis-sp
+title: "BGP With a Side of MPLS"
+description: >
+  You troubleshoot service provider routing, working through OSPF adjacencies and the paths
+  that carry labeled traffic. You understand how control-plane decisions become forwarding
+  behavior instead of assuming the intended route is automatically the active one. The
+  label-switched path has a plan, but you still check what RSVP has agreed to.
+category: networking
+rarity: rare
+points: 30
+certName: Juniper Networks Certified Specialist, Service Provider Routing and Switching (JNCIS-SP)
+imageUrl: https://images.credly.com/images/552ea280-c4b8-4056-888e-8d0b072b6746/blob
+triggerLabel: credly.profile
+exam:
+  vendor: juniper
+  code: JNCIS-SP
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: JNCIS-SP

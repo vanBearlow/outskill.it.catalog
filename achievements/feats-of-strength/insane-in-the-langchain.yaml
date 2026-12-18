@@ -1,0 +1,28 @@
+slug: insane-in-the-langchain
+title: Insane in the LangChain
+description: >
+  You spent hundreds of hours earning all {requiredCount} AI related
+  certifications across Microsoft, Amazon, Google, Oracle, Salesforce,
+  Anthropic, and the Linux Foundation. You no longer speak human languages; you
+  now just output structured JSON schemas with a temperature of 2.0.
+category: feats-of-strength
+rarity: legendary
+points: 200
+reward: "Insane in the LangChain"
+imageUrl: "https://outskill.it/badges/Insaneinthelangchain.webp"
+triggerLabel: outskill.it
+rule:
+  op: AND
+  children:
+    - op: HAS_ALL_OF_BADGES
+      slugs: [ab-100-agentic-ai-architect, ab-620-ai-agent-builder, ab-650-m365-ai-services-admin, ab-730-ai-business-professional, ab-731-ai-transformation-leader, ab-410-intelligent-apps-builder, ab-250-d365-contact-center-ai-engineer, ab-210-d365-sales-ai-consultant, ab-330-d365-scm-ai-consultant, ai-500-multi-agent-ai-solutions, ai-200-ai-cloud-developer, ai-300-mlops-engineer, aws-ai-practitioner, aws-ai-business-strategist, aws-genai-dev-professional, azure-ai-fundamentals, gcp-genai-leader, oci-2025-genai, oracle-ai-vector-search-professional, oracle-netsuite-ai-foundations, sf-agentforce-specialist, co-pilot-in-command, agentic-ai-developer, gh-700, az-401, dp-800-sql-ai-developer, oracle-agentic-ai-foundations, claude-certified-associate-foundations, claude-certified-developer-foundations, claude-certified-architect-foundations, claude-certified-architect-professional, gcp-agentic-architect, lf-mcpa]
+    - op: HAS_ANY_OF_BADGES
+      slugs: [oci-2025-ai-foundations, oci-ai-foundations]
+    - op: HAS_ANY_OF_BADGES
+      slugs: [ai-102-ai-engineer, ai-103-ai-agent-developer]
+    - op: HAS_ANY_OF_BADGES
+      slugs: [agentblazer-champion-2025, agentblazer-champion-2026]
+    - op: HAS_ANY_OF_BADGES
+      slugs: [agentblazer-innovator-2025, agentblazer-innovator-2026]
+    - op: HAS_ANY_OF_BADGES
+      slugs: [agentblazer-legend-2025, agentblazer-legend-2026]

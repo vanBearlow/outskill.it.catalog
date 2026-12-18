@@ -1,0 +1,16 @@
+slug: msft-skill-entra-identity
+title: "The Bourne Identity Provider"
+description: >
+  Validates foundational ability to manage identities and access in Microsoft Entra,
+  including users, groups, MFA, SSPR, and conditional access policies.
+  Jason Bourne juggled a dozen passports; your conditional access would have flagged
+  every one of them.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Get started with identities and access using Microsoft Entra"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Get started with identities and access using Microsoft Entra

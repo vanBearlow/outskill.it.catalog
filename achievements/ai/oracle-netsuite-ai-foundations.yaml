@@ -1,0 +1,19 @@
+slug: oracle-netsuite-ai-foundations
+title: "Total Recall (of Every Invoice)"
+description: >
+  You connect machine learning models, generative summaries, and automated classification
+  to enterprise financial operations. Linking predictive insights directly to core accounting
+  workflows means closing the books without endless manual reconciliations. Turns out the
+  spreadsheet jockeys were just waiting for the robots to catch up.
+category: ai
+rarity: uncommon
+points: 15
+certName: "Oracle NetSuite Certified AI Foundations Associate"
+imageUrl: "https://brm-workforce.oracle.com/pdf/certview/images/N16765GC10.png"
+triggerLabel: oracle.certs
+exam:
+  vendor: oracle
+rule:
+  op: HAS_BADGE
+  matchBy: oracle_name_contains
+  value: "NetSuite Certified AI Foundations Associate"

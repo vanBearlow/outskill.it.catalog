@@ -1,0 +1,26 @@
+slug: aws-ml-engineer-associate-mla-c02
+title: "The Model Has Left the Building"
+description: >
+  You bring machine learning and foundation-model workloads into production on AWS, from
+  SageMaker pipelines to agents that call models on Bedrock. An endpoint needs more than a
+  successful notebook behind it, and an agent needs more than a clever prompt. You keep it
+  useful after launch without making the on-call phone part of the training loop.
+category: data
+rarity: rare
+points: 30
+certName: AWS Certified Machine Learning Engineer - Associate (MLA-C02)
+imageUrl: https://images.credly.com/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png
+triggerLabel: credly.profile
+supersedes:
+  slug: aws-ml-engineer-associate
+  from: "2027-01-14"
+exam:
+  code: MLA-C02
+  vendor: aws
+  bookingUrl: https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified Machine Learning Engineer
+  level: Associate
+

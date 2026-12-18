@@ -1,0 +1,20 @@
+slug: ripe-bgp-security
+title: "Route of All Evil"
+description: >
+  You use signed ROAs, RPKI validation, accurate IRR objects, and routing filters to support
+  defensible route acceptance decisions. The controls follow real routing relationships
+  rather than assumptions about who should announce what. Somewhere an ISP is advertising a
+  prefix that is not theirs, and your filters are ready to disagree.
+category: networking
+rarity: rare
+points: 30
+certName: BGP Security (RIPE NCC Certified Professionals)
+imageUrl: https://images.credly.com/images/69014e7c-97d8-422f-aed2-468f3db17854/blob
+triggerLabel: credly.profile
+exam:
+  vendor: ripe
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: RIPE NCC
+  value: BGP Security

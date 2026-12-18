@@ -1,0 +1,20 @@
+slug: redhat-openshift-storage
+title: "Persistent Volume Pilgrim"
+description: >
+  You manage Ceph-backed persistent storage for OpenShift workloads, connecting application
+  claims to the storage services beneath them. You understand what a pending volume is
+  trying to tell you and where to investigate when it refuses to bind. The storage review
+  meeting now has an explanation instead of a ritual reboot.
+category: devops
+rarity: rare
+points: 30
+certName: Red Hat Certified Specialist in OpenShift Data Foundation (EX370)
+imageUrl: https://images.credly.com/images/f9f0a71d-49cc-4af0-abd6-445d34c5711a/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: red-hat
+  code: EX370
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Red Hat Certified Specialist in OpenShift Data Foundation

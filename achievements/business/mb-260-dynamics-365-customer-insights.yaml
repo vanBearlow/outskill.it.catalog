@@ -1,0 +1,22 @@
+slug: mb-260-dynamics-365-customer-insights
+title: "Unified Profile Archaeologist"
+description: >
+  You ingest, unify, and enrich customer profiles in Dynamics 365 Customer Insights,
+  bringing together siloed sources that were never designed to talk to each other. You turn
+  fragmented records into information a business can use. The marketing team can now pretend
+  it always had everything together.
+category: business
+rarity: rare
+points: 30
+certName: 'MB-260: Microsoft Dynamics 365 Customer Insights - Data Specialty'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2024-11-30'
+exam:
+  code: MB-260
+  vendor: microsoft
+  durationMinutes: 100
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Customer Insights - Data

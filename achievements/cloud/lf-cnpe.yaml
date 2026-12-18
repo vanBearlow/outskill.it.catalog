@@ -1,0 +1,29 @@
+slug: lf-cnpe
+title: "Mind the Gap"
+description: >
+  You build, secure, and scale cloud-native platforms for enterprise workloads, turning
+  infrastructure capabilities into services application teams can use consistently. The
+  challenge is not just getting a cluster running, but keeping the platform coherent as
+  demand grows. The cluster obeys. The manifests are law.
+category: cloud
+rarity: epic
+points: 60
+certName: Certified Cloud Native Platform Engineer (CNPE)
+imageUrl: https://outskill.it/badges/lf-cnpe.webp
+triggerLabel: credly.profile
+exam:
+  code: CNPE
+  vendor: linux-foundation
+  durationMinutes: 120
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineer-cnpe/
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Linux Foundation
+  value: Cloud Native Platform Engineer
+  # NOTE: "Cloud Native Platform Engineer" is a substring of the CNPA badge name
+  # ("Cloud Native Platform Engineering Associate"), so CNPA holders will also
+  # trigger this achievement. There is no clean substring fix without knowing the
+  # exact Credly badge ID. Accepted limitation; the issuer constraint at least
+  # prevents false matches from other issuers.

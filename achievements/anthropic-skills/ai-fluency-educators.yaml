@@ -1,0 +1,15 @@
+slug: ai-fluency-educators
+title: "Class Act"
+description: >
+  You put AI to work in your teaching without letting it do the thinking for anyone, and
+  you model the responsible use you ask your students for.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: AI Fluency for Educators
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: AI Fluency for Educators

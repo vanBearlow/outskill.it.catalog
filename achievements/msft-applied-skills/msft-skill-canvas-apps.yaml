@@ -1,0 +1,15 @@
+slug: msft-skill-canvas-apps
+title: "There's an App for That (You Made It)"
+description: >
+  Validates the ability to create and manage canvas apps with Power Apps,
+  connecting to data sources and building custom business interfaces.
+  No-code until you actually have to debug it, at which point it becomes very much code.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Create and manage canvas apps with Power Apps"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Create and manage canvas apps with Power Apps

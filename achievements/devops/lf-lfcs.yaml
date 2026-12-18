@@ -1,0 +1,23 @@
+slug: lf-lfcs
+title: "sudo su: Certified"
+description: >
+  You configure Linux systems, manage services, and troubleshoot networking and operational
+  issues from the command line. You can turn a requirement into a working configuration and
+  verify the result rather than stopping when the command exits successfully. The sysadmin
+  has awakened, and the cron jobs are suddenly much better documented.
+category: devops
+rarity: rare
+points: 30
+certName: Linux Foundation Certified System Administrator (LFCS)
+imageUrl: https://images.credly.com/images/1e6611ca-8afe-4ecc-ad4d-305fba52ee7e/1_LFCS-600x600.png
+triggerLabel: credly.profile
+exam:
+  code: LFCS
+  vendor: linux-foundation
+  durationMinutes: 120
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/linux-foundation-certified-sysadmin-lfcs/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Linux Foundation Certified System Administrator

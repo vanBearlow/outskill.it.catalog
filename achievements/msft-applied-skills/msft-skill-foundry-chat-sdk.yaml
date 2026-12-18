@@ -1,0 +1,15 @@
+slug: msft-skill-foundry-chat-sdk
+title: "I Built This in a Cave (With an SDK)"
+description: >
+  Validates the ability to build a generative AI chat application with the Microsoft
+  Foundry SDK, including model deployment, prompt flow, and conversation history.
+  You forged a working chatbot out of docs and stubbornness, no box of scraps required.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Develop a Generative AI Chat App Using the Microsoft Foundry SDK"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Develop a Generative AI Chat App Using the Microsoft Foundry SDK

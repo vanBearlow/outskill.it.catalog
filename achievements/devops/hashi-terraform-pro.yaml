@@ -1,0 +1,28 @@
+slug: hashi-terraform-pro
+title: "Apply if possible; Destroy if necessary."
+description: >
+  You author reusable Terraform modules and manage the operational work that keeps shared
+  infrastructure maintainable. You can refactor state and configuration while understanding
+  the effect on the workspaces other teams depend on. The plan has been reviewed, the
+  dependencies make sense, and nobody is volunteering their environment as a surprise
+  experiment.
+category: devops
+rarity: epic
+points: 60
+certName: 'HashiCorp Certified: Terraform Authoring and Operations Advanced'
+imageUrl: https://images.credly.com/images/c52bbf97-6ac5-474b-be01-39406218005b/blob
+triggerLabel: credly.profile
+# Renamed by HashiCorp from Professional to Advanced (exam HCTOA-002). Credly
+# renamed the template, so issued badges now read "Advanced" too -- but any
+# evidence already synced under the old name still has to match, hence the OR.
+exam:
+  vendor: hashicorp
+rule:
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: 'HashiCorp Certified: Terraform Authoring and Operations Advanced'
+  - op: HAS_BADGE
+    matchBy: name_contains
+    value: 'HashiCorp Certified: Terraform Authoring and Operations Professional'

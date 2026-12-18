@@ -1,0 +1,16 @@
+slug: sf-superbadge-mfa-and-sso-settings
+title: "Password Plus a Vibe Check"
+description: >
+  You require stronger identity verification and configure a shared sign-in experience
+  across connected applications. Authentication settings balance consistent protection with
+  a workflow people can actually use. Users prove who they are, and the sticky note under
+  the keyboard loses another argument for staying employed.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Multi-Factor Authentication and Single Sign-On Settings'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-mfa-sso-settings/c5eb75d494691d2e8707cebef9a70ed5_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Multi-Factor Authentication and Single Sign-On Settings

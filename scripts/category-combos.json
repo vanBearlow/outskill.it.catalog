@@ -1,0 +1,34 @@
+{
+  "_comment": "Source of truth for category-derived combos. Each entry's rule is expanded by scripts/gen-category-combos.mjs: every node with `allInCategory` becomes a HAS_ALL_OF_BADGES over that category's live, non-retired members (minus `exclude`, plus `plus`). The generated slug list is written back into the target achievement YAML so the app only ever sees a plain enumerated HAS_ALL_OF_BADGES. Run `node scripts/gen-category-combos.mjs` after adding/removing a member; CI runs it with --check.",
+  "targets": {
+    "the-full-octocat": {
+      "op": "HAS_ALL_OF_BADGES",
+      "allInCategory": "github-certs"
+    },
+    "trial-by-console": {
+      "op": "HAS_ALL_OF_BADGES",
+      "allInCategory": "aws-skills"
+    },
+    "skill-issue-resolved": {
+      "op": "HAS_ALL_OF_BADGES",
+      "allInCategory": "msft-applied-skills"
+    },
+    "gotta-badge-em-all": {
+      "op": "HAS_ALL_OF_BADGES",
+      "allInCategory": "gcp-skill-badges",
+      "exclude": [
+        "gcp-computing-foundations-certificate",
+        "gcp-cybersecurity-certificate",
+        "gcp-data-analytics-certificate",
+        "gcp-engineering-certificate"
+      ]
+    },
+    "ranger-danger": {
+      "op": "AND",
+      "children": [
+        { "op": "HAS_ALL_OF_BADGES", "allInCategory": "salesforce-superbadges" },
+        { "op": "TRAILHEAD_RANK", "atLeast": "Double Star Ranger" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+slug: hss-alpha-team-operative
+title: H.S.S. Alpha Team Operative
+description: >
+  Both of HashiCorp's top certifications: Terraform Authoring and Operations
+  Advanced, and Vault Operations Advanced. The HashiCorp Security Service (H.S.S.)
+  is the elite strike team. You get dropped into production at 3 AM, extract
+  the state file, and leave no secrets behind.
+category: feats-of-strength
+rarity: epic
+points: 60
+imageUrl: "https://outskill.it/badges/HSSAlphaTeam.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [hashi-terraform-pro, hashi-vault-pro]

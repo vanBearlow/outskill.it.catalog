@@ -1,0 +1,16 @@
+slug: sf-superbadge-object-relationships
+title: "It's Complicated (Lookup Edition)"
+description: >
+  You choose between lookup and master-detail relationships, connect records, and account
+  for the ownership and lifecycle behavior each option introduces. The data model supports
+  the business rather than accumulating accidental dependencies. It is still complicated,
+  but at least the records know how they are related.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: 'Superbadge: Object Relationships'
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-object-relationships-sbu/21ab49e84127030e1436cf8c0ef8629c_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Object Relationships

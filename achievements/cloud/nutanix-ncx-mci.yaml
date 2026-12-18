@@ -1,0 +1,20 @@
+slug: nutanix-ncx-mci
+title: "The Architect Has No Equal"
+description: >
+  You develop a complete multicloud infrastructure design and defend its decisions under
+  expert questioning. Requirements, constraints, and operational tradeoffs need a coherent
+  explanation, not just a collection of attractive diagrams. You can show why the
+  architecture belongs in production and what would make you choose differently.
+category: cloud
+rarity: epic
+points: 75
+certName: Nutanix Certified Expert - Multicloud Infrastructure (NCX-MCI)
+imageUrl: https://images.credly.com/images/41cd459b-9f49-4f9c-871e-e0f0005abd75/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: nutanix
+  code: NCX-MCI
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Nutanix Certified Expert - Multicloud Infrastructure

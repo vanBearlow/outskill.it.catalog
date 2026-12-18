@@ -1,0 +1,20 @@
+slug: ripe-database
+title: "whois Asking"
+description: >
+  You manage inetnum, route, and person objects, write usable RPSL, and configure reverse
+  and authority delegation with attention to who can change what. You understand the
+  registry data as an operational system rather than an enormous text file. The query uses
+  the right flags instead of grepping everything and hoping.
+category: networking
+rarity: rare
+points: 30
+certName: RIPE Database (RIPE NCC Certified Professionals)
+imageUrl: https://images.credly.com/images/20c4c414-3632-4d3b-abfe-e26b2dbb54fd/blob
+triggerLabel: credly.profile
+exam:
+  vendor: ripe
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: RIPE NCC
+  value: RIPE Database

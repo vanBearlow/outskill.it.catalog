@@ -1,0 +1,14 @@
+slug: app-installed
+title: Pinned to the Fridge
+description: >
+  Installed to a home screen. outskill.it now sits between your banking app and
+  a food delivery app you have opened once, holding its own, entirely free of
+  address bar.
+category: streaks
+rarity: common
+points: 5
+imageUrl: "https://outskill.it/badges/Pinnedtothefridge.webp"
+triggerLabel: outskill.it
+rule:
+  op: PLATFORM_MILESTONE
+  event: app-installed

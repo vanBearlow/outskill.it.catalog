@@ -1,0 +1,22 @@
+slug: comptia-cysa-plus
+title: "Blue Team Six"
+description: >
+  You investigate security telemetry, assess vulnerabilities, and coordinate incident
+  response across an operational environment. Detection only helps when someone can
+  distinguish a meaningful signal from another false alarm. The dashboard is still busy at
+  two in the morning, but your investigation now has a direction.
+category: security
+rarity: rare
+points: 30
+certName: CompTIA CySA+ (CS0-003)
+imageUrl: https://images.credly.com/images/dcd99b5b-da24-40a6-9364-62126d590c37/blob
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: CS0-003
+  betaUntil: "2023-01-06"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA CySA+
+

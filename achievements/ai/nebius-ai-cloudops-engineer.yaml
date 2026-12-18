@@ -1,0 +1,20 @@
+slug: nebius-ai-cloudops-engineer
+title: "Dude, Where's My GPU?"
+description: >
+  You keep Nebius AI Cloud GPU environments running day to day by deploying standard
+  environments from templates, managing user access, watching dashboards, restarting failed
+  nodes, and escalating what the runbook cannot fix. When someone asks where the GPU went,
+  you can answer with something better than "have you checked the dashboard?"
+category: ai
+rarity: rare
+points: 30
+certName: "Nebius AI CloudOps Engineer Certification"
+imageUrl: "https://images.credly.com/images/f9a1f0d8-0126-4093-b980-942fe901a86c/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: nebius
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nebius Academy
+  value: "Nebius AI CloudOps Engineer Certification"

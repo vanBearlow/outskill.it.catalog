@@ -1,0 +1,17 @@
+slug: aws-serverless-demonstrated
+title: "Lambda by Night"
+description: >
+  You architect event-driven applications using Lambda, API Gateway, DynamoDB streams, and
+  managed event buses under live exam pressure. Tuning concurrency limits and cold starts
+  ensures your microservices stay responsive when traffic spikes. You built things that run
+  without servers, which is either clever or deeply unsettling.
+category: aws-skills
+rarity: common
+points: 10
+certName: "AWS Serverless Demonstrated"
+imageUrl: "https://images.credly.com/images/b3885091-25bc-42d0-8989-34cca82f3056/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "AWS Serverless Demonstrated"

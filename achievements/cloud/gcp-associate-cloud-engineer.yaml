@@ -1,0 +1,21 @@
+slug: gcp-associate-cloud-engineer
+title: "gcloud Init"
+description: >
+  You deploy applications, configure networks, and operate Google Cloud services with
+  attention to access, resource organization, and day-to-day maintenance. You can move
+  between the console and command line without losing track of what changed. The deployment
+  works, and gcloud has earned a permanent place in your shell history.
+category: cloud
+rarity: rare
+points: 30
+certName: Associate Cloud Engineer
+imageUrl: https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/cloud-engineer
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Associate Cloud Engineer

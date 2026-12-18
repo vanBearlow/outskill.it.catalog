@@ -1,0 +1,27 @@
+slug: ckne
+title: "The Phantom Packet"
+description: >
+  You run the network inside Kubernetes clusters: the CNI that wires pods together, the
+  service discovery and routing that get traffic where it is going, and the policies that
+  decide who may talk to whom. When a request times out between two pods, you follow it hop
+  by hop until you find where it went. The packet was never lost. It was dropped by a policy
+  you wrote yourself.
+category: cloud
+rarity: epic
+points: 60
+certName: Certified Kubernetes Network Engineer (CKNE)
+imageUrl: https://outskill.it/badges/ckne.webp
+triggerLabel: credly.profile
+exam:
+  code: CKNE
+  vendor: linux-foundation
+  durationMinutes: 120
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/
+  betaUntil: "2026-09-28"
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Linux Foundation
+  value: Certified Kubernetes Network Engineer
+

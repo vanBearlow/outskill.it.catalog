@@ -1,0 +1,16 @@
+slug: awsstronaut
+title: AWSstronaut
+description: >
+  Every currently active AWS certification, foundational to professional to
+  specialty. You've seen every console, priced every instance, and made peace
+  with IAM. The whole stack, conquered.
+category: feats-of-strength
+rarity: legendary
+points: 200
+reward: "AWSstronaut"
+imageUrl: "https://outskill.it/badges/AWStronaut.webp"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [aws-cloud-practitioner, aws-ai-practitioner, aws-ai-business-strategist, aws-solutions-architect-associate, aws-developer-associate, aws-cloudops-associate, aws-data-engineer-associate, aws-ml-engineer-associate, aws-solutions-architect-professional, aws-devops-professional, aws-security-specialty, aws-advanced-networking, aws-genai-dev-professional]
+

@@ -1,0 +1,24 @@
+slug: pl-500-power-automate-rpa
+title: "Rage Against the Machine"
+description: >
+  You design and implement robotic process automation for desktop applications using Power
+  Automate. You turn repeatable interactions into workflows that can carry out the task
+  without somebody clicking through each step by hand. You've automated the boring stuff,
+  including automating the automation.
+category: business
+rarity: rare
+points: 30
+certName: 'PL-500: Microsoft Power Automate RPA Developer'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+retiredAt: '2026-06-30'
+exam:
+  code: PL-500
+  certification: "Microsoft Certified: Power Automate RPA Developer Associate"
+  title: "Microsoft Power Automate RPA Developer"
+  vendor: microsoft
+  durationMinutes: 100
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Power Automate RPA Developer

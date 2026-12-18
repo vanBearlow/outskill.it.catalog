@@ -1,0 +1,16 @@
+slug: google-comptia-security-dual
+title: "Defense in Dual Depth"
+description: >
+  You hold both the Google Cybersecurity Certificate and CompTIA Security+ in one combined
+  credential, satisfying every employer who demands a DoD 8570-aligned cert alongside
+  Google's practical curriculum. Two independent validators, one badge.
+category: security
+rarity: common
+points: 10
+certName: "Google Cybersecurity Certificate & CompTIA Security+ dual credential"
+imageUrl: "https://images.credly.com/images/1429c7d9-f9ed-4a39-b5dc-d60f80e375ab/blob"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Google Cybersecurity Certificate & CompTIA Security+"

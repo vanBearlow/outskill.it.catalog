@@ -1,0 +1,20 @@
+slug: redis-associate-software-operator
+title: "Quorum of Solace"
+description: >
+  You operate Redis Software across nodes, shards, endpoints, and the control and data
+  planes that coordinate them. Maintenance, rack-zone awareness, and quorum have a place in
+  the design before a node disappears. When a primary fails, you already know who should be
+  promoted and why the forgotten quorum-only node matters.
+category: devops
+rarity: rare
+points: 30
+certName: Redis Associate Software Operator Certification
+imageUrl: https://outskill.it/badges/redis-associate-software-operator.webp
+triggerLabel: accredible.wallet
+exam:
+  vendor: redis
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Redis
+  value: Redis Associate Software Operator

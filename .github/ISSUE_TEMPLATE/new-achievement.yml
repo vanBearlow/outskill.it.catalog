@@ -1,0 +1,88 @@
+name: Suggest an achievement
+description: A certification, skill badge or superbadge that should be in the catalog and is not.
+title: "achievement: <certification name>"
+labels: ["new achievement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If you hold this credential, the [web editor](https://outskill.it/docs/validator)
+        will read your real badge, work out the exact matching value, and hand you a
+        file to open a pull request with. That path is faster than this form and much
+        more likely to match on the first try, because it reads the credential rather
+        than guessing at it.
+
+        This form is the right call when you do not hold the credential yourself, or
+        when the editor cannot see it.
+
+  - type: input
+    id: cert-name
+    attributes:
+      label: Official credential name
+      description: Exactly as the issuer writes it, acronyms and colons included.
+      placeholder: "HashiCorp Certified: Vault Associate"
+    validations:
+      required: true
+
+  - type: input
+    id: issuer
+    attributes:
+      label: Who issues it
+      placeholder: HashiCorp, via Credly
+    validations:
+      required: true
+
+  - type: input
+    id: evidence
+    attributes:
+      label: A public example of the earned credential
+      description: >
+        A Credly badge page, a Microsoft Learn transcript, a Trailhead profile,
+        anything public showing the credential as an issuer actually renders it.
+        Without this, nobody can work out the matching value.
+      placeholder: https://www.credly.com/badges/...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category it belongs in
+      description: Best guess is fine. A maintainer will move it if it is wrong.
+      options:
+        - cloud
+        - security
+        - networking
+        - data
+        - ai
+        - business
+        - backend
+        - devops
+        - aws-skills
+        - msft-applied-skills
+        - gcp-skill-badges
+        - salesforce-superbadges
+        - anthropic-skills
+        - github-certs
+        - not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: >
+        Retirement date if the vendor has announced one, whether it is a rewrite of
+        an older exam, whether it stacks with something already in the catalog, or a
+        title you think is funnier than whatever a maintainer would come up with.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the [catalog](https://outskill.it/docs/achievements) and this is not already in there under a different title.
+          required: true

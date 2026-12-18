@@ -1,0 +1,16 @@
+slug: msft-skill-fabric-datawarehouse
+title: "A Star Schema Is Born"
+description: >
+  Validates the ability to implement a data warehouse in Microsoft Fabric,
+  working with lakehouses, pipelines, and warehousing patterns.
+  All your data, one fabric, zero excuses for bad dashboards.
+category: msft-applied-skills
+rarity: common
+points: 10
+certName: "Microsoft Applied Skills: Implement a data warehouse in Microsoft Fabric"
+imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
+triggerLabel: microsoft.learn
+retiredAt: "2026-06-30"
+rule:
+  op: HAS_MSFT_APPLIED_SKILL
+  value: Implement a data warehouse in Microsoft Fabric

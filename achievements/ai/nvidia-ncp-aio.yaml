@@ -1,0 +1,17 @@
+slug: nvidia-ncp-aio
+title: "The Alert Was Technically Correct"
+description: >
+  You monitor, troubleshoot, and optimize NVIDIA AI systems, keeping accelerated workloads healthy and productive. The dashboard is green, the users are complaining, and both statements can be true.
+category: ai
+rarity: rare
+points: 30
+certName: "NVIDIA-Certified Professional AI Operations"
+imageUrl: "https://github.com/user-attachments/assets/c9aa7f36-42d3-475f-bbf8-79c49f48b5bf"
+triggerLabel: credly.profile
+exam:
+  vendor: nvidia
+  code: NCP-AIO
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Professional AI Operations"

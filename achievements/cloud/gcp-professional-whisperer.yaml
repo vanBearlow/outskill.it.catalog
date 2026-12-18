@@ -1,0 +1,21 @@
+slug: gcp-professional-whisperer
+title: "Drawn to Scale"
+description: >
+  You turn business requirements into Google Cloud architectures that balance reliability,
+  security, performance, and cost. You reason about tradeoffs across the whole system rather
+  than choosing services one box at a time. The case study is no longer an obstacle; it is
+  the part you secretly enjoy.
+category: cloud
+rarity: epic
+points: 60
+certName: Professional Cloud Architect
+imageUrl: https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/cloud-architect
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Professional Cloud Architect

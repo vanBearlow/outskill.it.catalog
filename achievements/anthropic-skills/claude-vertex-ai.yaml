@@ -1,0 +1,15 @@
+slug: claude-vertex-ai
+title: "Claude Computing"
+description: >
+  You run Claude where your GCP workloads live, and the billing all lands on one
+  invoice, which is either great or terrifying.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: "Claude with Google Cloud's Vertex AI"
+imageUrl: "https://outskill.it/badges/claude.webp"
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Claude on Google Cloud

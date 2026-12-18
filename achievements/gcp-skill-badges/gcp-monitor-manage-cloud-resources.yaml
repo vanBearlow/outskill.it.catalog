@@ -1,0 +1,14 @@
+slug: gcp-monitor-manage-cloud-resources
+title: "Cloud Operations Commander"
+description: >
+  Validates the ability to monitor, alert on, and manage the lifecycle of Google Cloud resources using Cloud Monitoring, Logging, and resource management tools. You watch the dashboards so incidents don't surprise you, in theory.
+category: gcp-skill-badges
+rarity: common
+points: 10
+certName: "Monitor and Manage Google Cloud Resources Skill Badge"
+imageUrl: "https://outskill.it/badges/gcpskilled.webp"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Monitor and Manage Google Cloud Resources"

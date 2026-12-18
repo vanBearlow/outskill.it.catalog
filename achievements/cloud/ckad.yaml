@@ -1,0 +1,23 @@
+slug: ckad
+title: "The Manifestorian"
+description: >
+  You turn application requirements into Kubernetes workloads, configuring deployments,
+  services, storage, and application settings. You use health checks and troubleshooting to
+  distinguish a running container from a working service. The manifests describe what should
+  happen, and you make sure it does. This is the YAML.
+category: cloud
+rarity: epic
+points: 60
+certName: Certified Kubernetes Application Developer (CKAD)
+imageUrl: https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob
+triggerLabel: credly.profile
+exam:
+  code: CKAD
+  vendor: linux-foundation
+  durationMinutes: 120
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Certified Kubernetes Application Developer

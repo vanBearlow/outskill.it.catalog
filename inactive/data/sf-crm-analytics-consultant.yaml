@@ -1,0 +1,15 @@
+slug: sf-crm-analytics-consultant
+title: SELECT * FROM Reality
+description: >
+  Certified in Salesforce CRM Analytics — datasets, SAQL queries, dashboards,
+  and predictive lenses built on top of your org's data. Einstein may suggest
+  the next step; you're the one who explains what the chart actually means.
+category: data
+rarity: rare
+points: 25
+certName: "Salesforce Certified CRM Analytics and Einstein Discovery Consultant"
+triggerLabel: credly.profile
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Salesforce Certified CRM Analytics

@@ -1,0 +1,23 @@
+slug: comptia-agentops-plus
+title: "The Agents Need a Pager Too"
+description: >
+  You deploy, monitor, and govern AI agents in production: the permissions they hold, the
+  tools they may call, and the logs that show what they actually did. When an agent loops,
+  overspends, or wanders outside its brief, you trace it and fix the guardrail rather than the
+  symptom. Autonomy is fine; unsupervised autonomy is an incident waiting for a timestamp.
+category: ai
+rarity: rare
+points: 30
+certName: CompTIA AgentOps+ (AG0-001)
+# CompTIA's own art for the beta; swap for the Credly template once it is published there
+imageUrl: "https://outskill.it/badges/comptia-agentops-plus.webp"
+triggerLabel: credly.profile
+exam:
+  vendor: comptia
+  code: AG0-001
+  # beta sat as AG1-001, from 1 December 2026
+  betaUntil: "2027-02-18"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: CompTIA AgentOps+

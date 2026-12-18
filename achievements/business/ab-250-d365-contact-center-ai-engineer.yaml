@@ -1,0 +1,24 @@
+slug: ab-250-d365-contact-center-ai-engineer
+title: "AI Phones Home"
+description: >
+  You design and implement AI-powered contact centre solutions in Dynamics 365, connecting
+  workstreams, channels, and routing with self-service agents. You also shape representative
+  experiences and supervisor analytics so the service works for the people operating it. The
+  hold music is still terrible, but at least the routing is smart now.
+category: business
+rarity: rare
+points: 30
+certName: 'AB-250: Dynamics 365 Contact Center AI Engineer Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: AB-250
+  vendor: microsoft
+  durationMinutes: 120
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-250/
+  betaUntil: "2026-07-31"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Contact Center AI Engineer

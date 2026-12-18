@@ -1,0 +1,16 @@
+slug: sf-superbadge-apex-for-agentforce
+title: "Apex for Agentforce"
+description: >
+  You give autonomous agents custom actions through Apex and invocable methods, turning
+  conversational requests into defined application behavior. The code supplies the
+  capabilities and the boundaries that the agent needs. Natural language opens the
+  conversation; tested methods decide what actually reaches the database.
+category: salesforce-superbadges
+rarity: common
+points: 10
+certName: "Superbadge: Apex for Agentforce"
+imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-apex-for-agentforce/9c2d73a7a3ebf17a972003bce029a51d_badge.png
+triggerLabel: salesforce.trailhead
+rule:
+  op: HAS_TRAILHEAD_SUPERBADGE
+  value: Apex for Agentforce

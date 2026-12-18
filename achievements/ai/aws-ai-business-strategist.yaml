@@ -1,0 +1,23 @@
+slug: aws-ai-business-strategist
+title: "Return on Inference"
+description: >
+  You connect AI use cases to business objectives, build a case for investment, and explain
+  the tradeoffs behind the spend. You can separate an interesting demonstration from a
+  proposal with a practical purpose and say 'it depends on the use case' with total
+  conviction. Not one line of code.
+category: ai
+rarity: uncommon
+points: 15
+certName: "AWS Certified AI Business Strategist (AIB-C01)"
+imageUrl: "https://images.credly.com/images/ed8c832e-b100-4ab8-8864-2fddb2e87b04/blob"
+triggerLabel: credly.profile
+exam:
+  code: AIB-C01
+  vendor: aws
+  durationMinutes: 170
+  bookingUrl: https://aws.amazon.com/certification/certified-ai-business-strategist/
+  betaUntil: "2026-12-12"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: AWS Certified AI Business Strategist

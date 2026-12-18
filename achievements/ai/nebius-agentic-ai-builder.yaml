@@ -1,0 +1,19 @@
+slug: nebius-agentic-ai-builder
+title: "Tavily and the Token Factory"
+description: >
+  You build AI-powered workflows with Nebius Token Factory, including agentic search, RAG
+  pipelines, fine-tuning, and external tools such as Tavily web search. The factory is open,
+  the agents have tools, and somebody remembered to give them boundaries.
+category: ai
+rarity: rare
+points: 30
+certName: "Nebius Agentic AI Builder Certification"
+imageUrl: "https://images.credly.com/images/fd3224c5-5477-4c36-a915-c3b46f3f0ecf/blob"
+triggerLabel: credly.profile
+exam:
+  vendor: nebius
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: Nebius Academy
+  value: "Nebius Agentic AI Builder Certification"

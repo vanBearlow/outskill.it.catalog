@@ -1,0 +1,24 @@
+slug: mb-230-dynamics-365-customer-service
+title: "Case Closed (Eventually)"
+description: >
+  You configure cases, queues, service-level agreements, entitlements, and knowledge bases
+  in Dynamics 365. You connect those components into a support process that can route work,
+  track commitments, and resolve customer issues. You are the reason escalation emails say
+  'resolved' instead of 'we gave up'.
+category: business
+rarity: rare
+points: 30
+certName: 'MB-230: Microsoft Dynamics 365 Customer Service Functional Consultant Associate'
+imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg
+triggerLabel: microsoft.learn
+exam:
+  code: MB-230
+  certification: "Microsoft Certified: Dynamics 365 Customer Service Functional Consultant Associate"
+  title: "Microsoft Dynamics 365 Customer Service Functional Consultant"
+  vendor: microsoft
+  deliveredBy: pearson-vue
+  bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/mb-230/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Dynamics 365 Customer Service Functional Consultant

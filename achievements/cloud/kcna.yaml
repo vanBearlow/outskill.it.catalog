@@ -1,0 +1,23 @@
+slug: kcna
+title: "A New Pod"
+description: >
+  You understand containers, orchestration, and the cloud-native patterns that connect
+  applications to the infrastructure beneath them. Kubernetes objects, networking, and
+  observability now form a system rather than a collection of unfamiliar terms. Your
+  cloud-native journey has begun, and the YAML is strong with this one.
+category: cloud
+rarity: rare
+points: 30
+certName: Kubernetes and Cloud Native Associate (KCNA)
+imageUrl: https://outskill.it/badges/KCNA.webp
+triggerLabel: credly.profile
+exam:
+  code: KCNA
+  vendor: linux-foundation
+  durationMinutes: 90
+  deliveredBy: linux-foundation
+  bookingUrl: https://training.linuxfoundation.org/certification/kubernetes-and-cloud-native-associate-kcna/
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Kubernetes and Cloud Native Associate

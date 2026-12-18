@@ -1,0 +1,13 @@
+slug: first-login
+title: Certificate of Attendance
+description: >
+  Every other badge in here cost an exam or a lab. This one cost a password
+  you have absolutely reused somewhere else. Attendance noted.
+category: streaks
+rarity: common
+points: 5
+imageUrl: "https://outskill.it/badges/CertificateofAttendance.webp"
+triggerLabel: outskill.it
+rule:
+  op: PLATFORM_MILESTONE
+  event: first-login

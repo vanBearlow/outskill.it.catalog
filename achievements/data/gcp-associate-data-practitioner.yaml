@@ -1,0 +1,23 @@
+slug: gcp-associate-data-practitioner
+title: "Big Query Energy"
+description: >
+  You ingest, transform, and serve data on Google Cloud, choosing practical workflows that
+  make datasets useful beyond their original source. You connect preparation to the queries
+  and reports that follow. The table is partitioned before the query runs, which is a much
+  calmer order of events for the billing discussion.
+category: data
+rarity: rare
+points: 30
+certName: Associate Data Practitioner
+imageUrl: https://images.credly.com/images/3e3f6d8b-b37e-4a3d-93d0-6f2bafa5f03c/blob
+triggerLabel: credly.profile
+exam:
+  vendor: google
+  durationMinutes: 120
+  bookingUrl: https://cloud.google.com/learn/certification/data-practitioner
+  betaUntil: "2024-12-01"
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Associate Data Practitioner
+

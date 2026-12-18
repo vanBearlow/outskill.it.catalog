@@ -1,0 +1,20 @@
+slug: ripe-ipv6-fundamentals
+title: "128 Bits Ought to Be Enough"
+description: >
+  You plan IPv6 addressing, carve allocations into sensible subnets, and distinguish SLAAC
+  from DHCPv6 when deciding how hosts get configured. The address plan leaves room to grow
+  without becoming impossible to explain. The space is not running out in the familiar way;
+  it is simply giving you longer addresses to type.
+category: networking
+rarity: uncommon
+points: 15
+certName: IPv6 Fundamentals (RIPE NCC Certified Professionals)
+imageUrl: https://images.credly.com/images/4edef5d6-9644-4882-ad9d-f2b4b0f4586d/blob
+triggerLabel: credly.profile
+exam:
+  vendor: ripe
+rule:
+  op: HAS_BADGE
+  matchBy: issuer_and_name
+  issuer: RIPE NCC
+  value: IPv6 Fundamentals

@@ -1,0 +1,15 @@
+slug: intro-agent-skills
+title: "A Particular Set of Skills"
+description: >
+  You package expertise into skills your agent loads on demand. Skills it has acquired
+  over a very long career. Skills that make it a dream for workflows like yours.
+category: anthropic-skills
+rarity: common
+points: 10
+certName: Introduction to agent skills
+imageUrl: https://outskill.it/badges/claude.webp
+triggerLabel: anthropic.academy
+rule:
+  op: HAS_BADGE
+  matchBy: skilljar_name_contains
+  value: Introduction to agent skills

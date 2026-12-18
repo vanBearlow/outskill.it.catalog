@@ -1,0 +1,20 @@
+slug: rite-of-passage
+title: "The Rite of Passage"
+description: >
+  You connect risk management, architecture, operations, and software security into a broad
+  view of protecting an organization. Technical decisions have business consequences, and
+  policy decisions need workable controls. You can now say "it depends" with an explanation
+  substantial enough to justify the next question.
+category: security
+rarity: epic
+points: 60
+certName: Certified Information Systems Security Professional (CISSP)
+imageUrl: https://images.credly.com/images/6eeb0a98-33cb-4f72-bfc3-f89d65a3286c/image.png
+triggerLabel: credly.profile
+exam:
+  vendor: isc2
+  code: CISSP
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Certified Information Systems Security Professional

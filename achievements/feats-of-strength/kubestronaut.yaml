@@ -1,0 +1,18 @@
+slug: kubestronaut
+title: Kube, I Am Your Father
+description: >
+  All {requiredCount} Kubernetes certifications: KCNA, KCSA, CKA, CKAD, and CKS.
+  The lineage is undeniable and the badge is blue, which you have decided to
+  treat as a temporary condition. The rest of the CNCF landscape stands between
+  you and the gold one. The time has come. Execute the order. Wipe them out. All
+  of them.
+category: feats-of-strength
+rarity: epic
+points: 60
+reward: "Kubestronaut"
+imageUrl: "https://www.cncf.io/wp-content/uploads/2024/03/kubestronaut-stacked-color.svg"
+triggerLabel: outskill.it
+rule:
+  op: HAS_ALL_OF_BADGES
+  slugs: [cka, ckad, cks, kcna, kcsa]
+
