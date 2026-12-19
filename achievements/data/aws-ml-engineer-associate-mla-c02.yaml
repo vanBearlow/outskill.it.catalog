@@ -13,11 +13,12 @@ imageUrl: https://images.credly.com/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/
 triggerLabel: credly.profile
 supersedes:
   slug: aws-ml-engineer-associate
-  from: "2027-01-14"
+  from: "2026-09-29"
 exam:
   code: MLA-C02
   vendor: aws
   bookingUrl: https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/
+  betaUntil: "2027-01-13"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

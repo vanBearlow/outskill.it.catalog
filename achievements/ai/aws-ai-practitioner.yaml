@@ -16,6 +16,7 @@ exam:
   vendor: aws
   durationMinutes: 90
   bookingUrl: https://aws.amazon.com/certification/certified-ai-practitioner/
+  betaUntil: "2024-10-07"
 rule:
   op: HAS_BADGE
   matchBy: name_contains
