@@ -9,6 +9,7 @@ points: 10
 certName: "Building Effective Human Agent Teams (Beta)"
 imageUrl: "https://outskill.it/badges/claude.webp"
 triggerLabel: anthropic.academy
+topics: [agents]
 rule:
   op: HAS_BADGE
   matchBy: skilljar_name_contains

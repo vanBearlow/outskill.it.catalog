@@ -11,6 +11,7 @@ points: 30
 certName: "AI-103: Azure AI Apps and Agents Developer Associate"
 imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg"
 triggerLabel: microsoft.learn
+topics: [agents]
 exam:
   code: AI-103
   vendor: microsoft
@@ -18,6 +19,7 @@ exam:
   deliveredBy: pearson-vue
   bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-103/
   betaUntil: "2026-06-11"
+  betaScoredOn: "2026-06-23"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

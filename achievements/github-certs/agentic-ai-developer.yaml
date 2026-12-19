@@ -12,10 +12,12 @@ points: 30
 certName: 'GH-600: GitHub Agentic AI Developer'
 imageUrl: https://learn.microsoft.com/en-us/credentials/images/badges/github-agentic-ai-developer.svg
 triggerLabel: microsoft.learn
+topics: [agents]
 exam:
   vendor: github
   code: GH-600
   betaUntil: "2026-07-23"
+  betaScoredOn: "2026-07-27"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

@@ -11,6 +11,7 @@ certName: "Microsoft Applied Skills: Extend Microsoft 365 Copilot with declarati
 imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
 triggerLabel: microsoft.learn
 retiredAt: "2026-04-15"
+topics: [agents]
 rule:
   op: HAS_MSFT_APPLIED_SKILL
   value: Extend Microsoft 365 Copilot with declarative agents by using Visual Studio Code

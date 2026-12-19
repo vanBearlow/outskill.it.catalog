@@ -11,6 +11,7 @@ points: 60
 certName: "Agentblazer Legend 2025"
 imageUrl: "https://trailhead.salesforce.com/assets/agentblazer/agentblazer-level-3-d0cf93044b60f8ffceb4bb5237b98d21046790da89cc84bb90cd31119ec7960c.png"
 triggerLabel: salesforce.trailhead
+topics: [agents]
 rule:
   op: HAS_AGENTBLAZER
   level: 3

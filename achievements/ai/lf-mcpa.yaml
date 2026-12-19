@@ -10,6 +10,7 @@ points: 30
 certName: "MCPA: Model Context Protocol Associate"
 imageUrl: "https://images.credly.com/images/acfadd19-9c64-4712-87f4-66ac37a5c5c1/blob"
 triggerLabel: credly.profile
+topics: [agents]
 exam:
   code: MCPA
   vendor: linux-foundation

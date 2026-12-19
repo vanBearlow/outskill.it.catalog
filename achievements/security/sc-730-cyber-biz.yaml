@@ -17,6 +17,7 @@ exam:
   vendor: microsoft
   deliveredBy: pearson-vue
   bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/sc-730/
+  betaScoredOn: "2026-07-11"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

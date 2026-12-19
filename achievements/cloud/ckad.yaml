@@ -11,6 +11,7 @@ points: 60
 certName: Certified Kubernetes Application Developer (CKAD)
 imageUrl: https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob
 triggerLabel: credly.profile
+topics: [kubernetes]
 exam:
   code: CKAD
   vendor: linux-foundation

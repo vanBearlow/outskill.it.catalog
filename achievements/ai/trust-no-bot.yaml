@@ -12,6 +12,7 @@ certName: "Proofpoint Certified AI Agent Security Specialist 2026"
 imageUrl: "https://images.credly.com/images/fb0cfc2a-9bd8-4bb7-9fba-f736d3e04a04/blob"
 triggerLabel: credly.profile
 vendor: proofpoint
+topics: [agents]
 rule:
   op: HAS_BADGE
   matchBy: name_contains

@@ -249,6 +249,10 @@
           "type": "string",
           "format": "date"
         },
+        "betaScoredOn": {
+          "type": "string",
+          "format": "date"
+        },
         "deliveredBy": {
           "enum": [
             "pearson-vue",
@@ -309,6 +313,18 @@
         "nvidia",
         "other"
       ]
+    },
+    "topics": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "agents",
+          "kubernetes"
+        ]
+      }
     },
     "rule": {
       "$ref": "#/$defs/rule"

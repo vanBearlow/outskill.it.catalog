@@ -11,6 +11,7 @@ certName: "Microsoft Applied Skills: Create agents in Microsoft Copilot Studio"
 retiredAt: "2026-07-08"
 imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
 triggerLabel: microsoft.learn
+topics: [agents]
 rule:
   op: HAS_MSFT_APPLIED_SKILL
   value: Create agents in Microsoft Copilot Studio

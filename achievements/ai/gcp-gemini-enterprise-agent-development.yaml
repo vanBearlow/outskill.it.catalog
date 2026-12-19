@@ -11,6 +11,7 @@ certName: "Certified Partner Specialist Gemini Enterprise Agent Development"
 imageUrl: "https://outskill.it/badges/GeminiEnterpriseAgentDevelopment.webp"
 triggerLabel: credly.profile
 vendor: google
+topics: [agents]
 rule:
   op: HAS_BADGE
   matchBy: name_contains

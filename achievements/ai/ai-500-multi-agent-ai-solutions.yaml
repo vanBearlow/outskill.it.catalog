@@ -12,12 +12,14 @@ points: 60
 certName: "AI-500: Multi-Agent AI Solutions Expert"
 imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg"
 triggerLabel: microsoft.learn
+topics: [agents]
 exam:
   code: AI-500
   vendor: microsoft
   deliveredBy: pearson-vue
   bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-500/
   betaUntil: "2026-09-30"
+  betaScoredOn: "2026-10-02"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

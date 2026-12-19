@@ -11,6 +11,7 @@ points: 30
 certName: Kubernetes and Cloud Native Security Associate (KCSA)
 imageUrl: https://images.credly.com/size/340x340/images/67dd8a95-8876-4051-9cb9-3d97c204f85a/image.png
 triggerLabel: credly.profile
+topics: [kubernetes]
 exam:
   code: KCSA
   vendor: linux-foundation

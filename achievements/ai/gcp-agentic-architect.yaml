@@ -11,6 +11,7 @@ points: 60
 certName: "Professional Agentic Architect"
 imageUrl: "https://images.credly.com/images/aa463b72-a112-4858-8677-7cae3e00ec2e/blob"
 triggerLabel: credly.profile
+topics: [agents]
 exam:
   vendor: google
   durationMinutes: 120

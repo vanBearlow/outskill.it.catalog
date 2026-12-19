@@ -9,6 +9,7 @@ points: 10
 certName: Introduction to agent skills
 imageUrl: https://outskill.it/badges/claude.webp
 triggerLabel: anthropic.academy
+topics: [agents]
 rule:
   op: HAS_BADGE
   matchBy: skilljar_name_contains

@@ -18,6 +18,7 @@ exam:
   deliveredBy: pearson-vue
   bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/az-802/
   betaUntil: "2026-08-31"
+  betaScoredOn: "2026-09-08"
 rule:
   op: OR
   children:

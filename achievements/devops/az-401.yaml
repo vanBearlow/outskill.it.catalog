@@ -11,6 +11,7 @@ points: 60
 certName: 'AZ-401: Microsoft Certified: Agentic DevOps Engineer Expert'
 imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg
 triggerLabel: microsoft.learn
+topics: [agents]
 exam:
   code: AZ-401
   certification: "Microsoft Certified: Agentic DevOps Engineer Expert"

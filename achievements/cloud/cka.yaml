@@ -11,6 +11,7 @@ points: 60
 certName: Certified Kubernetes Administrator (CKA)
 imageUrl: https://outskill.it/badges/cka.webp
 triggerLabel: credly.profile
+topics: [kubernetes]
 exam:
   code: CKA
   vendor: linux-foundation

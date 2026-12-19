@@ -21,6 +21,7 @@ exam:
   deliveredBy: pearson-vue
   bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-650/
   betaUntil: "2026-10-21"
+  betaScoredOn: "2026-11-03"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

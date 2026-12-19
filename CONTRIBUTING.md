@@ -87,6 +87,7 @@ The authoritative shape is [`achievement.schema.json`](./achievement.schema.json
 | `retiredAt` | no | date the vendor retired the exam, as `"YYYY-MM-DD"`. From then on nobody new can earn it. A holder whose credential is still valid keeps it active, with its points. When that credential expires it cannot be renewed any more, so it becomes a Relic: still earned, 0 points. Set this instead of deleting the file or moving it to a "legacy" category. Quote it, by convention, so YAML keeps it a string. |
 | `exam` | no | facts about the exam behind a certification; certification categories only (see "Exam facts" below) |
 | `vendor` | no | who issues it, for an achievement that has no `exam:` block and whose category does not already say (a Google Career Certificate, a partner badge). One of the vendor ids in the schema |
+| `topics` | no | what the credential is mainly about, across vendors, from a fixed list: `agents` (AI agents, MCP) and `kubernetes`. Write it as `topics: [agents]`. The app groups certifications by these (Unsealed's personas count them), never by name. A new topic is added to the app's schema first |
 | `supersedes` | no | this achievement is the newer version of another exam (see "New exam versions" below) |
 | `resources` | no | up to 20 "how to earn this" links shown with the achievement (see below) |
 | `series` | no | display stacking for related achievements (see below) |
@@ -179,6 +180,7 @@ exam:
 | `bookingUrl` | the vendor's exam page, `https://` only |
 | `requiresAnyOf` | slugs of certifications the vendor requires first; holding any one is enough |
 | `betaUntil` | last day of the exam's beta, `"YYYY-MM-DD"`. A sitting up to that day is scored only after the beta closes, so "no result yet" is normal |
+| `betaScoredOn` | the day the vendor released the beta's scores, `"YYYY-MM-DD"`. Microsoft releases every beta score for an exam on one day, so a credential dated that day was earned on the beta and one dated after the beta on any other day on the live exam. Not needed for AWS, which sends results during the beta |
 | `betaFrom` | first day of the beta. Only needed when an older version of the exam ran under the same achievement before it, so a sitting before this day counts as that older exam |
 
 ## Resources ("how to earn this")

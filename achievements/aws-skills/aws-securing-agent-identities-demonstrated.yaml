@@ -11,6 +11,7 @@ points: 10
 certName: "AWS Securing Agent Identities Demonstrated"
 imageUrl: "https://images.credly.com/images/d5137ca1-d9a1-4afb-b0da-82711fcb16e9/blob"
 triggerLabel: credly.profile
+topics: [agents]
 rule:
   op: HAS_BADGE
   matchBy: name_contains

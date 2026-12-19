@@ -18,6 +18,7 @@ exam:
   deliveredBy: pearson-vue
   bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-250/
   betaUntil: "2026-07-31"
+  betaScoredOn: "2026-07-31"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

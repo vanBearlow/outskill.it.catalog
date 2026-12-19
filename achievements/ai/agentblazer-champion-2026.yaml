@@ -9,6 +9,7 @@ points: 15
 certName: "Agentblazer Champion 2026"
 imageUrl: "https://trailhead.salesforce.com/assets/agentblazer/agentblazer-level-1-a564a869686f7b888fabd8c82dafaf25928fa006be2388ab57e6f232876c2bf0.png"
 triggerLabel: salesforce.trailhead
+topics: [agents]
 rule:
   op: HAS_AGENTBLAZER
   level: 1

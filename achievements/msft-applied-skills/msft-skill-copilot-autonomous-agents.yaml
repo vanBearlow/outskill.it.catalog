@@ -10,6 +10,7 @@ points: 10
 certName: "Microsoft Applied Skills: Enhance agents with autonomous capabilities"
 imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
 triggerLabel: microsoft.learn
+topics: [agents]
 rule:
   op: HAS_MSFT_APPLIED_SKILL
   value: Enhance agents with autonomous capabilities

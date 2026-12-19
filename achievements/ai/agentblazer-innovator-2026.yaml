@@ -9,6 +9,7 @@ points: 30
 certName: "Agentblazer Innovator 2026"
 imageUrl: "https://trailhead.salesforce.com/assets/agentblazer/agentblazer-level-2-7dcee062f7cbc07086875c87de6163855f43972a4391d85336dd013338a7712e.png"
 triggerLabel: salesforce.trailhead
+topics: [agents]
 rule:
   op: HAS_AGENTBLAZER
   level: 2

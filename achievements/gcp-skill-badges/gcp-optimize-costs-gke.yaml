@@ -8,6 +8,7 @@ points: 10
 certName: "Optimize Costs for Google Kubernetes Engine Skill Badge"
 imageUrl: "https://outskill.it/badges/gcpskilled.webp"
 triggerLabel: credly.profile
+topics: [kubernetes]
 rule:
   op: HAS_BADGE
   matchBy: name_contains

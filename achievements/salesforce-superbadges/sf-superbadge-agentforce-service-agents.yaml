@@ -11,6 +11,7 @@ points: 10
 certName: "Superbadge: Agentforce Service Agents"
 imageUrl: https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/superbadges/superbadge-agentforce-service-agents/0a89fdc229197b3a252074187f4c3a57_badge.png
 triggerLabel: salesforce.trailhead
+topics: [agents]
 rule:
   op: HAS_TRAILHEAD_SUPERBADGE
   value: Agentforce Service Agents

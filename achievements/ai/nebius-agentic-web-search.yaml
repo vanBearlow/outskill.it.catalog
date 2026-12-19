@@ -12,6 +12,7 @@ points: 30
 certName: "Tavily Agentic Web Search Certification"
 imageUrl: "https://images.credly.com/images/4101b4a7-a118-4c2a-aa2e-eaa640bb849d/blob"
 triggerLabel: credly.profile
+topics: [agents]
 exam:
   vendor: nebius
 resources:

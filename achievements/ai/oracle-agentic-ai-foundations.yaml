@@ -11,6 +11,7 @@ points: 15
 certName: "Oracle Agentic AI Certified Foundations Associate"
 imageUrl: "https://brm-workforce.oracle.com/pdf/certview/images/AAI26OFA.png"
 triggerLabel: oracle.certs
+topics: [agents]
 exam:
   vendor: oracle
 rule:

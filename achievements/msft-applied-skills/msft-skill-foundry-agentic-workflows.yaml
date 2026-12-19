@@ -11,6 +11,7 @@ certName: "Microsoft Applied Skills: Create agentic workflows by using Microsoft
 imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
 triggerLabel: microsoft.learn
 retiredAt: "2026-07-17"
+topics: [agents]
 rule:
   op: HAS_MSFT_APPLIED_SKILL
   value: Create agentic workflows by using Microsoft Foundry

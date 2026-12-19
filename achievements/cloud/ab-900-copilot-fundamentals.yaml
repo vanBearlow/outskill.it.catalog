@@ -11,6 +11,7 @@ points: 15
 certName: 'AB-900: Microsoft 365 Copilot and Agent Administration Fundamentals'
 imageUrl: https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg
 triggerLabel: microsoft.learn
+topics: [agents]
 exam:
   code: AB-900
   vendor: microsoft
@@ -18,6 +19,7 @@ exam:
   deliveredBy: pearson-vue
   bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-900/
   betaUntil: "2026-01-26"
+  betaScoredOn: "2026-01-30"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

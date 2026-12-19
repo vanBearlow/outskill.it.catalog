@@ -10,6 +10,7 @@ points: 10
 certName: "AWS Databases for Agentic AI Demonstrated"
 imageUrl: "https://images.credly.com/images/0376ad65-85fc-48a3-ac47-f4f74a19c929/blob"
 triggerLabel: credly.profile
+topics: [agents]
 rule:
   op: HAS_BADGE
   matchBy: name_contains

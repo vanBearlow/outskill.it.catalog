@@ -14,6 +14,7 @@ triggerLabel: microsoft.learn
 exam:
   code: AB-410
   vendor: microsoft
+  betaScoredOn: "2026-07-31"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

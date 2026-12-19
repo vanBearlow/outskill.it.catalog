@@ -15,6 +15,7 @@ exam:
   code: SC-500
   vendor: microsoft
   betaUntil: "2026-07-20"
+  betaScoredOn: "2026-07-27"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

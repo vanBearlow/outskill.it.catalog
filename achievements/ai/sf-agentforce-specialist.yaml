@@ -11,6 +11,7 @@ points: 60
 certName: "Salesforce Certified Agentforce Specialist"
 imageUrl: "https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MA14b&oid=00DF0000000gZsu&lastMod=1746774124000"
 triggerLabel: salesforce.trailhead
+topics: [agents]
 exam:
   vendor: salesforce
 rule:

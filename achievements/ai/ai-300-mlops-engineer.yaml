@@ -18,6 +18,7 @@ exam:
   deliveredBy: pearson-vue
   bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ai-300/
   betaUntil: "2026-04-30"
+  betaScoredOn: "2026-05-13"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

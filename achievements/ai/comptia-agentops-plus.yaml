@@ -12,6 +12,7 @@ certName: CompTIA AgentOps+ (AG0-001)
 # CompTIA's own art for the beta; swap for the Credly template once it is published there
 imageUrl: "https://outskill.it/badges/comptia-agentops-plus.webp"
 triggerLabel: credly.profile
+topics: [agents]
 exam:
   vendor: comptia
   code: AG0-001

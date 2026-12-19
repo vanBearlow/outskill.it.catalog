@@ -10,6 +10,7 @@ points: 30
 certName: "Nebius Agentic AI Builder Certification"
 imageUrl: "https://images.credly.com/images/fd3224c5-5477-4c36-a915-c3b46f3f0ecf/blob"
 triggerLabel: credly.profile
+topics: [agents]
 exam:
   vendor: nebius
 rule:

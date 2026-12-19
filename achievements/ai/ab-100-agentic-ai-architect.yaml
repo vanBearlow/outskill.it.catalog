@@ -11,12 +11,14 @@ points: 60
 certName: "AB-100: Agentic AI Business Solutions Architect Expert"
 imageUrl: "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg"
 triggerLabel: microsoft.learn
+topics: [agents]
 exam:
   code: AB-100
   vendor: microsoft
   deliveredBy: pearson-vue
   bookingUrl: https://learn.microsoft.com/en-us/credentials/certifications/exams/ab-100/
   betaUntil: "2026-01-05"
+  betaScoredOn: "2026-01-07"
 rule:
   op: HAS_BADGE
   matchBy: name_contains

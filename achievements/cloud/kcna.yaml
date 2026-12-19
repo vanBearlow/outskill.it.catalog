@@ -11,6 +11,7 @@ points: 30
 certName: Kubernetes and Cloud Native Associate (KCNA)
 imageUrl: https://outskill.it/badges/KCNA.webp
 triggerLabel: credly.profile
+topics: [kubernetes]
 exam:
   code: KCNA
   vendor: linux-foundation

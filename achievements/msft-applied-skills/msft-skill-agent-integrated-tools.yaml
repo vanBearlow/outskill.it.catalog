@@ -11,6 +11,7 @@ points: 10
 certName: "Microsoft Applied Skills: Develop an agent with integrated tools"
 imageUrl: "https://learn.microsoft.com/en-us/media/learn/credential/badges/applied-skill.svg"
 triggerLabel: microsoft.learn
+topics: [agents]
 rule:
   op: HAS_MSFT_APPLIED_SKILL
   value: Develop an agent with integrated tools
