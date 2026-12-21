@@ -138,6 +138,7 @@ rule:
                                # | oracle_name_contains | skilljar_name_contains
   value: "AWS Certified Solutions Architect"
   level: "Professional"        # optional second substring
+  notContains: "Early Adopter" # optional: a longer name this one must not match
 ```
 
 Combos chain other achievements by slug. Cycles are rejected at sync time:

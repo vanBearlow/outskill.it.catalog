@@ -24,3 +24,4 @@ rule:
   op: HAS_BADGE
   matchBy: name_contains
   value: Dynamics 365 Supply Chain Management Functional Consultant
+  notContains: Expert

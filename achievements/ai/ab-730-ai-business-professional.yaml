@@ -23,4 +23,4 @@ rule:
   op: HAS_BADGE
   matchBy: name_contains
   value: AI Business Professional
-
+  notContains: Agentic

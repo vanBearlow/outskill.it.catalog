@@ -17,3 +17,4 @@ rule:
   op: HAS_BADGE
   matchBy: name_contains
   value: Cohesity Certified Protection Professional - NetBackup
+  notContains: Appliances

@@ -16,3 +16,4 @@ rule:
   op: HAS_BADGE
   matchBy: name_contains
   value: Salesforce Certified Platform Administrator
+  notContains: Administrator II

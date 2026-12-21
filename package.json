@@ -11,10 +11,11 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "check": "npm run validate && npm run lint:titles && npm run lint:series && npm run combos:check",
+    "check": "npm run validate && npm run lint:titles && npm run lint:series && npm run lint:names && npm run combos:check",
     "validate": "node scripts/validate-catalog.mjs",
     "lint:titles": "node scripts/lint-titles.mjs",
     "lint:series": "node scripts/lint-series.mjs",
+    "lint:names": "node scripts/lint-names.mjs",
     "combos": "node scripts/gen-category-combos.mjs",
     "combos:check": "node scripts/gen-category-combos.mjs --check",
     "impact": "node scripts/review-impact.mjs"

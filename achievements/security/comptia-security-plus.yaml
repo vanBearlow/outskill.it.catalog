@@ -18,3 +18,4 @@ rule:
   op: HAS_BADGE
   matchBy: name_contains
   value: CompTIA Security+
+  notContains: Google

@@ -16,3 +16,4 @@ rule:
   op: HAS_BADGE
   matchBy: name_contains
   value: "Google Cybersecurity Certificate"
+  notContains: CompTIA

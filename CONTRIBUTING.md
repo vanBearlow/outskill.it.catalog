@@ -29,6 +29,7 @@ Individually, if you want to narrow things down:
 | `npm run validate` | schema, filename equals slug, folder equals category |
 | `npm run lint:titles` | duplicate and formulaic titles |
 | `npm run lint:series` | `series:` invariants across files |
+| `npm run lint:names` | no rule's name also matches another certification |
 | `npm run combos:check` | category-derived combos are up to date |
 | `npm run combos` | regenerate those combos (see below) |
 
@@ -126,6 +127,21 @@ Platform Solution Architect Expert`. Guessing the string is the most common way
 to get a non-matching achievement. Use the
 [web editor](https://outskill.it/docs/validator) to read the exact stored value
 rather than guessing.
+
+A substring can sit inside a longer certification's name: `Cloud Native
+Platform Engineer` (CNPE) is also in `Cloud Native Platform Engineering
+Associate` (CNPA), so CNPA holders would unlock CNPE. Rule the longer name out
+with `notContains`, a word only that name has:
+
+```yaml
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: Cloud Native Platform Engineer
+  notContains: Associate
+```
+
+`npm run lint:names` fails on any such overlap.
 
 `matchBy` variants by source: `name_contains` (Credly, Microsoft, Trailhead
 certs), `oracle_name_contains` (Oracle), `skilljar_name_contains` (Anthropic),

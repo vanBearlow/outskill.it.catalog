@@ -19,11 +19,7 @@ exam:
   bookingUrl: https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineer-cnpe/
 rule:
   op: HAS_BADGE
-  matchBy: issuer_and_name
-  issuer: Linux Foundation
+  matchBy: name_contains
   value: Cloud Native Platform Engineer
-  # NOTE: "Cloud Native Platform Engineer" is a substring of the CNPA badge name
-  # ("Cloud Native Platform Engineering Associate"), so CNPA holders will also
-  # trigger this achievement. There is no clean substring fix without knowing the
-  # exact Credly badge ID. Accepted limitation; the issuer constraint at least
-  # prevents false matches from other issuers.
+  # the CNPA badge ("Cloud Native Platform Engineering Associate") contains the same words
+  notContains: Associate

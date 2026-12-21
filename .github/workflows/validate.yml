@@ -37,6 +37,9 @@ jobs:
       - name: Series lint (kind/label/edition/tier invariants)
         run: npm run lint:series
 
+      - name: Name lint (no rule unlocks on another certification's name)
+        run: npm run lint:names
+
       - name: Category-derived combos in sync
         run: npm run combos:check
 
