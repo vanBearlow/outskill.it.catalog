@@ -90,6 +90,7 @@ The authoritative shape is [`achievement.schema.json`](./achievement.schema.json
 | `vendor` | no | who issues it, for an achievement that has no `exam:` block and whose category does not already say (a Google Career Certificate, a partner badge). One of the vendor ids in the schema |
 | `topics` | no | what the credential is mainly about, across vendors, from a fixed list: `agents` (AI agents, MCP) and `kubernetes`. Write it as `topics: [agents]`. The app groups certifications by these (Unsealed's personas count them), never by name. A new topic is added to the app's schema first |
 | `supersedes` | no | this achievement is the newer version of another exam (see "New exam versions" below) |
+| `hiddenUntilEarned` | no | `true` for an achievement that nobody sees in the app until they hold it (see "Hidden until earned" below) |
 | `resources` | no | up to 20 "how to earn this" links shown with the achievement (see below) |
 | `series` | no | display stacking for related achievements (see below) |
 | `rule` | yes | how the credential is matched (see below) |
@@ -211,6 +212,18 @@ resources:
 ```
 
 Max 20 entries; `url` must be http(s).
+
+## Hidden until earned
+
+`hiddenUntilEarned: true` keeps an achievement out of the app for everyone who does not
+hold it: it is not in the list, not in the counts, not in the docs, and its
+address answers "not found". Whoever earns it sees it from that moment, and so
+does anyone who looks at their public profile. It is meant for feats of strength
+you cannot plan for, such as helping to write an exam.
+
+A combo that is not hidden until earned itself may not name one that is, because
+its requirements would give it away. `npm run validate` checks that. This repo is
+public, so the file itself can be read here by anyone.
 
 ## New exam versions
 

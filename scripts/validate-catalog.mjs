@@ -168,7 +168,7 @@ for (const file of files) {
       if (doc.slug && doc.slug !== stem) {
         problems.push(`filename is "${stem}.yaml" but slug is "${doc.slug}". They must match; rename the file, not the slug.`);
       }
-      if (doc.slug) docs.set(doc.slug, { file, supersedes: doc.supersedes?.slug ?? null, refs: slugRefs(doc.rule) });
+      if (doc.slug) docs.set(doc.slug, { file, supersedes: doc.supersedes?.slug ?? null, refs: slugRefs(doc.rule), hiddenUntilEarned: doc.hiddenUntilEarned === true });
       // dates are normalised to YYYY-MM-DD strings above, so they compare as text
       const { betaFrom, betaUntil } = doc.exam ?? {};
       if (betaFrom && betaUntil && String(betaFrom) > String(betaUntil)) {
@@ -195,13 +195,18 @@ for (const file of files) {
 // A combo that names a slug no file has can never unlock, and the app shows
 // the raw slug as a requirement. Usually a renamed slug whose combos were not
 // updated: point the combo at the new slug.
-for (const [, { file, refs }] of docs) {
-  const missing = [...new Set(refs.filter((s) => !docs.has(s)))];
-  if (!missing.length) continue;
+// And a combo everyone can see may not name one hidden until earned: its
+// requirement list would give it away.
+for (const [, { file, refs, hiddenUntilEarned }] of docs) {
+  const named = [...new Set(refs)];
+  const problems = [
+    ...named.filter((s) => !docs.has(s)).map((s) => `rule names slug "${s}", but no achievement has that slug`),
+    ...(hiddenUntilEarned ? [] : named.filter((s) => docs.get(s)?.hiddenUntilEarned).map((s) => `rule names "${s}", which is hidden until earned; only another achievement hidden until earned may name it`)),
+  ];
+  if (!problems.length) continue;
   failed++;
   console.error(`\n${file}`);
-  for (const s of missing) {
-    const p = `rule names slug "${s}", but no achievement has that slug`;
+  for (const p of problems) {
     console.error(`  ${p}`);
     if (onCI) console.log(`::error file=${file}::${p}`);
   }

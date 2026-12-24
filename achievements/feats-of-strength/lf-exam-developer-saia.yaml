@@ -1,0 +1,18 @@
+slug: lf-exam-developer-saia
+title: "I Wrote the Question You Got Wrong"
+description: >
+  Exam Developer for the Linux Foundation's Secure AI Associate (SAIA). You helped
+  decide what the exam asks, wrote and reviewed the questions, and set the score it
+  takes to pass. All four answers look right. You made sure of that.
+category: feats-of-strength
+rarity: legendary
+points: 0
+certName: "Exam Developer: Secure AI Associate"
+imageUrl: "https://images.credly.com/images/2e0f4985-427d-47f6-a428-e34537b8b1d6/blob"
+triggerLabel: credly.profile
+vendor: linux-foundation
+hiddenUntilEarned: true
+rule:
+  op: HAS_BADGE
+  matchBy: name_contains
+  value: "Exam Developer: Secure AI Associate"

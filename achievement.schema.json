@@ -85,6 +85,9 @@
       "type": "string",
       "format": "date"
     },
+    "hiddenUntilEarned": {
+      "type": "boolean"
+    },
     "supersedes": {
       "type": "object",
       "additionalProperties": false,
