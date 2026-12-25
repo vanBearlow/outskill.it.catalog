@@ -6,7 +6,8 @@ category: ai
 rarity: uncommon
 points: 15
 certName: "NVIDIA-Certified Associate: OpenUSD Foundations and Workflows"
-triggerLabel: credly.profile
+imageUrl: "https://accredible-api-templates.s3-external-1.amazonaws.com/17945180411990453449759183287824.png"
+triggerLabel: accredible.wallet
 exam:
   vendor: nvidia
   code: NCA-OFW

@@ -5,8 +5,9 @@ description: >
 category: ai
 rarity: uncommon
 points: 15
-certName: "NVIDIA-Certified Associate: AI Model and Application Development"
-triggerLabel: credly.profile
+certName: "NVIDIA-Certified Associate: AI Model & Application Development"
+imageUrl: "https://accredible-api-templates.s3-external-1.amazonaws.com/17912117719155463409925000449511.png"
+triggerLabel: accredible.wallet
 exam:
   vendor: nvidia
   code: NCA-AMAD
@@ -14,4 +15,4 @@ rule:
   op: HAS_BADGE
   matchBy: issuer_and_name
   issuer: NVIDIA
-  value: "Associate: AI Model and Application Development"
+  value: "Associate: AI Model & Application Development"

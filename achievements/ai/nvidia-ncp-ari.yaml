@@ -6,7 +6,8 @@ category: ai
 rarity: rare
 points: 30
 certName: "NVIDIA-Certified Professional: AI Rack and Interconnect"
-triggerLabel: credly.profile
+imageUrl: "https://accredible-api-templates.s3-external-1.amazonaws.com/17893279056077170327902372600881.png"
+triggerLabel: accredible.wallet
 exam:
   vendor: nvidia
   code: NCP-ARI
