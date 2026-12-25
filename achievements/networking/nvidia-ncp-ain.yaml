@@ -5,13 +5,14 @@ description: >
 category: networking
 rarity: rare
 points: 30
-certName: "NVIDIA-Certified Professional AI Networking"
-imageUrl: "https://images.credly.com/images/a8bbb29f-fa14-4243-a7c0-0c620c525124/twitter_thumb_201604_blob"
+certName: "NVIDIA-Certified Professional: AI Networking"
+imageUrl: "https://images.credly.com/size/340x340/images/a8bbb29f-fa14-4243-a7c0-0c620c525124/blob"
 triggerLabel: credly.profile
 exam:
   vendor: nvidia
   code: NCP-AIN
 rule:
   op: HAS_BADGE
-  matchBy: name_contains
-  value: "Professional AI Networking"
+  matchBy: issuer_and_name
+  issuer: NVIDIA
+  value: "Professional: AI Networking"

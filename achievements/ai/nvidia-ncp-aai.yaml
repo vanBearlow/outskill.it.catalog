@@ -5,7 +5,7 @@ description: >
 category: ai
 rarity: rare
 points: 30
-certName: "NVIDIA-Certified Professional Agentic AI"
+certName: "NVIDIA-Certified Professional: Agentic AI"
 imageUrl: "https://images.credly.com/size/340x340/images/9c5ac530-3a82-4970-ad25-d50fbe755ccb/blob"
 triggerLabel: credly.profile
 topics: [agents]
@@ -14,5 +14,6 @@ exam:
   code: NCP-AAI
 rule:
   op: HAS_BADGE
-  matchBy: name_contains
-  value: "Professional Agentic AI"
+  matchBy: issuer_and_name
+  issuer: NVIDIA
+  value: "Professional: Agentic AI"

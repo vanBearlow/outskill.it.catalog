@@ -5,7 +5,7 @@ description: >
 category: ai
 rarity: uncommon
 points: 15
-certName: "NVIDIA-Certified Associate Generative AI LLM"
+certName: "NVIDIA-Certified Associate: Generative AI LLM"
 imageUrl: "https://images.credly.com/size/340x340/images/01c81db8-c1f5-41f6-b0f8-ac22442f8fa1/image.png"
 triggerLabel: credly.profile
 exam:
@@ -13,5 +13,6 @@ exam:
   code: NCA-GENL
 rule:
   op: HAS_BADGE
-  matchBy: name_contains
-  value: "Associate Generative AI LLM"
+  matchBy: issuer_and_name
+  issuer: NVIDIA
+  value: "Associate: Generative AI LLM"

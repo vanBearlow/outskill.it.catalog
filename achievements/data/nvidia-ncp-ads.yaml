@@ -5,7 +5,7 @@ description: >
 category: data
 rarity: rare
 points: 30
-certName: "NVIDIA-Certified Professional Accelerated Data Science"
+certName: "NVIDIA-Certified Professional: Accelerated Data Science"
 imageUrl: "https://images.credly.com/size/340x340/images/8ab96265-25a1-4e3c-a246-03534b96dfab/blob"
 triggerLabel: credly.profile
 exam:
@@ -13,5 +13,6 @@ exam:
   code: NCP-ADS
 rule:
   op: HAS_BADGE
-  matchBy: name_contains
-  value: "Professional Accelerated Data Science"
+  matchBy: issuer_and_name
+  issuer: NVIDIA
+  value: "Professional: Accelerated Data Science"

@@ -5,12 +5,13 @@ description: >
 category: ai
 rarity: rare
 points: 30
-certName: "NVIDIA-Certified Professional AI Rack and Interconnect"
+certName: "NVIDIA-Certified Professional: AI Rack and Interconnect"
 triggerLabel: credly.profile
 exam:
   vendor: nvidia
   code: NCP-ARI
 rule:
   op: HAS_BADGE
-  matchBy: name_contains
-  value: "Professional AI Rack and Interconnect"
+  matchBy: issuer_and_name
+  issuer: NVIDIA
+  value: "Professional: AI Rack and Interconnect"

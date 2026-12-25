@@ -5,12 +5,14 @@ description: >
 category: ai
 rarity: rare
 points: 30
-certName: "NVIDIA-Certified Professional AI Infrastructure"
+certName: "NVIDIA-Certified Professional: AI Infrastructure"
+imageUrl: "https://images.credly.com/size/340x340/images/d3c8665b-df86-4fd8-ae17-dcaa4522e24c/image.png"
 triggerLabel: credly.profile
 exam:
   vendor: nvidia
   code: NCP-AII
 rule:
   op: HAS_BADGE
-  matchBy: name_contains
-  value: "Professional AI Infrastructure"
+  matchBy: issuer_and_name
+  issuer: NVIDIA
+  value: "Professional: AI Infrastructure"

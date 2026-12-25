@@ -5,13 +5,14 @@ description: >
 category: ai
 rarity: rare
 points: 30
-certName: "NVIDIA-Certified Professional AI Operations"
-imageUrl: "https://github.com/user-attachments/assets/c9aa7f36-42d3-475f-bbf8-79c49f48b5bf"
+certName: "NVIDIA-Certified Professional: AI Operations"
+imageUrl: "https://images.credly.com/size/340x340/images/549b6d50-2dce-47fb-ab0d-dd6ef5926b72/blob"
 triggerLabel: credly.profile
 exam:
   vendor: nvidia
   code: NCP-AIO
 rule:
   op: HAS_BADGE
-  matchBy: name_contains
-  value: "Professional AI Operations"
+  matchBy: issuer_and_name
+  issuer: NVIDIA
+  value: "Professional: AI Operations"

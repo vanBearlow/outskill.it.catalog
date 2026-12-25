@@ -5,12 +5,13 @@ description: >
 category: ai
 rarity: uncommon
 points: 15
-certName: "NVIDIA-Certified Associate AI Power and Cooling"
+certName: "NVIDIA-Certified Associate: AI Power and Cooling"
 triggerLabel: credly.profile
 exam:
   vendor: nvidia
   code: NCA-APC
 rule:
   op: HAS_BADGE
-  matchBy: name_contains
-  value: "Associate AI Power and Cooling"
+  matchBy: issuer_and_name
+  issuer: NVIDIA
+  value: "Associate: AI Power and Cooling"

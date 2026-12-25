@@ -5,13 +5,20 @@ description: >
 category: ai
 rarity: rare
 points: 30
-certName: "NVIDIA-Certified Professional Generative AI LLMs"
+certName: "NVIDIA-Certified Professional: Generative AI LLMs"
 imageUrl: "https://images.credly.com/size/340x340/images/4b94e285-07f8-484f-9bb5-aff9d9d5c709/blob"
 triggerLabel: credly.profile
 exam:
   vendor: nvidia
   code: NCP-GENL
 rule:
-  op: HAS_BADGE
-  matchBy: name_contains
-  value: "Professional Generative AI LLMs"
+  op: OR
+  children:
+  - op: HAS_BADGE
+    matchBy: issuer_and_name
+    issuer: NVIDIA
+    value: "Professional: Gen AI LLMs"
+  - op: HAS_BADGE
+    matchBy: issuer_and_name
+    issuer: NVIDIA
+    value: "Professional: Generative AI LLMs"

@@ -5,12 +5,13 @@ description: >
 category: ai
 rarity: uncommon
 points: 15
-certName: "NVIDIA-Certified Associate OpenUSD Foundations and Workflows"
+certName: "NVIDIA-Certified Associate: OpenUSD Foundations and Workflows"
 triggerLabel: credly.profile
 exam:
   vendor: nvidia
   code: NCA-OFW
 rule:
   op: HAS_BADGE
-  matchBy: name_contains
-  value: "Associate OpenUSD Foundations and Workflows"
+  matchBy: issuer_and_name
+  issuer: NVIDIA
+  value: "Associate: OpenUSD Foundations and Workflows"
